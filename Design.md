@@ -1,2 +1,2 @@
-## Guidelines
+## Standards
 ## Tutorials
