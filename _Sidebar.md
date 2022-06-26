@@ -5,6 +5,7 @@
 ### [Power and Hardware](https://github.com/PurdueLunabotics/wiki/wiki/Power-and-Hardware)
 ### [Software](https://github.com/PurdueLunabotics/wiki/wiki/Software)
 ### [Systems](https://github.com/PurdueLunabotics/wiki/wiki/Systems)
+### [VIP](https://github.com/PurdueLunabotics/wiki/wiki/VIP)
 
 ## Standards/Resources
 ### [Design Standards](https://github.com/PurdueLunabotics/wiki/wiki/Design)
