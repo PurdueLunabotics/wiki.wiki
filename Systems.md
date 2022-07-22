@@ -46,6 +46,7 @@ The core of systems engineering really boils down to the process of turning some
 **Systems Engineering** - a process to develop something that is too complex to design and build as a single monolithic entity.  
 **Trade Study** - the process of comparing two or more options by judging how they balance conflicting requirements and goals.  
 **Validation** - the process of inspecting whether a resulting system meets pre-defined requirements for its design.  
+**Verification** - the process of determining whether a requirement was met by the element of inspection.  
 **White Box** - a system where its inputs, outputs, elements, and component relationships are known.  
 
 ## Lean Manufacturing and Six Sigma
