@@ -24,3 +24,27 @@ The duty of systems to the club falls under two categories, listed below with a 
 * Aligning work with requirements
 * Expediting verification and validation
 * Provide and hear feedback for and from other subteams where others are unable to
+
+# Core Concepts of Systems
+## Systems Engineering
+### What is Systems Engineering?
+Imagine you're part of an organization of 50,000 engineers, scientists, technicians, developers, and numerous other support functions aiming to send a light sail spacecraft to a star system 50 light-years away, propelled by a space-based laser array up to 5% the speed of light. You're an engineer on the team developing the grinding machines to polish the mirrors for the lasers. How will you know what the machine needs to be able to do? 
+
+Systems engineering is **a process that we can use to develop something that is too complex to design and build as a single monolithic entity**. Fundamentally, it's about meeting the objectives of a complex project in an efficient way through minimizing rework, catching errors early, and communicating effectively between all stakeholders.
+
+### The Systems Engineering Process
+
+
+### Index
+**Architecture** - a mapping that captures the relationships between elements in a system.  
+**Black Box** - a system where only the inputs and outputs are known, not its implementation.  
+**Element** - a basic component in a system.  
+**Stakeholder** - an individual or group that affects and/or is impacted by a program.
+**System** - a collection of elements and subsystems functioning together.  
+**Systems Engineering** - a process to develop something that is too complex to design and build as a single monolithic entity.  
+**Trade Study** - the process of comparing two or more options by judging how they balance conflicting requirements and goals.
+**White Box** - a system where its inputs, outputs, elements, and component relationships are known.  
+
+## Lean Manufacturing and Six Sigma
+
+## Agile Workflow
