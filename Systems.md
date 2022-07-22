@@ -33,7 +33,7 @@ Imagine you're part of an organization of 50,000 engineers, scientists, technici
 Systems engineering is **a process that we can use to develop something that is too complex to design and build as a single monolithic entity**. Fundamentally, it's about meeting the objectives of a complex project in an efficient way through minimizing rework, catching errors early, and communicating effectively between all stakeholders.
 
 ### The Systems Engineering Process
-
+![Systems Engineering V Model](https://github.com/PurdueLunabotics/wiki/blob/master/wiki-images/Systems%20Engineering%20V%20Model.png?raw=true)
 
 ### Index
 **Architecture** - a mapping that captures the relationships between elements in a system.  
