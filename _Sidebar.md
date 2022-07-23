@@ -10,8 +10,8 @@
 
 ## Standards/Resources
 ### [Systems Requirement Standards](https://github.com/PurdueLunabotics/wiki/wiki/System-Requirement-Standards)
-### [Design Standards](https://github.com/PurdueLunabotics/wiki/wiki/Design)
-### [Manufacturing and Assembly Standards](https://github.com/PurdueLunabotics/wiki/wiki/Manufacturing-and-Assembly)
-### [Testing Standards](https://github.com/PurdueLunabotics/wiki/wiki/Testing)
+### [Design Standards](https://github.com/PurdueLunabotics/wiki/wiki/Design-Standards)
+### [Manufacturing and Assembly Standards](https://github.com/PurdueLunabotics/wiki/wiki/Manufacturing-and-Assembly-Standards)
+### [Testing Standards](https://github.com/PurdueLunabotics/wiki/wiki/Testing-Standards)
 ### [FAQ](https://github.com/PurdueLunabotics/wiki/wiki/FAQ)
 ### Past competition Resources
