@@ -9,6 +9,7 @@
 ### [VIP](https://github.com/PurdueLunabotics/wiki/wiki/VIP)
 
 ## Standards/Resources
+### [Systems Requirement Standards](https://github.com/PurdueLunabotics/wiki/wiki/System-Requirement-Standards)
 ### [Design Standards](https://github.com/PurdueLunabotics/wiki/wiki/Design)
 ### [Manufacturing and Assembly Standards](https://github.com/PurdueLunabotics/wiki/wiki/Manufacturing-and-Assembly)
 ### [Testing Standards](https://github.com/PurdueLunabotics/wiki/wiki/Testing)
