@@ -6,8 +6,8 @@
 ***
 ## Parts and Datasheets (Subject to change)
 * Motor Controllers
-* * [Green Controller](https://www.cytron.io/p-10amp-5v-30v-dc-motor-driver-2-channels)
-* * Sabertooth Controller (Need link)
+ * [Green Controller](https://www.cytron.io/p-10amp-5v-30v-dc-motor-driver-2-channels)
+ * Sabertooth Controller (Need link)
 * PCB
 * Jetson
 * Teensy Pinout
