@@ -33,7 +33,7 @@ Imagine you're part of an organization of 50,000 engineers, scientists, technici
 Systems engineering is **a process that we can use to develop something that is too complex to design and build as a single monolithic entity**. Fundamentally, it's about meeting the objectives of a complex project in an efficient way through minimizing rework, catching errors early, and communicating effectively between all stakeholders.
 
 ### The Systems Engineering Process
-The core of systems engineering really boils down to the process of turning some desires into something that can achieve those desires and the V model describes that process in detail. The left side of the V is where the design process happens, translating requirements into system architecture and decomposing the system into subsystems and basic elements. The right side of the V is where validation happens, making sure that what was created conforms to the requirements and achieves what it intends. Of course, it's pretty much guaranteed that things will not work on the first try, refinement will constantly be happening as depicted in the middle of the V. While some V models portray the process as strictly moving from left to right (excluding the refinement), realistically, there will be back and forth between stages. Moving down the left side uncovers how top-level systems are designed and how requirements will be achieved. Moving back up the left side tells us why these more basic elements were necessary, and if the justification is not sufficient, redesign at the higher level needs to happen. Moving up the right side is the process of verifying if results work as intended, but if they don't, traversing back down can help locate where problems are arising.  
+The core of systems engineering really boils down to the process of turning some desires into something that can achieve those desires and the V model describes that process in detail. The left side of the V is where the design process happens, translating requirements into system architecture and decomposing the system into subsystems and basic elements. The right side of the V is where verification happens, making sure that what was created conforms to the requirements and achieves what it intends. Of course, it's pretty much guaranteed that things will not work on the first try, refinement will constantly be happening as depicted in the middle of the V. While some V models portray the process as strictly moving from left to right (excluding the refinement), realistically, there will be back and forth between stages. Moving down the left side uncovers how top-level systems are designed and how requirements will be achieved. Moving back up the left side tells us why these more basic elements were necessary, and if the justification is not sufficient, redesign at the higher level needs to happen. Moving up the right side is the process of verifying if results work as intended, but if they don't, traversing back down can help locate where problems are arising.  
 ![Systems Engineering V Model](https://github.com/PurdueLunabotics/wiki/blob/master/wiki-images/Systems%20Engineering%20V%20Model.png?raw=true)
 
 ### Index
@@ -45,9 +45,15 @@ The core of systems engineering really boils down to the process of turning some
 **System** - a collection of elements and subsystems functioning together.  
 **Systems Engineering** - a process to develop something that is too complex to design and build as a single monolithic entity.  
 **Trade Study** - the process of comparing two or more options by judging how they balance conflicting requirements and goals.  
-**Validation** - the process of inspecting whether a resulting system meets pre-defined requirements for its design.  
-**Verification** - the process of determining whether a requirement was met by the element of inspection.  
+**Validation** - an activity that ensures that an end product stakeholder’s true needs and expectations are met.  
+**Verification** - a test of a system to prove that it meets all its specified requirements at a particular stage of its development.  
 **White Box** - a system where its inputs, outputs, elements, and component relationships are known.  
+
+### Resources
+[NASA Systems Engineering Handbook](https://www.nasa.gov/seh/index.html)  
+[Systems Engineering Introduction](https://www.youtube.com/playlist?list=PLn8PRpmsu08owzDpgnQr7vo2O-FUQm_fL)  
+[Writing Good Requirements](https://reqexperts.com/wp-content/uploads/2015/07/writing_good_requirements.htm)  
+[V Model Introduction](https://www.youtube.com/playlist?list=PLR4WCkIP2VgPtr2BwJNRYvVd14mEy2cIy)
 
 ## Lean Manufacturing and Six Sigma
 
