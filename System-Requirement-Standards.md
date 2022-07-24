@@ -71,9 +71,9 @@ Dependencies help track how requirements relate to one another. If a requirement
 
 Requirements ultimately apply to an assembly or a part so the assembly or part can be approved. The "linked tasks" column links the requirement to where it will be used to verify a component. This is not required for the approval of the requirement as it will be established after the approval.
 
+People can be assigned to requirements to work on them, but this does not affect the approval and function of the requirement other than who will be contacted when communicating information.
+
 To label the requirement type, task tags can be assigned with the respective requirement type. Only one tag is allowed per requirement, and none are allowed on system groups or requirement groups.
 
 # Approving Requirements
 In order for a requirement to pass approval, it must complete the Requirements Checklist. This checklist ensures that the description, justification, and verification sections of the requirement follow the standard above. It also verifies that proper relations with other requirements have been assigned and the proper tags were applied, as described in [the section above](https://github.com/PurdueLunabotics/wiki/wiki/System-Requirement-Standards#creating-requirements-in-clickup).
-
-# Maintaining System Requirement Templates
