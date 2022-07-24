@@ -15,6 +15,6 @@
 
 ***
 
-## Training Information
+## Training
 ### Charging Battery
 ### Basic Information
