@@ -1,8 +1,7 @@
 [Previous Year’s Information](https://docs.google.com/spreadsheets/d/1JpZNjkwveIEvhjPRIwwSU6EPxYm-Y5zPdjeLvhXZXeU/edit#gid=991799259)
 
-[Current Parts List](https://docs.google.com/spreadsheets/d/1FweOkCgJXCnGzXf3KLgmN0RPpDw88rWx7_QS-8AOc6o/edit?usp=sharing )
+[Current Parts List, Needed Parts List, and Extra Info](https://docs.google.com/spreadsheets/d/1FweOkCgJXCnGzXf3KLgmN0RPpDw88rWx7_QS-8AOc6o/edit?usp=sharing )
 
-[Needed Parts List](https://docs.google.com/spreadsheets/d/1GhSEl_jS8v8mJG_N5Fv604gKfo0lKsfN_xvG9Q8qdEc/edit?usp=sharing )
 
 ***
 ## Parts and Datasheets
