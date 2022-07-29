@@ -39,7 +39,7 @@ The core of systems engineering really boils down to the process of turning some
 ### Index
 **Architecture** - a mapping that captures the relationships between elements in a system.  
 **Black Box** - a system where only the inputs and outputs are known, not its implementation.  
-**Decomposition** - the process of breaking down larger systems into and defining smaller ones.
+**Decomposition** - the process of breaking down larger systems into and defining smaller ones.  
 **Element** - a basic component in a system.  
 **Stakeholder** - an individual or group that affects and/or is impacted by a program.  
 **System** - a collection of elements and subsystems functioning together.  
@@ -55,6 +55,14 @@ The core of systems engineering really boils down to the process of turning some
 [Writing Good Requirements](https://reqexperts.com/wp-content/uploads/2015/07/writing_good_requirements.htm)  
 [V Model Introduction](https://www.youtube.com/playlist?list=PLR4WCkIP2VgPtr2BwJNRYvVd14mEy2cIy)
 
-## Lean Manufacturing and Six Sigma
+## Lean Manufacturing and Six Sigma (or Lean Six Sigma)
+
+### What is Lean Manufacturing?
+
+### What is Six Sigma?
+
+### Lean Six Sigma in Purdue Lunabotics
+
+### Index
 
 ## Agile Workflow
