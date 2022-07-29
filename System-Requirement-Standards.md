@@ -4,7 +4,7 @@ The purpose of this page is to provide a common standard for creating and interp
 # Types of Requirements
 Here at Purdue Lunabotics, there are three types of system requirements: 1) **functional**, 2) **performance**, and 3) **safety**. As illustrated by the [Systems Engineering V Model](https://github.com/PurdueLunabotics/wiki/blob/master/wiki-images/Systems%20Engineering%20V%20Model.png?raw=true), the functional and performance requirements are defined first at a given level of a system. This is because while safety is critical, the purpose of the system must be satisfied to justify its existence in the first place.
 
-Functional system requirements **describe what a system needs to be able to do under normal operating conditions**. These requirements often verify whether an ascribed function of a system is achievable. Testing is usually rather involved and complicated, which while it verifies useful functions of a system, provides poor insight for diagnosing failures. When possible, either break them down into performance and safety requirements or at the minimum, have supplemental performance and safety requirements. These requirements are more useful for higher-level systems. Ex. "The Drivetrain System shall be capable of traversing around an obstacle 50 cm in diameter starting from 25 cm away."
+Functional system requirements **describe what a system needs to be able to do under normal operating conditions**. These requirements often verify whether an ascribed function of a system is achievable. Testing is usually rather involved and complicated, which while it verifies useful functions of a system, provides poor insight for diagnosing failures. When possible, either break them down into performance and safety requirements or at the minimum, have supplemental performance and safety requirements. These requirements are more useful for higher-level systems. Ex. "The Drivetrain System shall be capable of traversing around an obstacle 50 cm in diameter starting from where the front of the Robot is 25 cm away."
 
 Performance system requirements **describe metrics that a system needs to meet to be desirable**. These requirements _must_ have an associated numerical metric that can be measured in a standardized test. Subcategories include the major system interfaces of **mechanical** requirements for **physical characteristics**, **electrical** requirements for **electrical and magnetic characteristics**, and **data** requirements for **informational characteristics**. Ex. "The Frame System mass shall not exceed 15 kg."
 
@@ -32,7 +32,9 @@ Other terms below should be avoided as they are ambiguous:
 - Etc. (Do not let the reader assume)
 - And/or (either "and" or "or," both is confusing)
 
-When specifying the system of interest, use either "the system," "the subsystem," or the proper name of the system.  
+When specifying the system of interest, use either "the system," "the subsystem," or the proper name of the system.
+
+Proper grammar rules apply when writing requirements. With regard to units, abbreviate when possible but write them out fully if they are uncommon or might be ambiguous within the context of the requirement.
 # Tips for Good Requirements
 
 ### State _what_ is needed, not _how_ it will be accomplished.
