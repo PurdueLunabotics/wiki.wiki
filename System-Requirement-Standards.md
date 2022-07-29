@@ -14,10 +14,11 @@ It's important to note that requirements CANNOT fall under multiple types. Shoul
 
 # The Anatomy of System Requirements
 ## Structure
-There are three parts to a system requirement:
-1. **Description** - outlines the need that is captured by the requirement. Descriptions must be simple (should not be divisible into multiple requirements), concise (no unnecessary words), and clear (unambiguous what it asks for).
-2. **Justification** - provides the reason why this requirement exists. Justifications must either point to a parent requirement it was derived from or a customer desire.
-3. **Verification** - describes the criteria for acceptance, delineating the method of examination, analysis, test, or demonstration that will be required to satisfy this requirement. Verifications must produce objective results that can falsify the description while not specifying the implementation for testing.
+There are four parts to a system requirement:
+1. **ID** - A number unique to each requirement for the purpose of documentation and conversion to a classic list. This will be assigned by the Systems Lead based on the order of initial approval.
+2. **Description** - outlines the need that is captured by the requirement. Descriptions must be simple (should not be divisible into multiple requirements), concise (no unnecessary words), and clear (unambiguous what it asks for).
+3. **Justification** - provides the reason why this requirement exists. Justifications must either point to a parent requirement it was derived from or a customer desire.
+4. **Verification** - describes the criteria for acceptance, delineating the method of examination, analysis, test, or demonstration that will be required to satisfy this requirement. Verifications must produce objective results that can falsify the description while not specifying the implementation for testing.
     - A quick note on verification for functional requirements. To be "objective," the verification just needs to produce a "yes" or "no" with regards to whether the description was met.
 
 ## Terminology
@@ -79,14 +80,25 @@ People can be assigned to requirements to work on them, but this does not affect
 
 To label the requirement type, task tags can be assigned with the respective requirement type. Only one tag is allowed per requirement, and none are allowed on system groups or requirement groups.
 
-DO NOT check the checklist unless you are the Systems Lead. This is official documentation indicating approval by the Systems Lead. A separate checklist can be copied and used by the requirement author(s) if desired, but make sure the checklist title clearly indicates it as an unofficial checklist.
+**DO NOT** check the checklist unless you are the Systems Lead. This is official documentation indicating approval by the Systems Lead. A separate checklist can be copied and used by the requirement author(s) if desired, but make sure the checklist title clearly indicates it as an unofficial checklist.
+
+**DO NOT** add a requirement ID to the requirement, that is done by the System Lead upon initial approval.
+
+The ID of the requirement group can be added and chosen at will, but once chosen please don't change it.
 
 # Approving Requirements
 In order for a requirement to pass approval, it must complete the Requirements Checklist. This checklist ensures that the description, justification, and verification sections of the requirement follow the standard above. It also verifies that proper relations with other requirements have been assigned and the proper tags were applied, as described in [the section above](https://github.com/PurdueLunabotics/wiki/wiki/System-Requirement-Standards#creating-requirements-in-clickup). The requirement must also follow grammar conventions and use proper terminology.
 
+Once a requirement is approved for the first time, a requirement ID will be assigned and prepended to the description.
+
 # Maintaining Templates
 This section is for Systems members but is a good reference for all Purdue Lunabotics members.
+
 ## Requirements Checklist
 This is the checklist that the System Lead will use to approve a system requirement. The name of the checklist followed the format "Requirements Checklist Rev x" where x is the current revision. If an update needs to be made, save updates to the template "Requirements Checklist." The revision should be incremented every time a change is made. When making a revision, provide instructions to the rest of the team about how to handle their current checklist (ex. restart, use version x as is, remap requirements, etc.).
+
 ## System Requirement
 This is a template for creating a proper system requirement as a task object in ClickUp. When saving a new template, make sure to update the existing template called System Requirement and only save the description.
+
+# Converting System Requirements to a Classic List
+For documentation purposes and for submitting deliverables to NASA, a classic hierarchical list representation of the requirements will need to be constructed occasionally. All requirements from the same system group will collect under the same heading/page/document. Requirements will then be listed in numerical order of their ID. Requirement groups will also be included at their appropriate position and hierarchy level.
