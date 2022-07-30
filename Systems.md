@@ -56,13 +56,43 @@ The core of systems engineering really boils down to the process of turning some
 [V Model Introduction](https://www.youtube.com/playlist?list=PLR4WCkIP2VgPtr2BwJNRYvVd14mEy2cIy)
 
 ## Lean Manufacturing and Six Sigma (or Lean Six Sigma)
-
 ### What is Lean Manufacturing?
+At its core, lean manufacturing is about **continually improving the production process by eliminating waste**. This is accomplished through streamlining the processes and procedures involved in production. The core philosophy of lean is that everything goes through a process, so the goal is to optimize those processes with respect to what is defined as value. Lean manufacturing is often shortened to "lean," a term that allows these ideas to apply in a broader context.
+
+Lean organizations incorporate the following five principles:
+1. **Defining Value** - determined from the perspective of the customer and relates to how much they are willing to pay for products or services.
+2. **Mapping the Value Stream** - involves analyzing the materials and other resources required to produce, covering the entire product lifecycle.
+3. **Creating Flow** - remove functional barriers which could interrupt and disharmonize production to improve lead times and reduce costs.
+4. **Establishing a Pull System** - work is only commenced where there is demand.
+5. **Pursuing Perfection** - accomplished through continuous improvement, called **Kaizen**.
+
+There are eight types of waste recognized by lean:
+1. Unnecessary transportation
+2. Excess inventory
+3. Unnecessary movement of people, equipment, or machinery
+4. Waiting (either people or idle equipment)
+5. Over-production of a product
+6. Over processing or adding unnecessary features to a product
+7. Defects that require costly correction
+8. Unused talent and ingenuity
+
+Some common methods to implement lean include automation, load leveling, continuous improvement, and pull processing. Common lean tools include control charts, Kanban boards, the 5S methodology, and value stream mapping.
 
 ### What is Six Sigma?
 
 ### Lean Six Sigma in Purdue Lunabotics
+As with all practices, they must be tailored to the organization that uses them. Purdue Lunabotics does similar work to modern prototyping labs but also differs pretty starkly in some areas.
+
+Due to the extremely low volume of one (1) product for the year, most lean practices don't apply. Several ideas can be borrowed, however, including the idea of designing simple systems, continually searching for ways to improve, and ensuring buy-in from stakeholders when making changes. These are captured in [The Systems Manifesto](https://github.com/PurdueLunabotics/wiki/wiki/Systems#the-systems-manifesto).
+
+Prototyping will inevitably produce enormous quantities of what is considered "waste," especially as a student group learning how to operate in an industrial environment. With that being said, proper system design and scheduling can help reduce waiting time for people. Using systems engineering can reduce defects from production, and proper coordination amongst the team leaders can better utilize the talent of each club member.
 
 ### Index
+**Kaizen** - the pursuit of perfection via a continued process of improvements.  
+**Lean Manufacturing** - a production process based on an ideology of maximizing productivity while simultaneously minimizing waste within a manufacturing operation.  
+**Waste** - anything that doesn't add value that the customer is willing to pay for.
+
+### Resources
+[Overview of Lean Manufacturing](https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-lean-manufacturing)
 
 ## Agile Workflow
