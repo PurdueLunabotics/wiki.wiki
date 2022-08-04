@@ -1,6 +1,9 @@
 # Introduction
 The purpose of this page is to provide a common standard for creating and interpreting system requirements. As a foundational piece of the systems engineering puzzle, it is paramount that requirements retain their quality and function through collective understanding. This page will detail the types of requirements and their functions, followed by the structure of a requirement and some guides for creating proper requirements. This page will conclude with instructions for creating these requirements in ClickUp and how they will be approved.
 
+# Purpose and Goals
+Why go through all this fuss for system requirements? Well, aside from NASA's mandate to use them, system requirements are a tool of system engineering that keep complex projects cohesive and help achieve goals more efficiently. By forcing the conversation about what a system is supposed to do, we ensure that the end product we deliver is truly what the customer wants. The top portion of the [Systems Engineering V Model](https://github.com/PurdueLunabotics/wiki/blob/master/wiki-images/Systems%20Engineering%20V%20Model.png?raw=true) is the high-level design and check for the result we are delivering. It's quite easy to get carried away with the details of subcomponents, so by properly defining what the design is aiming to achieve, we prevent unnecessary work and keep design aligned with intent.
+
 # Types of Requirements
 Here at Purdue Lunabotics, there are three types of system requirements: 1) **functional**, 2) **performance**, and 3) **safety**. As illustrated by the [Systems Engineering V Model](https://github.com/PurdueLunabotics/wiki/blob/master/wiki-images/Systems%20Engineering%20V%20Model.png?raw=true), the functional and performance requirements are defined first at a given level of a system. This is because while safety is critical, the purpose of the system must be satisfied to justify its existence in the first place.
 
