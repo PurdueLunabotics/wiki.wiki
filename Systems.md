@@ -50,6 +50,7 @@ The core of systems engineering really boils down to the process of turning some
 **White Box** - a system where its inputs, outputs, elements, and component relationships are known.  
 
 ### Resources
+[Intro to System Diagrams](https://deseng.ryerson.ca/dokuwiki/design:system_diagram)  
 [NASA Systems Engineering Handbook](https://www.nasa.gov/seh/index.html)  
 [Systems Engineering Introduction](https://www.youtube.com/playlist?list=PLn8PRpmsu08owzDpgnQr7vo2O-FUQm_fL)  
 [Writing Good Requirements](https://reqexperts.com/wp-content/uploads/2015/07/writing_good_requirements.htm)  
@@ -79,6 +80,23 @@ There are eight types of waste recognized by lean:
 Some common methods to implement lean include automation, load leveling, continuous improvement, and pull processing. Common lean tools include control charts, Kanban boards, the 5S methodology, and value stream mapping.
 
 ### What is Six Sigma?
+Six Sigma is about taking a scientific approach to reducing defects through tightening process variation, aiming for the gilded 6 sigma of product acceptance. In plain English, the philosophy of Six Sigma aims to get parts made with fewer issues by identifying variables that contribute to the issue, then controlling it. Similar to Lean, Six Sigma aims to reduce waste, but unlike Lean where the approach is through rethinking the processes taken, Six Sigma tackles the problem by refining the steps in the processes themselves.
+
+The seven core principles of Six Sigma are:
+1. **Always focus on the customer** - in order to identify "waste," we need to know what is "value."
+2. **Understand how work really happens** - in order to make improvements, we need to know how the process actually occurs, not just how we think it should occur.
+3. **Make your processes flow smoothly** - identify bottlenecks, then use root cause analysis to mitigate them.
+4. **Reduce waste and concentrate on value** - a great way to do this is with Lean.
+5. **Stop defects through removing variation** - this is all about standardizing processes, which removes variation and allows for longer optimal performance.
+6. **Get buy-in from the team through collaboration** - people are part of processes, so we must work with people to get the job done.
+7. **Make your efforts systematic and scientific** - the data-driven nature ensures a broader theory of understanding can be gleaned from each attempt at process improvement.
+
+One common tool used to adhere to the data-driven nature of Six Sigma is DMAIC, which stands for:
+- **Define** - map the project and understand your aims.
+- **Measure** - gather the data to understand performance.
+- **Analyze** - understand where the problems in your processes lie.
+- **Improve** - work out how defects could be reduced.
+- **Control** - plan out how you will implement your solutions.
 
 ### Lean Six Sigma in Purdue Lunabotics
 As with all practices, they must be tailored to the organization that uses them. Purdue Lunabotics does similar work to modern prototyping labs but also differs pretty starkly in some areas.
@@ -90,9 +108,12 @@ Prototyping will inevitably produce enormous quantities of what is considered "w
 ### Index
 **Kaizen** - the pursuit of perfection via a continued process of improvements.  
 **Lean Manufacturing** - a production process based on an ideology of maximizing productivity while simultaneously minimizing waste within a manufacturing operation.  
+**Six Sigma** - a method of data-driven management seeking to minimize waste by improving processes.  
+**Value** - something that the customer desires and is willing to pay for.  
 **Waste** - anything that doesn't add value that the customer is willing to pay for.
 
 ### Resources
-[Overview of Lean Manufacturing](https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-lean-manufacturing)
+[Overview of Lean Manufacturing](https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-lean-manufacturing)  
+[Principles of Six Sigma](https://www.process.st/six-sigma-principles/)
 
 ## Agile Workflow
