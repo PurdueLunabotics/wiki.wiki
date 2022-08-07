@@ -118,7 +118,7 @@ Prototyping will inevitably produce enormous quantities of what is considered "w
 
 ## Agile
 ### What is Agile?
-The concept of Agile and its counterpart, Waterfall, originated from software development philosophies in the 1990s and 2000s. The agile methodology for developing software, at its core, focuses on **iterative work cycles**, **incremental improvements to products**, and **designs that evolve** with growing understanding and changing environments. This method of work has been adopted by other industries, extracting the core principles and attitudes for different types of work.
+The concept of Agile and its counterpart, Waterfall, originated from software development philosophies in the 1990s and 2000s. The Agile methodology for developing software, at its core, focuses on **iterative work cycles**, **incremental improvements to products**, and **designs that evolve** with growing understanding and changing environments. This method of work has been adopted by other industries, with the core principles and attitudes generalized for different types of work.
 
 ### Agile Manifesto and Principles
 > We are uncovering better ways of developing software by doing it and helping others to do it. Through this work we have come to value:
@@ -145,14 +145,21 @@ The concept of Agile and its counterpart, Waterfall, originated from software de
 > 12. At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly.
 
 ### Scrum
-To implement an agile culture, scrum is often the tool used to organize teams.
+To implement the Agile model, scrum is often the tool used to organize teams. In the scrum framework, people are grouped into Scrum Teams with a Scrum Master, a Product Owner, and developers. Developers could be generalized to be engineers or whatever role that the Agile model is applied. A product is broken down into smaller tasks ordered by the Product Owner and put into the product backlog. Work is done in periods called Sprints, a cycle where the Sprint is planned, worked on, reviewed for results, and reflected on in a Sprint Retrospective before going to the next iteration. The Scrum framework ensures helps meet the principles of Agile by focusing on short cycles of iteration and feedback, concentrating on working products, and continually improving through retrospectives.
 
 ### Agile vs Waterfall
+Waterfall is the model that is often compared to sprint and one used by many large, traditional engineering organizations. In this model, the project is split into linear phases with reviews that act as a "gate" to the next phase. In Waterfall, all the initial planning is done early on and solidified before moving into design and testing. Testing is done after design and is a distinct phase. In the Agile model, planning, design, and testing are built into each iteration and are done continually. Agile is often credited for being much more flexible and adaptable than Waterfall, able to deliver working products earlier and faster. The Agile model is seen as something that focuses on the _product_ (features) rather than the _project_ (documentation).
 
+### Agile in Purdue Lunabotics
+Purdue Lunabotics has yet to adopt the full Scrum model as this is still experimental even for the broader non-software engineering industry. The principles and mindest of Agile don't need to have Scrum to work, however, and have been encoded in [The Systems Manifesto](https://github.com/PurdueLunabotics/wiki/wiki/Systems#the-systems-manifesto). We aim to focus on providing a flexible and adaptable system of work for the club to compete with and continually improve based on feedback and assessment.
 
 ### Index
 **Agile** - an approach to work that emphasizes adaptability, self-organization, cross-functionality, and continual improvement.  
-**Scrum** - a light framework that helps people, teams, and organizations generate value through adaptive solutions for complex problems.
+**Product Owner** - the person on the Scrum Team accountable for maximizing the value of the product resulting from the work done by the Scrum Team.  
+**Scrum** - a light framework that helps people, teams, and organizations generate value through adaptive solutions for complex problems.  
+**Scrum Master** - the person on the Scrum Team accountable for teaching the principles of Scrum and ensuring proper implementation of Scrum for the team.  
+**Scrum Team** - the smallest unit of organization in the Scrum framework, consisting of 3 to 9 people.  
+**Sprint** - a single work period that is iterated through in the Scrum framework.  
 **Waterfall** - an approach to work that breaks down project lifecycles into linear and distance phases.
 
 ### Resources
