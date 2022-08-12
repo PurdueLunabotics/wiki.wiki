@@ -3,6 +3,7 @@
 [Current Parts List, Needed Parts List, and Extra Info](https://docs.google.com/spreadsheets/d/1FweOkCgJXCnGzXf3KLgmN0RPpDw88rWx7_QS-8AOc6o/edit?usp=sharing )
 
 [System Requirements](https://docs.google.com/document/d/1tu7CYBsbdkxQbjL4_riBawPq5njP3-C1_M7YhAxtXJI/edit?usp=sharing)
+
 **Note: NASA requirements have not been released as of this update, therefore this document has not been updated :)
 
 ***
