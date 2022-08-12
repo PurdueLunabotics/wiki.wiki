@@ -2,6 +2,10 @@
 
 [Current Parts List, Needed Parts List, and Extra Info](https://docs.google.com/spreadsheets/d/1FweOkCgJXCnGzXf3KLgmN0RPpDw88rWx7_QS-8AOc6o/edit?usp=sharing )
 
+***
+## What We do
+Power and hardware deals with the electrical components of the Purdue lunabotics rover. 
+TODO
 
 ***
 ## Parts and Datasheets (Subject to change)
