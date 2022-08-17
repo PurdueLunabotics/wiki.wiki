@@ -10,6 +10,7 @@ Although we are not sure whether the same rocks or craters will be used in the 2
 ### Localization & Mapping
 Tha goal of the Localization & Mapping project is to determine the position of the robot and all the obstacles surrounding the robot in real time.
 ![SLAM](https://www.societyofrobots.com/images/sensors_IRSLAM.gif)
+
 Last year we had an integrated sensor to localize for us, but this year we have to solve this problem from scratch.
 
 **Sensors we currently have:**
@@ -33,7 +34,9 @@ Last year we had an integrated sensor to localize for us, but this year we have 
 
 ### Navigation
 The goal of the navigation project is to plan a path for the robot to go from point A to point B and successfully follow the path.
+
 ![Astar](https://i.gifer.com/9btM.gif)
+
 Currently we have a working RRT path planning algorithm, and have implemented a semi-functional MPC (Model Predictive Control), but both methods / implementations need improvement to be usable by competition time. Below are some methods and resources to consider using for solving the problem of navigation.
 
 **Path Planning Methods:**
