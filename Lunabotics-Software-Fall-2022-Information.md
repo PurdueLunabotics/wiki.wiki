@@ -1,15 +1,14 @@
-# Lunabotics Software Fall 2022 Information
-## Current Semester Projects
+# Current Semester Projects
 For the fall, we have 3 main projects to work on: **perception**, **localization & mapping**, and **navigation**.
 
-### Perception
+## Perception
 There are two main goal of the perception project this semester. The first goal is to be able to detect rocks and craters in the sandpit and determine their 3d positions as pointcloud for processing. The second goal is to use bluetooth sensors to localize our starting position relative to the apriltags at the beginning.
 
 ![Lunabot Pit](http://www.nasa.gov/sites/default/files/thumbnails/image/ksc-20170524-ph_kls01_0175_large.jpg)
 
 Although we are not sure whether the same rocks or craters will be used in the 2023 competition, having working perception code that could be adapted to new data will be essential in autnomously moving.
 
-### Localization & Mapping
+## Localization & Mapping
 Tha goal of the Localization & Mapping project is to determine the position of the robot and all the obstacles surrounding the robot in real time.
 
 ![SLAM](https://www.societyofrobots.com/images/sensors_IRSLAM.gif)
@@ -35,7 +34,7 @@ Last year we had an integrated sensor to localize for us, but this year we have 
 - EKF SLAM
 - GraphSLAM
 
-### Navigation
+## Navigation
 The goal of the navigation project is to plan a path for the robot to go from point A to point B and successfully follow the path.
 
 ![Astar](https://upload.wikimedia.org/wikipedia/commons/5/5d/Astar_progress_animation.gif)
