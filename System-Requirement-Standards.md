@@ -66,14 +66,22 @@ Unnecessary requirements create unnecessary costs and artificially constrain des
 Design goals do not need to follow the same stringent set of rules that requirements do as their purpose is to aid designers with optimization in their design. They are not verifiable and do not go through the approval process. Design goals should be bundled with associated requirements when possible. Ex. "The subsystem shall not exceed 30 A of peak current draw. The subsystem should minimize peak current draw."
 
 # Creating Requirements in ClickUp
-System requirements formally reside in the "System Requirements" folder for the designated design season. Requirements are created as subtasks under the system group that it specifies, or the requirement group that it falls under. **System groups** group requirements under a specific system or subsystem while **requirement groups** organize requirements based on some category. To ensure the creation of requirements that conform to the most recent standards, use the System Requirement template by following the process below:
+System requirements formally reside in the "System Requirements" folder for the designated design season. Requirements are created as subtasks under the system group that it specifies, or the requirement group that it falls under. **System groups** group requirements under a specific system or subsystem while **requirement groups** organize requirements based on some category. To ensure the creation of requirements that conform to the most current standards, follow the process below:
 
-1. Create a new subtask with the requirement's description in the name.
+### If the system group doesn't exist
+1. Create a new task (not subtask) with the system group's name in the name.
+2. Open the task, then add a checklist with the template **System Group Checklist** using "Quick Use."
+
+### If the requirement group doesn't exist
+1. Create a new subtask (not task) with the requirement group's category in the name.
+
+### If requirement/system group exists
+1. Create a new subtask (not task) with the requirement's description in the name.
 2. Open the ellipse menu for the task.
 3. Select **Template Center**.
 4. Click **Browse Templates**.
 5. Select "Quick Use" for the template **System Requirement**.
-6. Open the task, then add a checklist with the template **Requirements Checklist** using "Quick Use."
+6. Open the task, then add a checklist with the template **Requirement Checklist** using "Quick Use."
 
 Dependencies help track how requirements relate to one another. If a requirement is derived from a parent requirement, the child "blocks" the parent and the parent is "waiting" on the child. Set this by adding the respective requirements in the "dependencies" column.
 
@@ -89,16 +97,23 @@ To label the requirement type, task tags can be assigned with the respective req
 
 The ID of the requirement group can be added and chosen at will, but once chosen please don't change it.
 
-# Approving Requirements
-In order for a requirement to pass approval, it must complete the Requirements Checklist. This checklist ensures that the description, justification, and verification sections of the requirement follow the standard above. It also verifies that proper relations with other requirements have been assigned and the proper tags were applied, as described in [the section above](https://github.com/PurdueLunabotics/wiki/wiki/System-Requirement-Standards#creating-requirements-in-clickup). The requirement must also follow grammar conventions and use proper terminology.
+# Approvals
+## Requirements
+In order for a requirement to pass approval, it must complete the Requirement Checklist. This checklist ensures that the description, justification, and verification sections of the requirement follow the standard above. It also verifies that proper relations with other requirements have been assigned and the proper tags were applied, as described in [the section above](https://github.com/PurdueLunabotics/wiki/wiki/System-Requirement-Standards#creating-requirements-in-clickup). The requirement must also follow grammar conventions and use proper terminology.
 
 Once a requirement is approved for the first time, a requirement ID will be assigned and prepended to the description.
+
+## System Groups
+In order for a system group to pass approval, it must complete the System Group Checklist. This checklist ensures that all requirements are approved and that the requirements for the system adequately cover all the different types of requirements. The determination that the requirements are complete will be subjective.
 
 # Maintaining Templates
 This section is for Systems members but is a good reference for all Purdue Lunabotics members.
 
-## Requirements Checklist
-This is the checklist that the System Lead will use to approve a system requirement. The name of the checklist followed the format "Requirements Checklist Rev x" where x is the current revision. If an update needs to be made, save updates to the template "Requirements Checklist." The revision should be incremented every time a change is made. When making a revision, provide instructions to the rest of the team about how to handle their current checklist (ex. restart, use version x as is, remap requirements, etc.).
+## Requirement Checklist
+This is the checklist that the System Lead will use to approve a system requirement. If an update needs to be made, save updates to the template "Requirement Checklist." The revision should be incremented every time a change is made. When making a revision, provide instructions to the rest of the team about how to handle their current checklist (ex. restart, use version x as is, remap requirements, etc.).
+
+## System Group Checklist
+This is the checklist that the System Lead will use to approve a system group. If an update needs to be made, save updates to the template "System Group Checklist." The revision should be incremented every time a change is made. When making a revision, provide instructions to the rest of the team about how to handle their current checklist (ex. restart, use version x as is, remap requirements, etc.).
 
 ## System Requirement
 This is a template for creating a proper system requirement as a task object in ClickUp. When saving a new template, make sure to update the existing template called System Requirement and only save the description.
