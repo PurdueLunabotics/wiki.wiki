@@ -52,6 +52,7 @@ The core of systems engineering really boils down to the process of turning some
 ### Resources
 [Intro to System Diagrams](https://deseng.ryerson.ca/dokuwiki/design:system_diagram)  
 [NASA Systems Engineering Handbook](https://www.nasa.gov/seh/index.html)  
+[NASA Systems Engineering YouTube series for competition](https://youtube.com/playlist?list=PLStC43yAV6zRhiTcHM4x5pF1e-ODXs2Ht)  
 [Systems Engineering Introduction](https://www.youtube.com/playlist?list=PLn8PRpmsu08owzDpgnQr7vo2O-FUQm_fL)  
 [Writing Good Requirements](https://reqexperts.com/wp-content/uploads/2015/07/writing_good_requirements.htm)  
 [V Model Introduction](https://www.youtube.com/playlist?list=PLR4WCkIP2VgPtr2BwJNRYvVd14mEy2cIy)
