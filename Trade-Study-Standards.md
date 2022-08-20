@@ -99,3 +99,11 @@ A comprehensive trade study done when an intuitive solution is not clear and the
 7. Recieve approval from the Chief Engineer for the decision and the Systems Lead for following documentation standards.
 
 # Best Practices
+## Developing Scoring Criteria
+The scoring criteria should be derived from the relevant system requirements and design goals for the system or component of interest. Looking at the numerical requirements associated with them can help with determining what the criteria should evaluate. Scoring can either be a threshold scoring that eliminates a solution if they don't meet a certain threshold or an optimization scoring that favors solutions that better optimize some parameter. Qualitative parameters should be carefully mapped to a numerical counterpart. Ideally, optimization scoring should use a scale from 1 to 5, and all criteria should have the same scoring range. Weights for each criterion should ideally sum to one so that the maximum score is simple to calculate.
+
+## Scoring Solutions
+The people responsible for scoring the solutions should have as little personal investment in the solutions as possible to prevent conflict of interest. When a conflict of interest is unavoidable, employ multiple people to score a solution. Rather than average different scores from different people, try to have multiple people be part of a committee that decides on the scores together when employing multiple people to score a solution.
+
+## Selecting a Winner
+When choosing a solution, the scores that may have resulted from a full trade study provide a piece of strong advice and baseline but should not be the sole factor of consideration. If some external consideration not captured by the criteria were important, then that should also play a role in the decision-making process. Playing the Devil's Advocate helps here to identify potential flaws that may not be reflected by the scores alone. Whatever the winning solution is, be sure to document why it was the winner.
