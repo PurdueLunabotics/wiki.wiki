@@ -11,6 +11,7 @@
 ## Standards/Resources
 ### [System Requirement Standards](https://github.com/PurdueLunabotics/wiki/wiki/System-Requirement-Standards)
 ### [System Diagram Standards](https://github.com/PurdueLunabotics/wiki/wiki/System-Diagram-Standards)
+### [Trade Study Standards](https://github.com/PurdueLunabotics/wiki/wiki/Trade-Study-Standards)
 ### [DFX Standards](https://github.com/PurdueLunabotics/wiki/wiki/DFX-Standards)
 ### [Design Standards](https://github.com/PurdueLunabotics/wiki/wiki/Design-Standards)
 ### [Manufacturing and Assembly Standards](https://github.com/PurdueLunabotics/wiki/wiki/Manufacturing-and-Assembly-Standards)
