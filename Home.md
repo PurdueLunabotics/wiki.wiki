@@ -4,12 +4,10 @@ The wiki's purpose is to centralize technical resources and standards to make it
 
 ### Structure 
 - Subteam pages
-  - Technical information related to the subteam
+  - Information related to subteams
   - Resources and tutorials
 - Resource pages
-  - Design standards
-  - Manufacturing and Assembly standards
-  - Testing standards
+  - Team standards
   - FAQ
 
 ### Contributing
