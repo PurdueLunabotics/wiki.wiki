@@ -40,6 +40,20 @@ Other terms below should be avoided as they are ambiguous:
 When specifying the system of interest, use either "the system," "the subsystem," or the proper name of the system.
 
 Proper grammar rules apply when writing requirements. With regard to units, abbreviate when possible but write them out fully if they are uncommon or might be ambiguous within the context of the requirement.
+
+# Tips for Gathering Requirements
+### Keep in mind the purpose of the system.
+Ultimately, requirements are there to make sure that the purpose of the system can be achieved with as little rework and redesign as possible. If the purpose is questionable, that system may not even be needed, so no requirements need to be gathered.
+
+### Analyze the interfaces.
+Interfaces show how the system will interact with other components and the environment. This can show where the system needs to be hardened against certain noises or interference, as well as where the system can minimize its impact on other systems. This is also a great way to see what other systems expect from the system of interest and how those interactions will be controlled.
+
+### Run through use cases and scenarios.
+Playing out how the system will actually be used can be a great way to visualize and add context to what needs to happen. Isolated interfaces may be too abstract, so walking through the ways the system can use or break can uncover other useful requirements.
+
+### You will never get everything, just do your best now and adjust as needed.
+In the end, it's important to remember that the requirements are there to _minimize_ rework and redesign, not _eliminate_. Requirements, typically written at the beginning of the design process, might not be complete. If someone is determined enough, they will find a way to get around all the requirements written. Treat requirements as a scaffold to help designers create something useful, not a mold that strictly defines the final result.
+
 # Tips for Good Requirements
 
 ### State _what_ is needed, not _how_ it will be accomplished.
