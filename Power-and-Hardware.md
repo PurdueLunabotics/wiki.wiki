@@ -42,8 +42,12 @@ TODO
 ## Wiring Diagram
 TODO
 ***
+## Overall Goals
+[Goals Document](https://docs.google.com/document/d/1EPlHHsoZKjXVAi8x_VjbeCioR2D_IccGW8DJQjY8IQE/edit?usp=sharing)
 
-
+***
+## Budget
+[Ideal budget](https://docs.google.com/spreadsheets/d/10Qk1WaZSckrNqcCO37ak9KlmzB8XyAuAtOCnUI8NIGQ/edit?usp=sharing)
 
 
 
