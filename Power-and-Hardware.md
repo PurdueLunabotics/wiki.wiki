@@ -6,6 +6,8 @@
 
 [To Do List](https://docs.google.com/document/d/1v4twNP_DGSim7GD8XSbjVDId77yQmk3naWOJ525rzTU/edit?usp=sharing)
 
+[Semester plan (tenative)](https://docs.google.com/document/d/1PUvZFDmP1z-kJhObey_7Amz3XfD9OS0qn269L4IitpI/edit?usp=sharing)
+
 ***
 ## What We Do
 Power and hardware works with the electrical components of the Purdue Lunabotics rover. We work with the batteries and motor controllers, and ensure that all parts of the robot, from the motors to the components within the power and hardware box, are receiving the appropriate amount of power. 
