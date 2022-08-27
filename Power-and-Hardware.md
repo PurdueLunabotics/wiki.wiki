@@ -6,6 +6,8 @@
 
 **Note: NASA requirements have not been released as of this update, therefore this document has not been updated
 
+[To Do List](https://docs.google.com/document/d/1v4twNP_DGSim7GD8XSbjVDId77yQmk3naWOJ525rzTU/edit?usp=sharing)
+
 ***
 ## What We Do
 Power and hardware deals with the electrical components of the Purdue lunabotics rover. 
