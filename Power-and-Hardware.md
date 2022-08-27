@@ -2,16 +2,15 @@
 
 [Current Parts List, Needed Parts List, and Extra Info](https://docs.google.com/spreadsheets/d/1FweOkCgJXCnGzXf3KLgmN0RPpDw88rWx7_QS-8AOc6o/edit?usp=sharing )
 
-[System Requirements](https://docs.google.com/document/d/1tu7CYBsbdkxQbjL4_riBawPq5njP3-C1_M7YhAxtXJI/edit?usp=sharing)
-
-**Note: NASA requirements have not been released as of this update, therefore this document has not been updated
+[System Requirements](https://app.clickup.com/2216512/v/li/222164839)
 
 [To Do List](https://docs.google.com/document/d/1v4twNP_DGSim7GD8XSbjVDId77yQmk3naWOJ525rzTU/edit?usp=sharing)
 
 ***
 ## What We Do
-Power and hardware deals with the electrical components of the Purdue lunabotics rover. 
-TODO
+Power and hardware works with the electrical components of the Purdue Lunabotics rover. We work with the batteries and motor controllers, and ensure that all parts of the robot, from the motors to the components within the power and hardware box, are receiving the appropriate amount of power. 
+
+We work closely with the other subteams to ensure that all requirements are met. 
 
 ***
 ## Parts and Datasheets (Subject to change)
@@ -29,6 +28,9 @@ TODO
 
 ## Training
 ### Charging Battery
+
+TODO
+
 ### Beginner Training and Information
 [Parts we use and what they do](https://docs.google.com/document/d/1WF6uYvW3C0_ZJRjSu3gSu3fl0lmfODrrXamJ79CgtFE/edit?usp=sharing)
 
@@ -36,7 +38,7 @@ TODO
 
 ***
 ## Wiring Diagram
-
+TODO
 ***
 
 
