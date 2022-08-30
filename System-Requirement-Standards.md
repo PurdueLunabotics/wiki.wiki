@@ -59,7 +59,7 @@ In the end, it's important to remember that the requirements are there to _minim
 # Tips for Good Requirements
 
 ### State _what_ is needed, not _how_ it will be accomplished.
-This is the basic implementation trap where the design gets written into the requirement. Think of the system of interest as a black box and ask what that black box needs to be able to accomplish. The inner workings are up to the designer.
+This is the basic implementation trap where the design gets written into the requirement. Think of the system of interest as a black box and ask what that black box needs to be able to accomplish. The inner workings are up to the designer. The exception here is that implementation system requirements will necessarily specify how in certain respects.
 
 ### Avoid stating operations as requirements.
 Operations describe how a system will be operated and do not describe clearly what is required and are difficult to verify. Require the functions that need to work for the operation to be successful, not the operation itself. Should context be necessary, use "will" to denote intended usage.
