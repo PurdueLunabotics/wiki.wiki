@@ -8,6 +8,11 @@ There are two main goal of the perception project this semester. The first goal 
 
 Although we are not sure whether the same rocks or craters will be used in the 2023 competition, having working perception code that could be adapted to new data will be essential in autnomously moving.
 
+Object detection methods:
+- Color Filtering
+- Model Training (ex. Yolov5)
+- Thermal Cameras (heat signatures)
+
 ## Localization & Mapping
 Tha goal of the Localization & Mapping project is to determine the position of the robot and all the obstacles surrounding the robot in real time.
 
