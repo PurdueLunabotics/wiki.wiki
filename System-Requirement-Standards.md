@@ -82,7 +82,7 @@ When the requirement is unclear due to terminology, it becomes unverifiable. Com
 Unnecessary requirements create unnecessary costs and artificially constrain designs. When justifying the requirement, ask what larger goal it serves and if that goal can be achieved without this requirement being met.
 
 # A Note About Design Goals
-Design goals follow the same rules that requirements do, however, they are not verifiable. Rather than a "verification" section, that section will be termed the "measurement" section that is functionally the same but indicates no validation is required for the part. Design goals act as separate entities, just like requirements. Ex. "The subsystem should minimize peak current draw."
+Design goals follow the same rules that requirements do, however, they are not verifiable. Rather than a "verification" section, that section will be termed the "measurement" section that is functionally the same but indicates validation of systems will not require this assessment. Design goals act as separate entities, just like requirements. Ex. "The subsystem should minimize peak current draw."
 
 # Creating Requirements in Google Docs
 System requirements formally reside in a document called "[System Name] System Requirements" in the top-level folder for the system. Requirements are created as subtasks under the system group that it specifies, or the requirement group that it falls under. To ensure the creation of requirements that conform to the most current standards, follow the process below:
