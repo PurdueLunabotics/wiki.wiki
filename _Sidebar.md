@@ -2,7 +2,7 @@
 ### [Home](https://github.com/PurdueLunabotics/wiki/wiki)
 ## Subteams
 ### [Drivetrain](https://github.com/PurdueLunabotics/wiki/wiki/Drivetrain)
-### Special Mechanical
+### Excavation and Deposition
 ### [Power and Hardware](https://github.com/PurdueLunabotics/wiki/wiki/Power-and-Hardware)
 ### [Software](https://github.com/PurdueLunabotics/wiki/wiki/Software)
 ### [Systems](https://github.com/PurdueLunabotics/wiki/wiki/Systems)
@@ -15,6 +15,5 @@
 ### [DFX Standards](https://github.com/PurdueLunabotics/wiki/wiki/DFX-Standards)
 ### [Design Standards](https://github.com/PurdueLunabotics/wiki/wiki/Design-Standards)
 ### [Manufacturing and Assembly Standards](https://github.com/PurdueLunabotics/wiki/wiki/Manufacturing-and-Assembly-Standards)
-### [Testing Standards](https://github.com/PurdueLunabotics/wiki/wiki/Testing-Standards)
 ### [FAQ](https://github.com/PurdueLunabotics/wiki/wiki/FAQ)
 ### Past competition Resources
