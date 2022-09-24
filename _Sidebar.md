@@ -16,4 +16,4 @@
 ### [Design Standards](https://github.com/PurdueLunabotics/wiki/wiki/Design-Standards)
 ### [Manufacturing and Assembly Standards](https://github.com/PurdueLunabotics/wiki/wiki/Manufacturing-and-Assembly-Standards)
 ### [FAQ](https://github.com/PurdueLunabotics/wiki/wiki/FAQ)
-### Past competition Resources
+### [Past Competition Resources](https://github.com/PurdueLunabotics/wiki/wiki/Past-Competition-Resources)
