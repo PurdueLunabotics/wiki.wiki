@@ -25,6 +25,24 @@ The duty of systems to the club falls under two categories, listed below with a 
 * Expediting verification and validation
 * Provide and hear feedback for and from other subteams where others are unable to
 
+# Roles
+As a small subteam, it doesn't really make sense to have project leads, but each person will have a role to play with their respective responsibilities. Members may serve multiple roles.
+
+### Procurement Officer
+Procurement Officers are responsible for ensuring the procurement of manufacturing materials is properly conducted by the rest of the team. Procurement Officers work closely with the Treasurer, President, and Vice President to streamline expensive orders, with the aim of reducing financial waste and scheduling errors. Communicating with vendors may be necessary, and the management of forms, templates, wikis, and databases is delegated to Procurement Officers.
+
+### Standards Architect
+Standards Architects are responsible for maintaining the Design Standards and the Manufacturing and Assembly Standards. Standards Architects will also maintain and manage the Standard Parts Catalogue. Candidates must show proficiency in CAD design, manufacturing processes, and technical analysis.
+
+### Editor
+Editors are the only other people allowed to write content into Systems deliverables for NASA, usually the Project Management Plan and the Systems Engineering Paper. Editors must have substantial technical writing proficiency, as well as a solid understanding of the mechanics and processes for the Systems subteam. Writing proficiency will not be trained, but Systems knowledge may be trained should the Systems Lead determine the writing ability of the candidate is adequate.
+
+### Proxy Reviewer
+Proxy Reviewers are the only other people allowed to sign off on DFX checklists in place of the Systems Lead with their own name. Questions from other team members regarding the DFX checklist will be the collective responsibility of the Systems Lead and the Proxy Reviewers to answer. Before being granted this position, candidates must complete a training session taught by the Systems Lead on the purpose and function of the DFX checklist.
+
+### Assistant
+This role is the default role for members joining the Systems subteam. Assistants help with administrative tasks and other miscellaneous tasks that the Systems Lead or other roles might need to delegate. Assistants may also aid other subteams but must receive the Systems Lead's approval before leaving to work with another subteam.
+
 # Core Concepts of Systems
 ## Systems Engineering
 ### What is Systems Engineering?
