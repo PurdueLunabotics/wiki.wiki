@@ -32,7 +32,7 @@ As a small subteam, it doesn't really make sense to have project leads, but each
 Procurement Officers are responsible for ensuring the procurement of manufacturing materials is properly conducted by the rest of the team. Procurement Officers work closely with the Treasurer, President, and Vice President to streamline expensive orders, with the aim of reducing financial waste and scheduling errors. Communicating with vendors may be necessary, and the management of forms, templates, wikis, and databases is delegated to Procurement Officers.
 
 ### Standards Architect
-Standards Architects are responsible for maintaining the Design Standards and the Manufacturing and Assembly Standards. Standards Architects will also maintain and manage the Standard Parts Catalogue. Candidates must show proficiency in CAD design, manufacturing processes, and technical analysis.
+Standards Architects are responsible for working closely with the Chief Engineer and Fabrication Lead to maintain the Design Standards and the Manufacturing and Assembly Standards Standards Architects will also maintain and manage the Standard Parts Catalogue. Candidates must show proficiency in CAD design, manufacturing processes, and technical analysis.
 
 ### Editor
 Editors are the only other people allowed to write content into Systems deliverables for NASA, usually the Project Management Plan and the Systems Engineering Paper. Editors must have substantial technical writing proficiency, as well as a solid understanding of the mechanics and processes for the Systems subteam. Writing proficiency will not be trained, but Systems knowledge may be trained should the Systems Lead determine the writing ability of the candidate is adequate.
