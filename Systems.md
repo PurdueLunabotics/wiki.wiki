@@ -40,8 +40,8 @@ Editors are the only other people allowed to write content into Systems delivera
 ### Proxy Reviewer
 Proxy Reviewers are the only other people allowed to sign off on DFX checklists in place of the Systems Lead with their own name. Questions from other team members regarding the DFX checklist will be the collective responsibility of the Systems Lead and the Proxy Reviewers to answer. Before being granted this position, candidates must complete a training session taught by the Systems Lead on the purpose and function of the DFX checklist.
 
-### Assistant
-This role is the default role for members joining the Systems subteam. Assistants help with administrative tasks and other miscellaneous tasks that the Systems Lead or other roles might need to delegate. Assistants may also aid other subteams but must receive the Systems Lead's approval before leaving to work with another subteam.
+### Operations Assistant
+This role is the default role for members joining the Systems subteam. Operations assistants help with administrative tasks and other miscellaneous tasks that the Systems Lead or other roles might need to delegate. Operations assistants may also aid other subteams but must receive the Systems Lead's or the Fabrication Lead's approval before leaving to work with another subteam.
 
 # Core Concepts of Systems
 ## Systems Engineering
