@@ -22,7 +22,7 @@ OR
 
 ### Subteam Parts
 
-In subteamteam assembly only or in multiple project team assemblies 
+In subteamteam assembly only or in multiple project team assemblies  
 [subteam letter]_PRT_001_CommonName.sldprt
 
 In a numbered and named project team assembly or in multiple project team sub-assemblies 
