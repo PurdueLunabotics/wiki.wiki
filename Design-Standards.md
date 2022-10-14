@@ -1,44 +1,50 @@
-## Naming Conventions
+# Naming Conventions
+## Important Placeholders
+### System Code [Code]
+This is the code representing the system (and likely the folder) that the part or assembly is in.
 
-project team codes are 3 letters  
-sub-assembly codes are 4 letter alternatives to a common name
+D - Drivetrain  
+DD - Drive  
+DF - Frame  
+E - Ex-Dep  
+EE - Excavation  
+ED - Deposition  
+PH - P&H  
+S - Software
 
-### Top Level / Multi-Team assemblies  
+### Part Type [Type]
+This is an identifier to more clearly tell whether a file is an assembly or a part.
 
-[subteam 1 letter]\_[subteam 2 letter]\_ASM\_CommonName.sldasm  
+PRT - Part  
+ASM - Assembly
+
+### Number [Number]
+A three-digit number that is unique to its system code.
+
+### Common Name [CommonName]
+A `camelCase` string that describes the file in any way unless otherwise restricted or specified below or by leadership. Do not use underscores.
+
+## Top Level / Multi-Team Files
+[Code 1]\_[Code 2]\_[Type]\_[Number]\_[CommonName]
+
+The essence is to combine the relevant codes up front with underscores.  
+CommonName should include the version number (v##) or date created (mm-dd-yy) at the end of the name or as the entire name.
+
+## Subteam Assemblies
+[Code]\_ASM\_[Number]\_[CommonName]  
 OR  
-[subteam 1 letter]\_[subteam 2 letter]\_[subteam 2 project team code]\_ASM\_CommonName.sldasm  
-CommonName should include version number (v##) or date created (10-15-22) at the end of the name or as the entire name
+[Code]\_[AssemblyCode]\_ASM
 
-### Subteam Assemblies
+The Assembly Code is an optional code that leads may choose to use for differentiating and organizing assemblies with many layers.
 
-[Subteam Letter]\_ASM\_001\_CommonName.sldasm
-
-For project team assemblies:  
-[Subteam Letter]\_[project team Code]\_ASM\_001\_CommonName.sldasm  
+## Subteam Parts
+[Code]\_PRT\_[Number]\_[CommonName]  
 OR  
-[Subteam Letter]\_[project team code]\_[sub-assembly code]\_ASM.sldasm  
-(code vs name and number is up to project leads)
+[Code]\_[AssemblyCode]\_PRT\_[Number]\_[CommonName]
 
-### Subteam Parts
+## Comercial-Off-the-Shelf (COTS) Parts
 
-In subteamteam assembly only or in multiple project team assemblies  
-[subteam letter]_PRT_001_CommonName.sldprt
+[SupplierCode]\_[CatalogNumber]\_[CommonName]
 
-In a numbered and named project team assembly or in multiple project team sub-assemblies 
-[subteam letter]_[project team code]_PRT_001_CommonName.sldprt
-
-In a project team sub assembly with a code  
-[subteam letter]\_[project team code]\_[sub-assembly code]_PRT_001_CommonName.sldprt
-
-### Comercial Off the Shelf (COTS) Parts
-
-[Supplier Code]_[Catalog Number]_CommonName.sldprt
-
-### Standard Parts (Fasteners)
-
-[Size]-[Thread]x[length (in)]\_CommonName.sldprt  
-
-## Standards
-
-## Tutorials
+## Standard Parts (Fasteners)
+[Size]-[Thread]x[Length]\_[FastenerDescription]
