@@ -27,8 +27,7 @@ A `camelCase` string that describes the file in any way unless otherwise restric
 ## Top Level / Multi-Team Files
 [Code 1]\_[Code 2]\_[Type]\_[Number]\_[CommonName]
 
-The essence is to combine the relevant codes up front with underscores.  
-CommonName should include the version number (v##) or date created (mm-dd-yy) at the end of the name or as the entire name.
+The essence is to combine the relevant codes up front with underscores.
 
 ## Subteam Assemblies
 [Code]\_ASM\_[Number]\_[CommonName]  
