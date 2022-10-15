@@ -22,24 +22,15 @@ ASM - Assembly
 A three-digit number that is unique to its system code.
 
 ### Common Name [CommonName]
-A `camelCase` string that describes the file in any way unless otherwise restricted or specified below or by leadership. Do not use underscores.
+A `PascalCase` string that describes the file in any way unless otherwise restricted or specified below or by leadership. Do not use underscores.
 
 ## Top Level / Multi-Team Files
 [Code 1]\_[Code 2]\_[Type]\_[Number]\_[CommonName]
 
 The essence is to combine the relevant codes up front with underscores.
 
-## Subteam Assemblies
-[Code]\_ASM\_[Number]\_[CommonName]  
-OR  
-[Code]\_[AssemblyCode]\_ASM
-
-The Assembly Code is an optional code that leads may choose to use for differentiating and organizing assemblies with many layers.
-
-## Subteam Parts
-[Code]\_PRT\_[Number]\_[CommonName]  
-OR  
-[Code]\_[AssemblyCode]\_PRT\_[Number]\_[CommonName]
+## Subteam Assemblies and Parts
+[Code]\_[Type]\_[Number]\_[CommonName]  
 
 ## Comercial-Off-the-Shelf (COTS) Parts
 
