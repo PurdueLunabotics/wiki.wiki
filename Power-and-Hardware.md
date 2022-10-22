@@ -23,7 +23,7 @@ We work closely with the other subteams to ensure that all requirements are met.
 ## Parts and Datasheets (Subject to change)
 * Motor Controllers
   * [Green Controller](https://www.cytron.io/p-10amp-5v-30v-dc-motor-driver-2-channels)
-  * Sabertooth Controller (Need link)
+  * Sabertooth Controller (https://www.dimensionengineering.com/products/sabertooth2x32)
 * PCB
 * Jetson
 * Teensy Pinout
@@ -45,7 +45,8 @@ TODO
 
 ***
 ## Wiring Diagram
-TODO
+
+
 ***
 
 
