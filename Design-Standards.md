@@ -38,3 +38,6 @@ The essence is to combine the relevant codes up front with underscores.
 
 ## Standard Parts (Fasteners)
 [Size]-[Thread]x[Length]\_[FastenerDescription]
+
+# Infographic
+![](https://github.com/PurdueLunabotics/wiki/blob/master/wiki-images/Naming%20Convention.jpg)
