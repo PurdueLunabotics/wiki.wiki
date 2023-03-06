@@ -23,7 +23,6 @@ A simplified trade study to capture decisions made quickly and from intuition/ex
 - Relative ranking of the other solutions compared to the winner
 - People involved in the process (at all)
 - Who made the decision
-- Date the decision was made
 - Chief Engineer and Systems Lead approvals
 
 ### Process
@@ -31,7 +30,7 @@ A simplified trade study to capture decisions made quickly and from intuition/ex
 2. Identify and/or brainstorm solutions.
 3. Evaluate the solutions.
 4. Identify the winning solution.
-5. Recieve approval from the Chief Engineer for the decision and the Systems Lead for following documentation standards.
+5. Receive approval from the Chief Engineer for the decision and the Systems Lead for following documentation standards.
 - Alternatively, if applied retroactively simply document the elements as accurately as possible and obtain the Chief Engineer's and Systems Lead's approvals.
 
 ## Full Preemptive
@@ -65,7 +64,7 @@ A comprehensive trade study done in anticipation of a complex decision to be mad
 5. Score the solutions based on the scoring criteria, noting who scored what solution.
 6. Decide on a winning solution based on the scoring results, combined with other experiential factors.
 7. Document who made the decision and what the rationale behind the decision was, along with the date the decision was made.
-8. Recieve approval from the Chief Engineer for the decision and the Systems Lead for following documentation standards.
+8. Receive approval from the Chief Engineer for the decision and the Systems Lead for following documentation standards.
 
 ## Full Reactive
 ### Purpose
@@ -96,7 +95,7 @@ A comprehensive trade study done when an intuitive solution is not clear and the
 4. Score the solutions based on the scoring criteria, noting who scored what solution.
 5. Decide on a winning solution based on the scoring results, combined with other experiential factors.
 6. Document who made the decision and what the rationale behind the decision was, along with the date the decision was made.
-7. Recieve approval from the Chief Engineer for the decision and the Systems Lead for following documentation standards.
+7. Receive approval from the Chief Engineer for the decision and the Systems Lead for following documentation standards.
 
 # Best Practices
 ## Developing Scoring Criteria
@@ -106,4 +105,4 @@ The scoring criteria should be derived from the relevant system requirements and
 The people responsible for scoring the solutions should have as little personal investment in the solutions as possible to prevent conflict of interest. When a conflict of interest is unavoidable, employ multiple people to score a solution. Rather than average different scores from different people, try to have multiple people be part of a committee that decides on the scores together when employing multiple people to score a solution.
 
 ## Selecting a Winner
-When choosing a solution, the scores that may have resulted from a full trade study provide a piece of strong advice and baseline but should not be the sole factor of consideration. If some external consideration not captured by the criteria were important, then that should also play a role in the decision-making process. Playing the Devil's Advocate helps here to identify potential flaws that may not be reflected by the scores alone. Whatever the winning solution is, be sure to document why it was the winner.
+When choosing a solution, the scores that may have resulted from a full trade study provide a piece of strong advice and baseline but should not be the sole factor of consideration. If some external considerations not captured by the criteria were important, then that should also play a role in the decision-making process. Playing the Devil's Advocate helps here to identify potential flaws that may not be reflected by the scores alone. Whatever the winning solution is, be sure to document why it was the winner.
