@@ -15,7 +15,7 @@
 
 #### Responsibilities
 - getting fast (enough), reliable interfacing with sensors and motors
-- making prototype electrical systems to test firmware
+  - making prototype electrical systems to test firmware
 - keeping the chief engineer updated with the sensors needed (communicate with algorithms lead on this to ensure a control method is chosen prior to finalizing)
 - know the electrical system well and common pitfalls we ran into in previous years
   - the electrical team can miss things, so you should know it just as well as them, and common sources of system failure when things break
