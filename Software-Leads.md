@@ -9,12 +9,13 @@
 ## Algorithms
 
 #### Responsibilities
-- understand core algorithms for each subsystem, their current performance (measured through sim and real tests)
+- understand core algorithms for each subsystem, their current performance and limitations (measured through sim and real tests)
 
 ## Firmware/Integration
 
 #### Responsibilities
 - getting fast, reliable interfacing with sensors and motors
+- making prototype electrical systems to test firmware
 - keeping the chief engineer updated with the sensors needed (communicate with algorithms lead on this to ensure a control method is chosen prior to finalizing)
 - know the electrical system well and common pitfalls we ran into in previous years
  - it is very common for the electrical team to miss things, so you should know it just as well as them
