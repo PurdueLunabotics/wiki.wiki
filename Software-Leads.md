@@ -1,15 +1,19 @@
 ## Software 
 #### General Responsibilities
+- **know the system requirements** and communicate them with the team
+  - what the robot needs to do and any limitations
+  - get this info from rules and talking with chief engineer/rest of team
+- be able to know when/what tests are required and how to carry them out
+  - ensures current performance of a system is known (more critical with firmware)
 - know how to bringup system (go from robot turned off -> code running)
-- know how to use git/Github and [standards.md](https://github.com/PurdueLunabotics/purdue_lunabotics/blob/master/contributing.md)  ( minimize vacation time in git hell)
-- know the system requirements (what the robot needs to do and any limitations, get this info from rules and talking with chief engineer/rest of team)
-- be able to know what tests are required (and how to carry them out) to determine the performance of a subsystem
+- know how to use git/Github and [standards.md](https://github.com/PurdueLunabotics/purdue_lunabotics/blob/master/contributing.md) (minimize vacation time in git hell)
 - effectively teach and delegate tasks to new and returning members
+- upload rosbag data from tests to drive
 
 ## Algorithms
 
 #### Responsibilities
-- understand core algorithms for each subsystem, their current performance and limitations (measured through sim and real tests)
+- understand core algorithms for each subsystem, their limitations, and current performance (measured through sim and real tests)
 
 ## Firmware/Integration
 
