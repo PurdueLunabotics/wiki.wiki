@@ -14,11 +14,12 @@
 ## Firmware/Integration
 
 #### Responsibilities
-- getting fast, reliable interfacing with sensors and motors
+- getting fast (enough), reliable interfacing with sensors and motors
 - making prototype electrical systems to test firmware
 - keeping the chief engineer updated with the sensors needed (communicate with algorithms lead on this to ensure a control method is chosen prior to finalizing)
 - know the electrical system well and common pitfalls we ran into in previous years
  - it is very common for the electrical team to miss things, so you should know it just as well as them
+ - may need to do some soldering and quick electrical fixes (aka being a wartime P&H lead)
 
 
 
