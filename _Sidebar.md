@@ -1,5 +1,6 @@
 # Purdue Lunabotics Wiki
 ### [Home](https://github.com/PurdueLunabotics/wiki/wiki)
+### [Engineering Reviews](https://github.com/PurdueLunabotics/wiki/wiki/Engineering-Reviews)
 ## Subteams
 ### [Drivetrain](https://github.com/PurdueLunabotics/wiki/wiki/Drivetrain)
 ### Excavation and Deposition
@@ -10,7 +11,7 @@
 
 ## Standards/Resources
 ### [System Requirement Standards](https://github.com/PurdueLunabotics/wiki/wiki/System-Requirement-Standards)
-### [System Diagram Standards](https://github.com/PurdueLunabotics/wiki/wiki/System-Diagram-Standards)
+### [System Architecture Guidelines](https://github.com/PurdueLunabotics/wiki/wiki/System-Diagram-Standards)
 ### [Trade Study Standards](https://github.com/PurdueLunabotics/wiki/wiki/Trade-Study-Standards)
 ### [DFX Standards](https://github.com/PurdueLunabotics/wiki/wiki/DFX-Standards)
 ### [Design Standards](https://github.com/PurdueLunabotics/wiki/wiki/Design-Standards)
