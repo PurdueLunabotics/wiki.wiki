@@ -10,6 +10,7 @@
 ### [VIP](https://github.com/PurdueLunabotics/wiki/wiki/VIP)
 
 ## Standards/Resources
+### [Stakeholder Requirement Standards](https://github.com/PurdueLunabotics/wiki/wiki/Stakeholder-Requirement-Standards)
 ### [System Requirement Standards](https://github.com/PurdueLunabotics/wiki/wiki/System-Requirement-Standards)
 ### [System Architecture Guidelines](https://github.com/PurdueLunabotics/wiki/wiki/System-Diagram-Standards)
 ### [Trade Study Standards](https://github.com/PurdueLunabotics/wiki/wiki/Trade-Study-Standards)
