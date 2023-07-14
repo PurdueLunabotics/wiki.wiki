@@ -1,5 +1,5 @@
 # Purpose
-Engineering reviews serve as important milestones for the team to aim for to ensure on-time deliverable completion and completeness of work. By specifying specific deadlines and intermediate deliverables expected by then, club members can spend efforts on the tasks on hand while leadership can track progress and implement changes should that be necessary.
+Engineering reviews serve as important milestones for the team to aim for to ensure on-time deliverable completion and completeness of work. By specifying concrete deadlines and intermediate deliverables expected by the deadlines, club members can spend efforts on the tasks on hand while leadership can track progress and implement changes should that be necessary.
 
 # Our Reviews
 Each review will have the following attributes defined:
@@ -215,7 +215,7 @@ Within two to three (2-3) weeks before Proof of Life is due
 - Preliminary designs
 - Procurement process
 - Reuse approach - A form about what technologies/materials will be reused from previous years, and what could be reused in the future
-- Stakeholder requirements
+- [Stakeholder requirements](https://github.com/PurdueLunabotics/wiki/wiki/Stakeholder-Requirement-Standards)
 - Standard parts catalog
 - Supporting analyses - Includes FEA, calculations, etc.
 - [System architecture](https://github.com/PurdueLunabotics/wiki/wiki/System-Diagram-Standards)
