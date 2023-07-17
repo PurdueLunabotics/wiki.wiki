@@ -1,5 +1,5 @@
-# The Systems Manifesto
-We are developing better ways to coordinate the efforts of Purdue Lunabotics in our mission to deliver a robotic system and supplemental documentation for NASA. Through our collective experience, we have come to value:
+# The Operations Manifesto
+We are developing better ways to coordinate the operational efforts of Purdue Lunabotics in our mission to deliver a robotic system and supplemental documentation for NASA. Through our collective experience, we have come to value:
 * Ensuring **continuous feedback and collaboration** from all stakeholders
   * Cross-subteam communication should be frequent and not require escalation through chains of command
 * Measuring progress by **working prototypes/models**
@@ -43,7 +43,7 @@ Proxy Reviewers are the only other people allowed to sign off on DFX checklists 
 ### Operations Assistant
 This role is the default role for members joining the Systems subteam. Operations assistants help with administrative tasks and other miscellaneous tasks that the Systems Lead or other roles might need to delegate. Operations assistants may also aid other subteams but must receive the Systems Lead's or the Fabrication Lead's approval before leaving to work with another subteam.
 
-# Core Concepts of Systems
+# Core Concepts of Operations
 ## Systems Engineering
 ### What is Systems Engineering?
 Imagine you're part of an organization of 50,000 engineers, scientists, technicians, developers, and numerous other support functions aiming to send a light sail spacecraft to a star system 50 light-years away, propelled by a space-based laser array up to 5% the speed of light. You're an engineer on the team developing the grinding machines to polish the mirrors for the lasers. What's a good way to make sure the machine ends up helping the overall mission? How do we make sure that the components we're making and buying don't end up creating an expensive trash fire? Enter systems engineering.
