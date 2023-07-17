@@ -46,7 +46,7 @@ To review technical concepts to streamline development efforts and establish ini
 - System architecture (Engineering subteams)
 - Reuse approach (Engineering subteams)
 - Preliminary BOM (All subteams)
-- Technical indicator allocation (Engineering subteams)
+- TPM allocation (Engineering subteams)
 - Technical risks/opportunities (Engineering subteams)
 
 ### Results
@@ -64,7 +64,7 @@ Within a (1) week before team proposals are due
 
 ### Agenda Outline
 1. Operations will present stakeholder requirements and receive feedback
-2. Engineering subteams will present their system architecture, technical indicator allocations, and technical risks/opportunities and receive feedback
+2. Engineering subteams will present their system architecture, TPM allocations, and technical risks/opportunities and receive feedback
 3. President/Vice will present an updated schedule, any important information, and final remarks
 
 ## System Requirements Review (SRR)
@@ -77,7 +77,7 @@ To ensure system requirements are valid, adequate, and satisfy stakeholder requi
 - Project risks/opportunities and mitigation/realization plans (Operations)
 - System requirements (Engineering subteams)
 - Technical mitigation/realization plans (Engineering subteams)
-- Updated technical indicator allocation (Engineering subteams)
+- Updated TPM allocation (Engineering subteams)
 - Updated technical risks/opportunities (Engineering subteams)
 
 ### Results
@@ -210,7 +210,6 @@ Within two to three (2-3) weeks before Proof of Life is due
 - Engineering BOM
 - Final designs
 - Manufacturing schedule
-- Mitigation/realization plans
 - Preliminary BOM - Rough estimates for budget purposes
 - Preliminary designs
 - Procurement process
@@ -220,7 +219,7 @@ Within two to three (2-3) weeks before Proof of Life is due
 - Supporting analyses - Includes FEA, calculations, etc.
 - [System architecture](https://github.com/PurdueLunabotics/wiki/wiki/System-Diagram-Standards)
 - [System requirements](https://github.com/PurdueLunabotics/wiki/wiki/System-Requirement-Standards)
-- Technical indicator allocation
-- Technical risks/opportunities
+- Technical performance measure (TPM) allocation - Technical quantities derived from system requirements that should be tracked regularly to ensure major design issues are caught well in advance
+- Technical risks/opportunities and mitigation/realization plans
 - Testing plans - testing schedule 
 - [Trade studies](https://github.com/PurdueLunabotics/wiki/wiki/Trade-Study-Standards)
