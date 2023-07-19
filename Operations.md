@@ -12,36 +12,38 @@ We are developing better ways to coordinate the operational efforts of Purdue Lu
   * The current plan is never correct, it can only get less wrong
 
 # Our Responsibilities
-The duty of systems to the club falls under two categories, listed below with a description of the category and what fits in that category.
+The duty of operations to the club can be captured with the three industry roles/functions that this subteam encompasses:
 
-### Products - The systems that we are responsible for maintaining, improving, and curating.
-* Knowledge management (Google Drive, Wiki)
-* Productivity system (ClickUp, Google Drive)
-* Templates, guides, and standards (ClickUp templates, Standard Parts Catalog, Wiki)
+### Systems Engineering
+- Assist the rest of the team in following the engineering design processes
+- Keep track of TPMs and implement corrective actions for concerning discrepancies or trends
+- Maintaining the engineering lifecycle for the team
 
-### Services - The initiatives we take to help the rest of the team.
-* Advocating for underrepresented stakeholders in decision making
-* Aligning work with requirements
-* Expediting verification and validation
-* Provide and hear feedback for and from other subteams where others are unable to
+### Project Management
+- Ensure the team schedule doesn't slip, and implement corrective actions if it does
+- Maintain the task management system (ClickUp)
+
+### Standardization
+- Maintain the Standard Parts Catalog
+- Maintain the templates, guides, and standards for the team
 
 # Roles
 As a small subteam, it doesn't really make sense to have project leads, but each person will have a role to play with their respective responsibilities. Members may serve multiple roles.
 
-### Procurement Officer
-Procurement Officers are responsible for ensuring the procurement of manufacturing materials is properly conducted by the rest of the team. Procurement Officers work closely with the Treasurer, President, and Vice President to streamline expensive orders, with the aim of reducing financial waste and scheduling errors. Communicating with vendors may be necessary, and the management of forms, templates, wikis, and databases is delegated to Procurement Officers.
-
-### Standards Architect
-Standards Architects are responsible for working closely with the Chief Engineer and Fabrication Lead to maintain the Design Standards and the Manufacturing and Assembly Standards Standards Architects will also maintain and manage the Standard Parts Catalogue. Candidates must show proficiency in CAD design, manufacturing processes, and technical analysis.
+### Operations Assistant
+This role is the default role for members joining the Operations subteam. Operations assistants help with administrative tasks and other miscellaneous tasks that the Operations Lead or other members of leadership might need to delegate. Operations assistants may also aid other subteams but must receive the Operations or Fabrication Lead's approval before leaving to work with another subteam.
 
 ### Editor
-Editors are the only other people allowed to write content into Systems deliverables for NASA, usually the Project Management Plan and the Systems Engineering Paper. Editors must have substantial technical writing proficiency, as well as a solid understanding of the mechanics and processes for the Systems subteam. Writing proficiency will not be trained, but Systems knowledge may be trained should the Systems Lead determine the writing ability of the candidate is adequate.
+Editors are the only people other than the Operations Lead allowed to directly edit Operations deliverables for NASA (usually the Project Management Plan and the Systems Engineering Paper). Editors must have substantial technical writing proficiency, as well as a solid understanding of the mechanics and processes of the Operations subteam. Writing proficiency will not be trained, but Operations-specific knowledge may be trained should the Operations Lead determine the writing ability of the candidate is adequate.
 
 ### Proxy Reviewer
-Proxy Reviewers are the only other people allowed to sign off on DFX checklists in place of the Systems Lead with their own name. Questions from other team members regarding the DFX checklist will be the collective responsibility of the Systems Lead and the Proxy Reviewers to answer. Before being granted this position, candidates must complete a training session taught by the Systems Lead on the purpose and function of the DFX checklist.
+Proxy Reviewers are the only people other than the Operations Lead allowed to sign off on checklists. Questions from other team members regarding checklists will be the collective responsibility of the Operations Lead and the Proxy Reviewers to answer. Before being granted this position, candidates must complete a training session taught by the Operations Lead on the purpose and function of each checklist and demonstrate proficiency in understanding how the checklist ties into the engineering lifecycle.
 
-### Operations Assistant
-This role is the default role for members joining the Systems subteam. Operations assistants help with administrative tasks and other miscellaneous tasks that the Systems Lead or other roles might need to delegate. Operations assistants may also aid other subteams but must receive the Systems Lead's or the Fabrication Lead's approval before leaving to work with another subteam.
+### Project Manager
+Project Managers are the only people other than members of leadership allowed to modify the official team schedule. Keeping the schedule up to date and the team on schedule will be the collective responsibility of the Operations Lead, (Vice) President, and Project Managers. Before being granted this position, candidates must complete training on the task management system (ClickUp) and demonstrate proficiency in communicating cross-subteam.
+
+### Standards Architect
+Standards Architects are responsible for working closely with the Chief Engineer and Fabrication Lead to maintain the Design Standards and the Manufacturing and Assembly Standards. Standards Architects will also maintain and manage the Standard Parts Catalog. Candidates must show proficiency in CAD design, manufacturing processes, and technical analysis.
 
 # Core Concepts of Operations
 ## Systems Engineering
