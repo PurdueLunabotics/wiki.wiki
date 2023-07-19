@@ -231,6 +231,5 @@ Within two to three (2-3) weeks before Proof of Life is due
 - [System architecture](https://github.com/PurdueLunabotics/wiki/wiki/System-Diagram-Standards)
 - [System requirements](https://github.com/PurdueLunabotics/wiki/wiki/System-Requirement-Standards)
 - Technical performance measure (TPM) allocation - Technical quantities derived from system requirements that should be tracked regularly to ensure major design issues are caught well in advance
-- Technical risks/opportunities and mitigation/realization plans
-- Testing plans - testing schedule 
+- Testing plans - Testing schedule and instruction details
 - [Trade studies](https://github.com/PurdueLunabotics/wiki/wiki/Trade-Study-Standards)
