@@ -47,17 +47,17 @@ To review technical concepts to streamline development efforts and establish ini
 ### Criteria
 |Entrance Criteria|Responsible Party|
 |:---|:---|
+|DFMEA|Engineering subteams|
+|Initial budget request|All subteams|
 |Stakeholder requirements|Operations|
 |System architecture|Engineering subteams|
 |Reuse approach|Engineering subteams|
-|Preliminary BOM|All subteams|
 |TPM allocation|Engineering subteams|
-|Technical risks/opportunities|Engineering subteams|
 
 ### Results
 - Path to finalized stakeholder requirements
 - Feedback on system architecture
-- Initial budget request
+- Confirmed initial budget request
 
 ### Participants
 - Club supervisor
@@ -69,7 +69,7 @@ Within a (1) week before team proposals are due
 
 ### Agenda Outline
 1. Operations will present stakeholder requirements and receive feedback
-2. Engineering subteams will present their system architecture, TPM allocations, and technical risks/opportunities and receive feedback
+2. Engineering subteams will present their system architecture, TPM allocations, and DFMEA, and receive feedback
 3. President/Vice will present an updated schedule, any important information, and final remarks
 
 ## System Requirements Review (SRR)
@@ -80,12 +80,9 @@ To ensure system requirements are valid and adequate, and satisfy stakeholder re
 ### Criteria
 |Entrance Criteria|Responsible Party|
 |:---|:---|
-|Funding risks/opportunities and mitigation/realization plans|Business|
-|Project risks/opportunities and mitigation/realization plans|Operations|
 |System requirements|Engineering subteams|
 |Technical mitigation/realization plans|Engineering subteams|
 |Updated TPM allocation|Engineering subteams|
-|Updated technical risks/opportunities|Engineering subteams|
 
 ### Results
 - Feedback on risks/opportunities and mitigation/realization plans
@@ -101,10 +98,8 @@ To ensure system requirements are valid and adequate, and satisfy stakeholder re
 Within two to three (2-3) weeks after TCR
 
 ### Agenda Outline
-1. Engineering subteams will present their system requirements, technical risks/opportunities, and mitigation/realization plans and receive feedback
-2. Operations will present their project risks/opportunities and mitigation/realization plans and receive feedback
-3. Business will present their budget risks/opportunities and mitigation/realization plans and receive feedback
-4. President/Vice will present an updated schedule, any important information, and final remarks
+1. Engineering subteams will present their system requirements and any updates to TPM allocation, and receive feedback
+2. President/Vice will present an updated schedule, any important information, and final remarks
 
 ## Preliminary Design Review (PDR)
 
@@ -115,6 +110,7 @@ To ensure initial design efforts align with system requirements and don’t pose
 |Entrance Criteria|Responsible Party|
 |:---|:---|
 |Any updates to previously finalized documents|All subteams|
+|DFMEA|Engineering subteams|
 |Preliminary designs|Engineering subteams|
 |Trade studies|Engineering subteams|
 |Updated preliminary BOM|All subteams|
@@ -137,7 +133,7 @@ To ensure initial design efforts align with system requirements and don’t pose
 Within one to two (1-2) weeks before Thanksgiving break
 
 ### Agenda Outline
-1. Engineering subteams will present their initial designs and receive feedback
+1. Engineering subteams will present their initial designs and DFMEA, and receive feedback
 2. Operations will present the standard parts catalog and receive feedback
 3. Business will present the order process and receive feedback
 4. President/Vice will present an updated schedule, any important information, and final remarks
@@ -152,6 +148,7 @@ Review design prior to engineering release, prepare for manufacturing, and provi
 |:---|:---|
 |Any updates to previously finalized documents|All subteams|
 |Complete engineering BOM|Engineering subteams|
+|DFMEA|Engineering subteams|
 |Drawing drafts|Mechanical subteams|
 |Final designs|Engineering subteams|
 |Manufacturing schedule|Engineering subteams, Operations, Fabrication|
@@ -173,7 +170,7 @@ Review design prior to engineering release, prepare for manufacturing, and provi
 Within one to two (1-2) weeks after the start of the second semester
 
 ### Agenda Outline
-1. Engineering subteams will present their designs, trade studies, analyses, and manufacturing schedules, and receive feedback
+1. Engineering subteams will present their designs, DFMEA, trade studies, supporting analyses, and manufacturing schedules, and receive feedback
 2. Fabrication will present safety information and rules for using the manufacturing spaces
 3. President/Vice will present an updated schedule, any important information, and final remarks
 
@@ -220,10 +217,11 @@ Within two to three (2-3) weeks before Proof of Life is due
 
 ## Artifacts
 - Competition rulebook
+- DFMEA - Design failure mode effects analysis
 - Engineering BOM
 - Final designs
+- Initial budget request
 - Manufacturing schedule
-- Preliminary BOM - Rough estimates for budget purposes
 - Preliminary designs
 - Procurement process
 - Reuse approach - A form about what technologies/materials will be reused from previous years, and what could be reused in the future
