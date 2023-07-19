@@ -5,7 +5,8 @@ Engineering reviews serve as important milestones for the team to aim for to ens
 Each review will have the following attributes defined:
 
 **Purpose** - why this review is necessary  
-**Entrance Criteria** - everything that is needed _before_ this review can take place, along with the party responsible for completing that artifact  
+**Entrance Criteria** - everything that is needed _before_ this review can take place  
+**Responsible Party** - the owners responsible for ensuring the entrance criteria are completed  
 **Results** - what deliverables should be completed post-review  
 **Participants** - who will be invited to participate in the review  
 **Schedule** - when this review will take place  
@@ -17,8 +18,10 @@ Each review will have the following attributes defined:
 ### Purpose
 To determine customer (NASA) requirements
 
-### Entrance Criteria
-- Competition rulebook (NASA)
+### Criteria
+|Entrance Criteria|Responsible Party|
+|:---|:---|
+|Competition rulebook|NASA|
 
 ### Results
 - Customer requirements (part of stakeholder requirements)
@@ -41,13 +44,15 @@ Within two (2) weeks after the first release of the Rulebook if released before 
 ### Purpose
 To review technical concepts to streamline development efforts and establish initial baselines for budget
 
-### Entrance Criteria
-- Stakeholder requirements (Operations)
-- System architecture (Engineering subteams)
-- Reuse approach (Engineering subteams)
-- Preliminary BOM (All subteams)
-- TPM allocation (Engineering subteams)
-- Technical risks/opportunities (Engineering subteams)
+### Criteria
+|Entrance Criteria|Responsible Party|
+|:---|:---|
+|Stakeholder requirements|Operations|
+|System architecture|Engineering subteams|
+|Reuse approach|Engineering subteams|
+|Preliminary BOM|All subteams|
+|TPM allocation|Engineering subteams|
+|Technical risks/opportunities|Engineering subteams|
 
 ### Results
 - Path to finalized stakeholder requirements
@@ -70,15 +75,17 @@ Within a (1) week before team proposals are due
 ## System Requirements Review (SRR)
 
 ### Purpose
-To ensure system requirements are valid, adequate, and satisfy stakeholder requirements
+To ensure system requirements are valid and adequate, and satisfy stakeholder requirements
 
-### Entrance Criteria
-- Funding risks/opportunities and mitigation/realization plans (Business)
-- Project risks/opportunities and mitigation/realization plans (Operations)
-- System requirements (Engineering subteams)
-- Technical mitigation/realization plans (Engineering subteams)
-- Updated TPM allocation (Engineering subteams)
-- Updated technical risks/opportunities (Engineering subteams)
+### Criteria
+|Entrance Criteria|Responsible Party|
+|:---|:---|
+|Funding risks/opportunities and mitigation/realization plans|Business|
+|Project risks/opportunities and mitigation/realization plans|Operations|
+|System requirements|Engineering subteams|
+|Technical mitigation/realization plans|Engineering subteams|
+|Updated TPM allocation|Engineering subteams|
+|Updated technical risks/opportunities|Engineering subteams|
 
 ### Results
 - Feedback on risks/opportunities and mitigation/realization plans
@@ -104,13 +111,15 @@ Within two to three (2-3) weeks after TCR
 ### Purpose
 To ensure initial design efforts align with system requirements and don’t pose integration issues and provide updates on technical info
 
-### Entrance Criteria
-- Any updates to previously finalized documents (All subteams)
-- Preliminary designs (Engineering subteams)
-- Trade studies (Engineering subteams)
-- Updated preliminary BOM (All subteams)
-- Updated procurement process (Business)
-- Updated standard parts catalog (Operations)
+### Criteria
+|Entrance Criteria|Responsible Party|
+|:---|:---|
+|Any updates to previously finalized documents|All subteams|
+|Preliminary designs|Engineering subteams|
+|Trade studies|Engineering subteams|
+|Updated preliminary BOM|All subteams|
+|Updated procurement process|Business|
+|Updated standard parts catalog|Operations|
 
 ### Results
 - Feedback on initial designs
@@ -138,14 +147,16 @@ Within one to two (1-2) weeks before Thanksgiving break
 ### Purpose
 Review design prior to engineering release, prepare for manufacturing, and provide updates on technical info
 
-### Entrance Criteria
-- Any updates to previously finalized documents (All subteams)
-- Complete engineering BOM (Engineering subteams)
-- Drawing drafts (Mechanical subteams)
-- Final designs (Engineering subteams)
-- Manufacturing schedule (Engineering subteams + Operations + Fabrication)
-- Supporting analyses (Engineering subteams)
-- Trade studies (Engineering subteams)
+### Criteria
+|Entrance Criteria|Responsible Party|
+|:---|:---|
+|Any updates to previously finalized documents|All subteams|
+|Complete engineering BOM|Engineering subteams|
+|Drawing drafts|Mechanical subteams|
+|Final designs|Engineering subteams|
+|Manufacturing schedule|Engineering subteams, Operations, Fabrication|
+|Supporting analyses|Engineering subteams|
+|Trade studies|Engineering subteams|
 
 ### Results
 - Feedback on final designs
@@ -171,10 +182,12 @@ Within one to two (1-2) weeks after the start of the second semester
 ### Purpose
 To review manufacturing progress and plans for testing
 
-### Entrance Criteria
-- Testing plans (Engineering subteam leads)
-- Schedule progress (Operations lead)
-- Budget update (Business lead)
+### Criteria
+|Entrance Criteria|Responsible Party|
+|:---|:---|
+|Testing plans|Engineering subteam leads|
+|Schedule progress|Operations lead, Fabrication lead|
+|Budget update|Business lead|
 
 ### Results
 - Path to finalized testing plans
