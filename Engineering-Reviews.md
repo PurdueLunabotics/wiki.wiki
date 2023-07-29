@@ -5,26 +5,46 @@ Engineering reviews serve as important milestones for the team to aim for to ens
 Each review will have the following attributes defined:
 
 **Purpose** - why this review is necessary  
+**Review Package** - documents prepared for the review  
 **Entrance Criteria** - everything that is needed _before_ this review can take place  
+**Success Criteria** - everything that needs to happen to pass this review, along with any actions that need to happen after the review for the associated deliverables  
 **Responsible Party** - the owners responsible for ensuring the entrance criteria are completed  
-**Results** - what deliverables should be completed post-review  
 **Participants** - who will be invited to participate in the review  
 **Schedule** - when this review will take place  
 **Tools** - what resources are expected to be used before and during the review  
-**Agenda Outline** - a rough outline of what the agenda will look like on the day of the review
+**Sample Agenda Outline** - an example of a rough outline for what the agenda could look like on the day of the review
 
-## Engineering Contract Review (ECR)
+### Notes About Semantics
+- Materials for the review package do not contain verbs, adverbs, or adjectives that are past particle forms of verbs
+- Criteria include a past participle form of a verb prefixed to a deliverable, but no verbs or adverbs
+- Unordered lists and tables are sorted in alphabetical order
+
+## Program Kickoff
 
 ### Purpose
-To determine customer (NASA) requirements
+To review the scope, cost, and schedule for the upcoming year's club activities
 
-### Criteria
-|Entrance Criteria|Responsible Party|
+### Review Package
+|Material|Responsible Party|
 |:---|:---|
+|Budget estimate|Business Lead|
 |Competition rulebook|NASA|
+|Team schedule|President|
 
-### Results
-- Customer requirements (part of stakeholder requirements)
+### Entrance Criteria
+|Criterion|Responsible Party|
+|:---|:---|
+|Baselined budget estimate|Business Lead|
+|Baselined team schedule|President|
+|Released competition rulebook|NASA|
+
+### Success Criteria
+|Criterion|Post Review Actions|
+|:---|:---|
+|Baselined customer requirements|Release to the team|
+|Baselined request for clarification to NASA|Query the team for additional requests before sending to NASA|
+|Concurred budget estimate|Release to the team|
+|Concurred team schedule|Release to the team|
 
 ### Participants
 - Leadership
@@ -32,17 +52,71 @@ To determine customer (NASA) requirements
 ### Schedule
 Within two (2) weeks after the first release of the Rulebook if released before the start of school, otherwise within a (1) week after the first release of the Rulebook
 
-### Agenda Outline
-1. Operations lead will walk through how customer requirements are structured and what to look for
-2. Leadership team will walk through relevant sections and create customer requirements  
-3. Leadership team will review the Rulebook and compare it to written customer requirements for any modifications; Operations Lead will polish up customer requirements
-4. Leadership team will draft up any questions about ambiguous or concerning requirements for NASA
-5. Leadership team will sign off the initial version of customer requirements, announce the customer requirements to the rest of the club, and send questions to NASA
+### Sample Agenda Outline
+1. Operations Lead will review how stakeholder requirements are structured and what to look for
+2. Leadership team will review relevant sections and create stakeholder requirements for NASA
+3. Leadership team will draft questions about ambiguous or concerning requirements for NASA; Operations Lead will polish up customer requirements
+4. Leadership team will sign off the initial version of customer requirements
+5. President will review the initial team schedule
+6. Leadership team will agree upon a schedule to commit to
+7. Business Lead will review the initial budget estimate
+8. Leadership team will agree upon an initial budget to commit to
 
-## Technical Concept Review (TCR)
+## System Requirements Review (SRR)
 
 ### Purpose
-To review technical concepts to streamline development efforts and establish initial baselines for budget
+To ensure system requirements are valid and adequate, and satisfy stakeholder requirements
+
+### Review Package
+|Material|Responsible Party|
+|:---|:---|
+|Budget estimate|Business Lead|
+|Stakeholder requirements|Operations|
+|Team schedule|President|
+|Top-level system requirements|Operations|
+|Top-level TPMs|Operations|
+
+### Entrance Criteria
+|Criterion|Responsible Party|
+|:---|:---|
+|Baselined stakeholder requirements|Operations|
+|Baselined Top-level system requirements|Operations|
+|Baselined Top-level TPMs|Operations|
+|Passed Program Kickoff|Leadership team|
+|Updated budget estimate|Business|
+|Updated team schedule|President|
+
+### Success Criteria
+|Criterion|Post Review Actions|
+|:---|:---|
+|Concurred stakeholder requirements|Implement review feedback and release|
+|Concurred top-level system requirements|Implement review feedback and release|
+|Concurred top-level TPMs|Implement review feedback and release|
+
+### Participants
+- Club supervisor
+- Leadership
+- Club members
+- Possibly members of industry/academia
+
+### Schedule
+Within two to three (2-3) weeks after the official start of club activities.
+
+### Agenda Outline
+1. Operations will review the stakeholder requirements and receive feedback
+2. Operations will review the top-level system requirements and TPMs, and receive feedback
+3. Business will review the updated budget estimate
+4. President will review the updated schedule and deliver final remarks
+
+## System Design Review (SDR)
+
+### Purpose
+To ensure lower-level system requirements align with top-level system requirements and review technical concepts to streamline development efforts
+
+### Review Package
+|Material|Responsible Party|
+|:---|:---|
+
 
 ### Criteria
 |Entrance Criteria|Responsible Party|
@@ -53,6 +127,9 @@ To review technical concepts to streamline development efforts and establish ini
 |System architecture|Engineering subteams|
 |Reuse approach|Engineering subteams|
 |TPM allocation|Engineering subteams|
+|System requirements|Engineering subteams|
+|Technical mitigation/realization plans|Engineering subteams|
+|Updated TPM allocation|Engineering subteams|
 
 ### Results
 - Path to finalized stakeholder requirements
@@ -70,36 +147,7 @@ Within a (1) week before team proposals are due
 ### Agenda Outline
 1. Operations will present stakeholder requirements and receive feedback
 2. Engineering subteams will present their system architecture, TPM allocations, and DFMEA, and receive feedback
-3. President/Vice will present an updated schedule, any important information, and final remarks
-
-## System Requirements Review (SRR)
-
-### Purpose
-To ensure system requirements are valid and adequate, and satisfy stakeholder requirements
-
-### Criteria
-|Entrance Criteria|Responsible Party|
-|:---|:---|
-|System requirements|Engineering subteams|
-|Technical mitigation/realization plans|Engineering subteams|
-|Updated TPM allocation|Engineering subteams|
-
-### Results
-- Feedback on risks/opportunities and mitigation/realization plans
-- Path to finalized system requirements
-
-### Participants
-- Club supervisor
-- Leadership
-- Club members
-- Possibly members of industry/academia
-
-### Schedule
-Within two to three (2-3) weeks after TCR
-
-### Agenda Outline
-1. Engineering subteams will present their system requirements and any updates to TPM allocation, and receive feedback
-2. President/Vice will present an updated schedule, any important information, and final remarks
+3. President will present an updated schedule, any important information, and final remarks
 
 ## Preliminary Design Review (PDR)
 
@@ -136,7 +184,7 @@ Within one to two (1-2) weeks before Thanksgiving break
 1. Engineering subteams will present their initial designs and DFMEA, and receive feedback
 2. Operations will present the standard parts catalog and receive feedback
 3. Business will present the order process and receive feedback
-4. President/Vice will present an updated schedule, any important information, and final remarks
+4. President will present an updated schedule, any important information, and final remarks
 
 ## Critical Design Review (CDR)
 
@@ -172,7 +220,7 @@ Within one to two (1-2) weeks after the start of the second semester
 ### Agenda Outline
 1. Engineering subteams will present their designs, DFMEA, trade studies, supporting analyses, and manufacturing schedules, and receive feedback
 2. Fabrication will present safety information and rules for using the manufacturing spaces
-3. President/Vice will present an updated schedule, any important information, and final remarks
+3. President will present an updated schedule, any important information, and final remarks
 
 ## Test Readiness Review (TRR)
 
@@ -183,8 +231,8 @@ To review manufacturing progress and plans for testing
 |Entrance Criteria|Responsible Party|
 |:---|:---|
 |Testing plans|Engineering subteam leads|
-|Schedule progress|Operations lead, Fabrication lead|
-|Budget update|Business lead|
+|Schedule progress|Operations Lead, Fabrication Lead|
+|Budget update|Business Lead|
 
 ### Results
 - Path to finalized testing plans
@@ -197,8 +245,8 @@ Within two to three (2-3) weeks before Proof of Life is due
 
 ### Agenda Outline
 1. Engineering subteam leads will present their manufacturing progress and testing plans and receive feedback
-2. Operations lead will present the schedule status
-3. Business lead will present the budget status
+2. Operations Lead will present the schedule status
+3. Business Lead will present the budget status
 
 # Index
 
