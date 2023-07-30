@@ -366,22 +366,21 @@ Within two to three (2-3) weeks before Proof of Life is due
 - Google Slides
 - Jama
 
-## Artifacts
-- BOM - Bill of Materials
-- CMP - Configuration Management Plan; A plan defining which documents will need to be managed as configuration items and how changes will be handled for them
-- ConOps - Concept of Operations
-- Design specifications - CAD and drawings
-- DFMEA - Design failure mode effects analysis
-- Integration Analysis - A summary of key characteristics that pose integration threats and their likely impact on manufacturing, as well as recommended solutions
-- Integration Plan - A plan for determining and monitoring key characteristics that pose integration threats
-- Manufacturing schedule - A schedule for when and where parts and assemblies will be manufactured and assembled
-- Procurement process
-- Proof of Life Plan - The plan for completing Proof of Life, including open actions for facilities and the agenda/schedule for recording and editing
-- Reuse approach - A form about what technologies/materials will be reused from previous years, and what could be reused in the future
-- [Stakeholder requirements](https://github.com/PurdueLunabotics/wiki/wiki/Stakeholder-Requirement-Standards)
-- Supporting analyses - Includes FEA, calculations, etc.
-- [System architecture](https://github.com/PurdueLunabotics/wiki/wiki/System-Diagram-Standards)
-- [System requirements](https://github.com/PurdueLunabotics/wiki/wiki/System-Requirement-Standards)
-- TPM - Technical Performance Measure; A technical quantity derived from system requirements that should be tracked regularly to ensure major design issues are caught well in advance
-- Testing schedule - A schedule for when and where parts and assemblies will be tested
-- [Trade studies](https://github.com/PurdueLunabotics/wiki/wiki/Trade-Study-Standards)
+## Review Package Material
+- **BOM** - Bill of Materials
+- **CMP** - Configuration Management Plan; A plan defining which documents will need to be managed as configuration items and how changes will be handled for them
+- **ConOps** - Concept of Operations
+- **Design specifications** - CAD and drawings
+- **DFMEA** - Design failure mode effects analysis
+- **Integration Analysis** - A summary of key characteristics that pose integration threats and their likely impact on manufacturing, as well as recommended solutions
+- **Integration Plan** - A plan for determining and monitoring key characteristics that pose integration threats
+- **Manufacturing schedule** - A schedule for when and where parts and assemblies will be manufactured and assembled
+- **Proof of Life Plan** - The plan for completing Proof of Life, including open actions for facilities and the agenda/schedule for recording and editing
+- **Reuse approach** - A form about what technologies/materials will be reused from previous years, and what could be reused in the future
+- [**Stakeholder requirements**](https://github.com/PurdueLunabotics/wiki/wiki/Stakeholder-Requirement-Standards)
+- **Supporting analyses** - Includes FEA, calculations, etc.
+- [**System architecture**](https://github.com/PurdueLunabotics/wiki/wiki/System-Diagram-Standards)
+- [**System requirements**](https://github.com/PurdueLunabotics/wiki/wiki/System-Requirement-Standards)
+- **TPM** - Technical Performance Measure; A technical quantity derived from system requirements that should be tracked regularly to ensure major design issues are caught well in advance
+- **Testing schedule** - A schedule for when and where parts and assemblies will be tested
+- [**Trade studies**](https://github.com/PurdueLunabotics/wiki/wiki/Trade-Study-Standards)
