@@ -5,7 +5,7 @@ Engineering reviews serve as important milestones for the team to aim for to ens
 Each review will have the following attributes defined:
 
 **Purpose** - why this review is necessary  
-**Review Package** - documents prepared for the review, with review slides highlighting documents from the review package  
+**Review Package** - documents prepared for the review and the information about the review, with review slides highlighting documents from the review package  
 **Entrance Criteria** - everything that is needed _before_ this review can take place  
 **Success Criteria** - everything that needs to happen to pass this review, along with any actions that need to happen after the review for the associated deliverables  
 **Responsible Party** - the owners responsible for ensuring the entrance criteria are completed  
@@ -32,6 +32,7 @@ To review the scope, cost, and schedule for the upcoming year's club activities
 |:---|:---|
 |Budget estimate|Business Lead|
 |Competition rulebook|NASA|
+|Program Kickoff meta information|Operations Lead, President|
 |Team schedule|President|
 
 ### Entrance Criteria
@@ -74,6 +75,7 @@ To ensure system requirements are valid, adequate, and satisfy stakeholder requi
 |Material|Responsible Party|
 |:---|:---|
 |Budget estimate|Business|
+|SRR meta information|Operations|
 |Stakeholder requirements|Operations|
 |Team schedule|President|
 |Top-level system requirements|Operations|
@@ -123,6 +125,7 @@ To ensure lower-level system requirements align with top-level system requiremen
 |DFMEAs|Engineering subteams|
 |Integration Plan|Operations|
 |Low-level system requirements|Engineering subteams|
+|SDR meta information|Operations|
 |System architectures|Engineering subteams|
 |Team schedule|President|
 |TPM allocation|Chief Engineer, engineering subteam leads|
@@ -179,6 +182,7 @@ To ensure initial design efforts align with system requirements while not posing
 |Changes to standard parts catalog|Operations|
 |ConOps|Chief Engineer|
 |DFMEAs|Engineering subteams|
+|PDR meta information|Operations|
 |Preliminary BOM|Chief Engineer|
 |Preliminary design specifications|Engineering subteams|
 |Team schedule|President|
@@ -239,6 +243,7 @@ Review design prior to engineering release in preparation for manufacturing, ass
 |:---|:---|
 |Additional trade studies|Engineering subteams|
 |Budget status|Business|
+|CDR meta information|Operations|
 |Changes to previously accepted documents|Engineering subteams|
 |DFMEAs|Engineering subteams|
 |BOM|Chief Engineer|
@@ -311,6 +316,7 @@ To review manufacturing progress and facilities set up in preparation for Proof 
 |Team schedule|President|
 |Testing schedules|Engineering subteam leads|
 |TPM status|Chief Engineer|
+|TRR meta information|Operations Lead, President|
 
 ### Entrance Criteria
 |Criterion|Responsible Party|
@@ -375,6 +381,7 @@ Within two to three (2-3) weeks before Proof of Life is due
 - **Integration Analysis** - A summary of key characteristics that pose integration threats and their likely impact on manufacturing, as well as recommended solutions
 - **Integration Plan** - A plan for determining and monitoring key characteristics that pose integration threats
 - **Manufacturing schedule** - A schedule for when and where parts and assemblies will be manufactured and assembled
+- **Meta information** - All the information about a specific review, including the final agenda
 - **Proof of Life Plan** - The plan for completing Proof of Life, including open actions for facilities and the agenda/schedule for recording and editing
 - **Reuse approach** - A form about what technologies/materials will be reused from previous years, and what could be reused in the future
 - [**Stakeholder requirements**](https://github.com/PurdueLunabotics/wiki/wiki/Stakeholder-Requirement-Standards)
