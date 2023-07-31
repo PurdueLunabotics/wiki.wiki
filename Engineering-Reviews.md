@@ -119,7 +119,7 @@ Within two to three (2-3) weeks after the official start of club activities.
 ## System Design Review (SDR)
 
 ### Purpose
-Ensure lower-level system requirements align with top-level system requirements and review technical concepts to streamline development efforts.
+Ensure that lower-level system requirements align with top-level system requirements and that technical concepts are plausible, compelling, and achievable.
 
 ### Review Package
 |Material|Responsible Party|
@@ -180,12 +180,13 @@ Ensure initial design efforts align with system requirements while not posing in
 |:---|:---|
 |Budget estimate|Business|
 |Changes to previously accepted documents|Engineering subteams|
-|Changes to standard parts catalog|Operations|
 |ConOps|Chief Engineer|
 |DFMEAs|Engineering subteams|
 |PDR meta-information|Operations|
 |Preliminary BOM|Chief Engineer|
 |Preliminary design specifications|Engineering subteams|
+|Proceduralized procurement process|Business|
+|Proceduralized standard parts request|Operations|
 |Team schedule|President|
 |TPM status|Chief Engineer|
 |Trade studies|Engineering subteams|
@@ -201,7 +202,7 @@ Ensure initial design efforts align with system requirements while not posing in
 |Updated budget estimate|Business|
 |Updated DFMEA|Engineering subteams|
 |Updated procurement process|Business|
-|Updated standard parts catalog|Operations|
+|Updated standard parts request|Operations|
 |Updated system architecture|Engineering subteams|
 |Updated team schedule|President|
 |Updated TPM allocation and status|Chief Engineer, engineering subteam leads|
@@ -213,7 +214,7 @@ Ensure initial design efforts align with system requirements while not posing in
 |Design specifications accepted and verified against system requirements|Implement feedback|
 |DFMEAs accepted and verified for recommended actions|Implement feedback and release|
 |Procurement process accepted|Implement feedback and release|
-|Standard parts catalog accepted|Implement feedback|
+|Standard parts request accepted|Implement feedback and release|
 |System architecture accepted and verified against system requirements|Implement feedback and release|
 |TPM allocation accepted and verified against system requirements|Implement feedback and release|
 
@@ -229,7 +230,7 @@ Within one to two (1-2) weeks before Thanksgiving break
 ### Agenda Outline
 1. Chief Engineer will present ConOps and review TPM status, and receive feedback
 2. Engineering subteams will present their initial designs and DFMEA, and receive feedback
-3. Operations will present the standard parts catalog and receive feedback
+3. Operations will present the standard parts request system and receive feedback
 4. Business will present the procurement process and receive feedback
 5. Business will review the updated budget estimate
 6. President will review the updated schedule and deliver final remarks
@@ -243,11 +244,11 @@ Review design prior to engineering release in preparation for manufacturing, ass
 |Material|Responsible Party|
 |:---|:---|
 |Additional trade studies|Engineering subteams|
+|BOM|Chief Engineer|
 |Budget status|Business|
 |CDR meta-information|Operations|
 |Changes to previously accepted documents|Engineering subteams|
 |DFMEAs|Engineering subteams|
-|BOM|Chief Engineer|
 |Design specifications and supporting analyses|Engineering subteams|
 |Integration Analysis|Operations|
 |Manufacturing schedules|Engineering subteams, Operations, Fabrication|
@@ -303,7 +304,7 @@ Within two to three (2-3) weeks after the start of the second semester
 ## Test Readiness Review (TRR)
 
 ### Purpose
-Review manufacturing progress and facilities set up in preparation for Proof of Life
+Review manufacturing progress and facilities set up in preparation for Proof of Life.
 
 ### Review Package
 |Material|Responsible Party|
