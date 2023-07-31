@@ -25,14 +25,14 @@ Each review will have the following attributes defined:
 ## Program Kickoff
 
 ### Purpose
-To review the scope, cost, and schedule for the upcoming year's club activities
+Review the scope, cost, and schedule for the upcoming year's club activities.
 
 ### Review Package
 |Material|Responsible Party|
 |:---|:---|
 |Budget estimate|Business Lead|
 |Competition rulebook|NASA|
-|Program Kickoff meta information|Operations Lead, President|
+|Program Kickoff meta-information|Operations Lead, President|
 |Team schedule|President|
 
 ### Entrance Criteria
@@ -69,13 +69,13 @@ Within two (2) weeks after the first release of the Rulebook if released before 
 ## System Requirements Review (SRR)
 
 ### Purpose
-To ensure system requirements are valid, adequate, and satisfy stakeholder requirements
+Ensure system requirements are valid, adequate, and satisfy stakeholder requirements.
 
 ### Review Package
 |Material|Responsible Party|
 |:---|:---|
 |Budget estimate|Business|
-|SRR meta information|Operations|
+|SRR meta-information|Operations|
 |Stakeholder requirements|Operations|
 |Team schedule|President|
 |Top-level system requirements|Operations|
@@ -115,7 +115,7 @@ Within two to three (2-3) weeks after the official start of club activities.
 ## System Design Review (SDR)
 
 ### Purpose
-To ensure lower-level system requirements align with top-level system requirements and review technical concepts to streamline development efforts
+Ensure lower-level system requirements align with top-level system requirements and review technical concepts to streamline development efforts.
 
 ### Review Package
 |Material|Responsible Party|
@@ -125,7 +125,7 @@ To ensure lower-level system requirements align with top-level system requiremen
 |DFMEAs|Engineering subteams|
 |Integration Plan|Operations|
 |Low-level system requirements|Engineering subteams|
-|SDR meta information|Operations|
+|SDR meta-information|Operations|
 |System architectures|Engineering subteams|
 |Team schedule|President|
 |TPM allocation|Chief Engineer, engineering subteam leads|
@@ -172,7 +172,7 @@ Within three to four (3-4) weeks after SRR.
 ## Preliminary Design Review (PDR)
 
 ### Purpose
-To ensure initial design efforts align with system requirements while not posing integration issues and maintain acceptable levels of cost/schedule risk
+Ensure initial design efforts align with system requirements while not posing integration issues and maintain acceptable levels of cost/schedule risk.
 
 ### Review Package
 |Material|Responsible Party|
@@ -182,7 +182,7 @@ To ensure initial design efforts align with system requirements while not posing
 |Changes to standard parts catalog|Operations|
 |ConOps|Chief Engineer|
 |DFMEAs|Engineering subteams|
-|PDR meta information|Operations|
+|PDR meta-information|Operations|
 |Preliminary BOM|Chief Engineer|
 |Preliminary design specifications|Engineering subteams|
 |Team schedule|President|
@@ -236,14 +236,14 @@ Within one to two (1-2) weeks before Thanksgiving break
 ## Critical Design Review (CDR)
 
 ### Purpose
-Review design prior to engineering release in preparation for manufacturing, assembly, and testing
+Review design prior to engineering release in preparation for manufacturing, assembly, and testing.
 
 ### Review Package
 |Material|Responsible Party|
 |:---|:---|
 |Additional trade studies|Engineering subteams|
 |Budget status|Business|
-|CDR meta information|Operations|
+|CDR meta-information|Operations|
 |Changes to previously accepted documents|Engineering subteams|
 |DFMEAs|Engineering subteams|
 |BOM|Chief Engineer|
@@ -302,7 +302,7 @@ Within two to three (2-3) weeks after the start of the second semester
 ## Test Readiness Review (TRR)
 
 ### Purpose
-To review manufacturing progress and facilities set up in preparation for Proof of Life
+Review manufacturing progress and facilities set up in preparation for Proof of Life
 
 ### Review Package
 |Material|Responsible Party|
@@ -316,7 +316,7 @@ To review manufacturing progress and facilities set up in preparation for Proof 
 |Team schedule|President|
 |Testing schedules|Engineering subteam leads|
 |TPM status|Chief Engineer|
-|TRR meta information|Operations Lead, President|
+|TRR meta-information|Operations Lead, President|
 
 ### Entrance Criteria
 |Criterion|Responsible Party|
@@ -381,7 +381,7 @@ Within two to three (2-3) weeks before Proof of Life is due
 - **Integration Analysis** - A summary of key characteristics that pose integration threats and their likely impact on manufacturing, as well as recommended solutions
 - **Integration Plan** - A plan for determining and monitoring key characteristics that pose integration threats
 - **Manufacturing schedule** - A schedule for when and where parts and assemblies will be manufactured and assembled
-- **Meta information** - All the information about a specific review, including the final agenda
+- **Meta-information** - All the information about a specific review, including the final agenda
 - **Proof of Life Plan** - The plan for completing Proof of Life, including open actions for facilities and the agenda/schedule for recording and editing
 - **Reuse approach** - A form about what technologies/materials will be reused from previous years, and what could be reused in the future
 - [**Stakeholder requirements**](https://github.com/PurdueLunabotics/wiki/wiki/Stakeholder-Requirement-Standards)
