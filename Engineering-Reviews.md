@@ -57,7 +57,7 @@ Review the scope, cost, and schedule for the upcoming year's club activities.
 - Leadership
 
 ### Schedule
-Within two (2) weeks after the first release of the Rulebook if released before the start of school, otherwise within a (1) week after the first release of the Rulebook
+Within two (2) weeks after the first release of the Rulebook if released before the start of school. Otherwise, within a (1) week after the first release of the Rulebook.
 
 ### Sample Agenda Outline
 1. Operations Lead will review how stakeholder requirements are structured and what to look for
@@ -225,7 +225,7 @@ Ensure initial design efforts align with system requirements while not posing in
 - Possibly members of industry/academia
 
 ### Schedule
-Within one to two (1-2) weeks before Thanksgiving break
+Within one to two (1-2) weeks before Thanksgiving break.
 
 ### Agenda Outline
 1. Chief Engineer will present ConOps and review TPM status, and receive feedback
@@ -291,7 +291,7 @@ Review design prior to engineering release in preparation for manufacturing, ass
 - Possibly members of industry/academia
 
 ### Schedule
-Within two to three (2-3) weeks after the start of the second semester
+Within two to three (2-3) weeks after the start of the second semester.
 
 ### Agenda Outline
 1. Chief Engineer will review the TPM status
@@ -348,7 +348,7 @@ Review manufacturing progress and facilities set up in preparation for Proof of 
 - Leadership
 
 ### Schedule
-Within two to three (2-3) weeks before Proof of Life is due
+Within two to three (2-3) weeks before Proof of Life is due.
 
 ### Agenda Outline
 1. Engineering subteam leads will discuss their manufacturing and testing progress, and receive feedback
