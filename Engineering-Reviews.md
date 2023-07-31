@@ -31,6 +31,7 @@ Review the scope, cost, and schedule for the upcoming year's club activities.
 |Material|Responsible Party|
 |:---|:---|
 |Budget estimate|Business Lead|
+|CMP|Operations Lead|
 |Competition rulebook|NASA|
 |Program Kickoff meta-information|Operations Lead, President|
 |Team schedule|President|
@@ -39,6 +40,7 @@ Review the scope, cost, and schedule for the upcoming year's club activities.
 |Criterion|Responsible Party|
 |:---|:---|
 |Baselined budget estimate|Business Lead|
+|Baselined CMP|Operations Lead|
 |Baselined team schedule|President|
 |Released competition rulebook|NASA|
 
@@ -46,6 +48,7 @@ Review the scope, cost, and schedule for the upcoming year's club activities.
 |Criterion|Post Review Actions|
 |:---|:---|
 |Budget estimate baselined|Release to the team|
+|CMP accepted|Implement feedback, approve, and release|
 |Customer requirements baselined|Release to the team|
 |Request for clarification to NASA baselined|Query the team for additional requests before sending to NASA|
 |Team schedule baselined|Release to the team|
@@ -61,10 +64,11 @@ Within two (2) weeks after the first release of the Rulebook if released before 
 2. Leadership team will review relevant sections and create stakeholder requirements for NASA
 3. Leadership team will draft questions about ambiguous or concerning requirements for NASA; Operations Lead will polish up customer requirements
 4. Leadership team will sign off the initial version of customer requirements
-5. President will review the initial team schedule
-6. Leadership team will agree upon a schedule to commit to
-7. Business Lead will review the initial budget estimate
-8. Leadership team will agree upon an initial budget to commit to
+5. Operations Lead will review the CMP and receive feedback
+6. President will review the initial team schedule
+7. Leadership team will agree upon a schedule to commit to
+8. Business Lead will review the initial budget estimate
+9. Leadership team will agree upon an initial budget to commit to
 
 ## System Requirements Review (SRR)
 
@@ -121,7 +125,6 @@ Ensure lower-level system requirements align with top-level system requirements 
 |Material|Responsible Party|
 |:---|:---|
 |Budget estimate|Business|
-|CMP|Operations|
 |DFMEAs|Engineering subteams|
 |Integration Plan|Operations|
 |Low-level system requirements|Engineering subteams|
@@ -133,7 +136,6 @@ Ensure lower-level system requirements align with top-level system requirements 
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Baselined CMP|Operations|
 |Baselined Integration Plan|Operations|
 |Baselined low-level system requirements|Engineering subteams|
 |Baselined system architecture|Engineering subteams|
@@ -147,7 +149,6 @@ Ensure lower-level system requirements align with top-level system requirements 
 ### Success Criteria
 |Criterion|Post Review Actions|
 |:---|:---|
-|CMP accepted|Implement feedback, approve, and release|
 |DFMEAs accepted and verified for recommended actions|Implement feedback and release|
 |Integration Plan accepted|Implement feedback. approve, and release|
 |Low-level system requirements accepted and verified against top-level system requirements|Implement feedback, approve, and release|
@@ -165,7 +166,7 @@ Within three to four (3-4) weeks after SRR.
 
 ### Agenda Outline
 1. Engineering subteams will present their system requirements, system architecture, TPM allocations, and DFMEA, and receive feedback
-2. Operations will present the CMP and Integration Plan, and receive feedback
+2. Operations will present the Integration Plan and receive feedback
 3. Business will review the updated budget estimate
 4. President will review the updated schedule and deliver final remarks
 
