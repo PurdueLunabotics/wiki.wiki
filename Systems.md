@@ -1,5 +1,5 @@
-# The Operations Manifesto
-We are developing better ways to coordinate the operational efforts of Purdue Lunabotics in our mission to deliver a robotic system and supplemental documentation for NASA. Through our collective experience, we have come to value:
+# The Systems Manifesto
+We are developing better ways to coordinate the systems engineering efforts of Purdue Lunabotics in our mission to deliver a robotic system and supplemental documentation for NASA. Through our collective experience, we have come to value:
 * Ensuring **continuous feedback and collaboration** from all stakeholders
   * Cross-subteam communication should be frequent and not require escalation through chains of command
 * Measuring progress by **working prototypes/models**
@@ -12,60 +12,52 @@ We are developing better ways to coordinate the operational efforts of Purdue Lu
   * The current plan is never correct, it can only get less wrong
 
 # Our Responsibilities
-The duty of operations to the club can be captured with the three industry roles/functions that this subteam encompasses:
+The duty of Systems to the club can be captured with the three industry roles/functions that this subteam encompasses:
 
-### Systems Engineering
-- Assist the rest of the team in following the engineering design processes
-- Keep track of TPMs and implement corrective actions for concerning discrepancies or trends
-- Maintaining the engineering lifecycle for the team
-
-### Project Management
-- Ensure the team schedule doesn't slip, and implement corrective actions if it does
-- Maintain the task management system (ClickUp)
-
-### Standardization
-- Maintain the Standard Parts Catalog
+### Documentation
 - Maintain the templates, guides, and standards for the team
 
-# Roles
-As a small subteam, it doesn't really make sense to have project leads, but each person will have a role to play with their respective responsibilities. Members may serve multiple roles.
+### Process
+- Assist the rest of the team in following the engineering design processes
+- Keep track of TPMs and implement corrective actions for concerning discrepancies or trends
 
-### Operations Assistant
-This role is the default role for members joining the Operations subteam. Operations assistants help with administrative tasks and other miscellaneous tasks that the Operations Lead or other members of leadership might need to delegate. Operations assistants may also aid other subteams but must receive the Operations or Fabrication Lead's approval before leaving to work with another subteam.
+### Engineering Lifecycle
+- Maintaining the engineering lifecycle for the team
+- Maintain the Standard Parts Catalog
+
+# Roles
+As a small subteam, it doesn't make sense to have project leads like the engineering subteams, but each person will have a role to play with their respective responsibilities. Members may serve multiple roles.
+
+### Assistant
+This role is the default role for members joining the Systems subteam. Assistants will help maintain and execute the systems engineering process under the guidance of the Systems Lead. Assistants also help with administrative tasks and other miscellaneous tasks that the Systems Lead or other club leaders might need to delegate. Assistants may contribute directly to other subteams but must receive the Systems or Fabrication Lead's approval before leaving to work with another subteam unless they wish to change subteams.
 
 ### Editor
-Editors are the only people other than the Operations Lead allowed to directly edit Operations deliverables for NASA (usually the Project Management Plan and the Systems Engineering Paper). Editors must have substantial technical writing proficiency, as well as a solid understanding of the mechanics and processes of the Operations subteam. Writing proficiency will not be trained, but Operations-specific knowledge may be trained should the Operations Lead determine the writing ability of the candidate is adequate.
+Editors are the only people other than the Systems Lead allowed to directly edit Systems deliverables for NASA (usually the Project Management Plan and the Systems Engineering Paper). Editors must have substantial technical writing proficiency, as well as a solid understanding of the mechanics and processes of the Systems subteam. Writing proficiency will not be trained, but Systems-specific knowledge may be trained should the Systems Lead determine the candidate's writing ability is adequate.
 
-### Proxy Reviewer
-Proxy Reviewers are the only people other than the Operations Lead allowed to sign off on checklists. Questions from other team members regarding checklists will be the collective responsibility of the Operations Lead and the Proxy Reviewers to answer. Before being granted this position, candidates must complete a training session taught by the Operations Lead on the purpose and function of each checklist and demonstrate proficiency in understanding how the checklist ties into the engineering lifecycle.
+### Reviewer
+Reviewers are the only people other than the Systems Lead allowed to sign off on checklists. Questions from other team members regarding checklists will be the collective responsibility of the Systems Lead and the Reviewers to answer. Before being granted this position, candidates must complete a training session taught by the Systems Lead on the purpose and function of each checklist and demonstrate proficiency in understanding how the checklist ties into the engineering lifecycle.
 
-### Project Manager
-Project Managers are the only people other than members of leadership allowed to modify the official team schedule. Keeping the schedule up to date and the team on schedule will be the collective responsibility of the Operations Lead, (Vice) President, and Project Managers. Before being granted this position, candidates must complete training on the task management system (ClickUp) and demonstrate proficiency in communicating cross-subteam.
-
-### Standards Architect
-Standards Architects are responsible for working closely with the Chief Engineer and Fabrication Lead to maintain the Design Standards and the Manufacturing and Assembly Standards. Standards Architects will also maintain and manage the Standard Parts Catalog. Candidates must show proficiency in CAD design, manufacturing processes, and technical analysis.
-
-# Core Concepts of Operations
+# Core Concepts of Systems
 ## Systems Engineering
 ### What is Systems Engineering?
-Imagine you're part of an organization of 50,000 engineers, scientists, technicians, developers, and numerous other support functions aiming to send a light sail spacecraft to a star system 50 light-years away, propelled by a space-based laser array up to 5% the speed of light. You're an engineer on the team developing the grinding machines to polish the mirrors for the lasers. What's a good way to make sure the machine ends up helping the overall mission? How do we make sure that the components we're making and buying don't end up creating an expensive trash fire? Enter systems engineering.
+Imagine you're part of an organization of 50,000 engineers, scientists, technicians, developers, and numerous other support functions aiming to send a light sail spacecraft to a star system 50 light-years away, propelled by a space-based laser array up to 5% the speed of light. You're an engineer on the team developing the grinding machines to polish the mirrors for the lasers. What's a good way to make sure the machine ends up helping the overall mission? How do we ensure that the components we're making and buying don't end up creating an expensive trash fire? Enter systems engineering.
 
-Systems engineering is **a process that we can use to develop something that is too complex to design and build as a single monolithic entity**. Fundamentally, it's about meeting the objectives of a complex project in an efficient way through minimizing rework, catching errors early, and communicating effectively between all stakeholders.
+Systems engineering is **a process that we can use to develop something too complex to design and build as a single monolithic entity**. Fundamentally, it's about meeting the objectives of a complex project efficiently through minimizing rework, catching errors early, and communicating effectively between all stakeholders.
 
 ### The Systems Engineering Process
-The core of systems engineering really boils down to the process of turning some desires into something that can achieve those desires and the V model describes that process in detail. The left side of the V is where the design process happens, translating requirements into system architecture and decomposing the system into subsystems and basic elements. The right side of the V is where verification happens, making sure that what was created conforms to the requirements and achieves what it intends. Of course, it's pretty much guaranteed that things will not work on the first try, refinement will constantly be happening as depicted in the middle of the V. While some V models portray the process as strictly moving from left to right (excluding the refinement), realistically, there will be back and forth between stages. Moving down the left side uncovers how top-level systems are designed and how requirements will be achieved. Moving back up the left side tells us why these more basic elements were necessary, and if the justification is not sufficient, redesign at the higher level needs to happen. Moving up the right side is the process of verifying if results work as intended, but if they don't, traversing back down can help locate where problems are arising.  
+The core of systems engineering boils down to the process of turning some desires into something that can achieve those desires, and the V model describes that process in detail. The left side of the V is where the design process happens, translating requirements into system architecture and decomposing the system into subsystems and basic elements. The right side of the V is where verification happens, making sure that what was created conforms to the requirements and achieves what it intends. Of course, it's pretty much guaranteed that things will not work on the first try, refinement will constantly be happening as depicted in the middle of the V. While some V models portray the process as strictly moving from left to right (excluding the refinement), realistically, there will be back and forth between stages. Moving down the left side uncovers how top-level systems are designed and how requirements will be achieved. Moving back up the left side tells us why these more basic elements were necessary, and if the justification is not sufficient, redesign at the higher level needs to happen. Moving up the right side is the process of verifying if results work as intended, but if they don't, traversing back down can help locate where problems are arising.  
 ![Systems Engineering V Model](https://github.com/PurdueLunabotics/wiki/blob/master/wiki-images/Systems%20Engineering%20V%20Model.png?raw=true)
 
 ### Index
 **Architecture** - a mapping that captures the relationships between elements in a system.  
 **Black Box** - a system where only the inputs and outputs are known, not its implementation.  
 **Decomposition** - the process of breaking down larger systems into and defining smaller ones.  
-**Element** - a basic component in a system.  
+**Element** - a fundamental component in a system.  
 **Stakeholder** - an individual or group that affects and/or is impacted by a program.  
 **System** - a collection of elements and subsystems functioning together.  
-**Systems Engineering** - a process to develop something that is too complex to design and build as a single monolithic entity.  
+**Systems Engineering** - a process to develop something too complex to design and build as a single monolithic entity.  
 **Trade Study** - the process of comparing two or more options by judging how they balance conflicting requirements and goals.  
-**Validation** - an activity that ensures that an end product stakeholder’s true needs and expectations are met.  
+**Validation** - an activity that ensures an end product stakeholder’s true needs and expectations are met.  
 **Verification** - a test of a system to prove that it meets all its specified requirements at a particular stage of its development.  
 **White Box** - a system where its inputs, outputs, elements, and component relationships are known.  
 
@@ -80,33 +72,33 @@ The core of systems engineering really boils down to the process of turning some
 
 ## Lean Manufacturing and Six Sigma (or Lean Six Sigma)
 ### What is Lean Manufacturing?
-At its core, lean manufacturing is about **continually improving the production process by eliminating waste**. This is accomplished through streamlining the processes and procedures involved in production. The core philosophy of lean is that everything goes through a process, so the goal is to optimize those processes with respect to what is defined as value. Lean manufacturing is often shortened to "lean," a term that allows these ideas to apply in a broader context.
+At its core, lean manufacturing is about **continually improving the production process by eliminating waste**. This is accomplished by streamlining the processes and procedures involved in production. The core philosophy of lean is that everything goes through a process, so the goal is to optimize those processes with respect to what is defined as value. Lean manufacturing is often shortened to "lean," a term that allows these ideas to be applied in a broader context.
 
 Lean organizations incorporate the following five principles:
 1. **Defining Value** - determined from the perspective of the customer and relates to how much they are willing to pay for products or services.
 2. **Mapping the Value Stream** - involves analyzing the materials and other resources required to produce, covering the entire product lifecycle.
-3. **Creating Flow** - remove functional barriers which could interrupt and disharmonize production to improve lead times and reduce costs.
+3. **Creating Flow** - remove functional barriers that could interrupt and disharmonize production to improve lead times and reduce costs.
 4. **Establishing a Pull System** - work is only commenced where there is demand.
 5. **Pursuing Perfection** - accomplished through continuous improvement, called **Kaizen**.
 
-There are eight types of waste recognized by lean:
+Lean recognizes eight types of waste:
 1. Unnecessary transportation
 2. Excess inventory
 3. Unnecessary movement of people, equipment, or machinery
 4. Waiting (either people or idle equipment)
 5. Over-production of a product
-6. Over processing or adding unnecessary features to a product
+6. Overprocessing or adding unnecessary features to a product
 7. Defects that require costly correction
 8. Unused talent and ingenuity
 
-Some common methods to implement lean include automation, load leveling, continuous improvement, and pull processing. Common lean tools include control charts, Kanban boards, the 5S methodology, and value stream mapping.
+Some common methods to implement lean include automation, load leveling, continuous improvement, and pull processing. Standard lean tools include control charts, Kanban boards, the 5S methodology, and value stream mapping.
 
 ### What is Six Sigma?
-Six Sigma is about taking a scientific approach to reducing defects through tightening process variation, aiming for the gilded 6 sigma of product acceptance. In plain English, the philosophy of Six Sigma aims to get parts made with fewer issues by identifying variables that contribute to the issue, then controlling it. Similar to Lean, Six Sigma aims to reduce waste, but unlike Lean where the approach is through rethinking the processes taken, Six Sigma tackles the problem by refining the steps in the processes themselves.
+Six Sigma is about taking a scientific approach to reducing defects through tightening process variation, aiming for the gilded 6 sigma of product acceptance. In plain English, the philosophy of Six Sigma aims to get parts made with fewer issues by identifying variables that contribute to the issue, and then controlling it. Similar to Lean, Six Sigma aims to reduce waste, but unlike Lean where the approach is through rethinking the processes taken, Six Sigma tackles the problem by refining the steps in the processes themselves.
 
 The seven core principles of Six Sigma are:
-1. **Always focus on the customer** - in order to identify "waste," we need to know what is "value."
-2. **Understand how work really happens** - in order to make improvements, we need to know how the process actually occurs, not just how we think it should occur.
+1. **Always focus on the customer** - to identify "waste," we need to know what is "value."
+2. **Understand how work really happens** - to make improvements, we need to know how the process actually occurs, not just how we think it should occur.
 3. **Make your processes flow smoothly** - identify bottlenecks, then use root cause analysis to mitigate them.
 4. **Reduce waste and concentrate on value** - a great way to do this is with Lean.
 5. **Stop defects through removing variation** - this is all about standardizing processes, which removes variation and allows for longer optimal performance.
@@ -125,14 +117,14 @@ As with all practices, they must be tailored to the organization that uses them.
 
 Due to the extremely low volume of one (1) product for the year, most lean practices don't apply. Several ideas can be borrowed, however, including the idea of designing simple systems, continually searching for ways to improve, and ensuring buy-in from stakeholders when making changes. These are captured in [The Systems Manifesto](https://github.com/PurdueLunabotics/wiki/wiki/Systems#the-systems-manifesto).
 
-Prototyping will inevitably produce enormous quantities of what is considered "waste," especially as a student group learning how to operate in an industrial environment. With that being said, proper system design and scheduling can help reduce waiting time for people. Using systems engineering can reduce defects from production, and proper coordination amongst the team leaders can better utilize the talent of each club member.
+Prototyping will inevitably produce enormous quantities of what is considered "waste", especially as a student group learning how to operate in an industrial environment. With that being said, proper system design and scheduling can help reduce waiting time for people. Using systems engineering can reduce defects from production, and proper coordination amongst the team leaders can better utilize the talent of each club member.
 
 ### Index
 **Kaizen** - the pursuit of perfection via a continued process of improvements.  
 **Lean Manufacturing** - a production process based on an ideology of maximizing productivity while simultaneously minimizing waste within a manufacturing operation.  
 **Six Sigma** - a method of data-driven management seeking to minimize waste by improving processes.  
-**Value** - something that the customer desires and is willing to pay for.  
-**Waste** - anything that doesn't add value that the customer is willing to pay for.
+**Value** - something the customer desires and is willing to pay for.  
+**Waste** - anything that doesn't add value the customer is willing to pay for.
 
 ### Resources
 [Overview of Lean Manufacturing](https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-lean-manufacturing)  
@@ -140,7 +132,7 @@ Prototyping will inevitably produce enormous quantities of what is considered "w
 
 ## Agile
 ### What is Agile?
-The concept of Agile and its counterpart, Waterfall, originated from software development philosophies in the 1990s and 2000s. The Agile methodology for developing software, at its core, focuses on **iterative work cycles**, **incremental improvements to products**, and **designs that evolve** with growing understanding and changing environments. This method of work has been adopted by other industries, with the core principles and attitudes generalized for different types of work.
+The concept of Agile and its counterpart, Waterfall, originated from software development philosophies in the 1990s and 2000s. At its core, the Agile methodology for developing software focuses on **iterative work cycles**, **incremental improvements to products**, and **designs that evolve** with growing understanding and changing environments. This method of work has been adopted by other industries, with the core principles and attitudes generalized for different types of work.
 
 ### Agile Manifesto and Principles
 > We are uncovering better ways of developing software by doing it and helping others to do it. Through this work we have come to value:
