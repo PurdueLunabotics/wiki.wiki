@@ -28,10 +28,11 @@ Each review will have the following attributes defined:
 Review the scope, cost, and schedule for the upcoming year's club activities.
 
 ### Review Package
+*Configuration Item
 |Material|Responsible Party|
 |:---|:---|
 |Budget estimate|Business Lead|
-|CMP|Operations Lead|
+|SEMP*|Operations Lead|
 |Competition rulebook|NASA|
 |Program Kickoff meta-information|Operations Lead, President|
 |Team schedule|President|
@@ -76,13 +77,14 @@ Within two (2) weeks after the first release of the Rulebook if released before 
 Ensure system requirements are valid, adequate, and satisfy stakeholder requirements.
 
 ### Review Package
+*Configuration Item
 |Material|Responsible Party|
 |:---|:---|
 |Budget estimate|Business|
 |SRR meta-information|Operations|
-|Stakeholder requirements|Operations|
+|Stakeholder requirements*|Operations|
 |Team schedule|President|
-|Top-level system requirements|Operations|
+|Top-level system requirements*|Operations|
 |Top-level TPMs|Operations|
 
 ### Entrance Criteria
@@ -122,12 +124,13 @@ Within two to three (2-3) weeks after the official start of club activities.
 Ensure that lower-level system requirements align with top-level system requirements and that technical concepts are plausible, compelling, and achievable.
 
 ### Review Package
+*Configuration Item
 |Material|Responsible Party|
 |:---|:---|
 |Budget estimate|Business|
-|DFMEAs|Engineering subteams|
-|Integration Plan|Operations|
-|Low-level system requirements|Engineering subteams|
+|DFMEAs*|Engineering subteams|
+|Integration Plan*|Operations|
+|Low-level system requirements*|Engineering subteams|
 |SDR meta-information|Operations|
 |System architectures|Engineering subteams|
 |Team schedule|President|
@@ -176,12 +179,13 @@ Within three to four (3-4) weeks after SRR.
 Ensure initial design efforts align with system requirements while not posing integration issues and maintain acceptable levels of cost/schedule risk.
 
 ### Review Package
+*Configuration Item
 |Material|Responsible Party|
 |:---|:---|
 |Budget estimate|Business|
 |Changes to previously accepted documents|Engineering subteams|
 |ConOps|Chief Engineer|
-|DFMEAs|Engineering subteams|
+|DFMEAs*|Engineering subteams|
 |PDR meta-information|Operations|
 |Preliminary BOM|Chief Engineer|
 |Preliminary design specifications|Engineering subteams|
@@ -241,6 +245,7 @@ Within one to two (1-2) weeks before Thanksgiving break.
 Review design prior to engineering release in preparation for manufacturing, assembly, and testing.
 
 ### Review Package
+*Configuration Item
 |Material|Responsible Party|
 |:---|:---|
 |Additional trade studies|Engineering subteams|
@@ -248,7 +253,7 @@ Review design prior to engineering release in preparation for manufacturing, ass
 |Budget status|Business|
 |CDR meta-information|Operations|
 |Changes to previously accepted documents|Engineering subteams|
-|DFMEAs|Engineering subteams|
+|DFMEAs*|Engineering subteams|
 |Design specifications and supporting analyses|Engineering subteams|
 |Integration Analysis|Operations|
 |Manufacturing schedules|Engineering subteams, Operations, Fabrication|
@@ -307,11 +312,12 @@ Within two to three (2-3) weeks after the start of the second semester.
 Review manufacturing progress and facilities set up in preparation for Proof of Life.
 
 ### Review Package
+*Configuration Item
 |Material|Responsible Party|
 |:---|:---|
 |Budget status|Business Lead|
 |Manufacturing schedules|Engineering subteam leads|
-|Proof of Life Plan|Operations Lead|
+|POLP*|Operations Lead|
 |STEM Engagement Report|Business|
 |Systems Engineering Paper|Operations Lead|
 |Team competition presentation|President|
@@ -323,7 +329,7 @@ Review manufacturing progress and facilities set up in preparation for Proof of 
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Baselined Proof of Life Plan|Operations Lead|
+|Baselined POLP|Operations Lead|
 |Baselined STEM Engagement Report|Business|
 |Baselined Systems Engineering Paper|Operations Lead|
 |Baselined Team competition presentation|President|
@@ -337,7 +343,7 @@ Review manufacturing progress and facilities set up in preparation for Proof of 
 |Criterion|Post Review Actions|
 |:---|:---|
 |Manufacturing schedule accepted or corrective actions baselined|Implement corrective actions|
-|Proof of Life Plan released|Release to the team|
+|POLP released|Release to the team|
 |STEM Engagement Report accepted|Implement feedback and submit to NASA|
 |Systems Engineering Paper accepted|Implement feedback and submit to NASA|
 |Team competition presentation accepted|Implement feedback and submit to NASA|
@@ -376,7 +382,6 @@ Within two to three (2-3) weeks before Proof of Life is due.
 
 ## Review Package Material
 - **BOM** - Bill of Materials
-- **CMP** - Configuration Management Plan; A plan defining which documents will need to be managed as configuration items and how changes will be handled for them
 - **ConOps** - Concept of Operations
 - **Design specifications** - CAD and drawings
 - **DFMEA** - Design failure mode effects analysis
@@ -384,8 +389,9 @@ Within two to three (2-3) weeks before Proof of Life is due.
 - **Integration Plan** - A plan for determining and monitoring key characteristics that pose integration threats
 - **Manufacturing schedule** - A schedule for when and where parts and assemblies will be manufactured and assembled
 - **Meta-information** - All the information about a specific review, including the final agenda
-- **Proof of Life Plan** - The plan for completing Proof of Life, including open actions for facilities and the agenda/schedule for recording and editing
+- **POLP** - Proof of Life Plan; The plan for completing Proof of Life, including open actions for facilities and the agenda/schedule for recording and editing
 - **Reuse approach** - A form about what technologies/materials will be reused from previous years, and what could be reused in the future
+- **SEMP** - Systems Engineering Management Plan
 - [**Stakeholder requirements**](https://github.com/PurdueLunabotics/wiki/wiki/Stakeholder-Requirement-Standards)
 - **Supporting analyses** - Includes FEA, calculations, etc.
 - [**System architecture**](https://github.com/PurdueLunabotics/wiki/wiki/System-Diagram-Standards)
