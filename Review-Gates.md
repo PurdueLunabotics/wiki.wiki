@@ -1,5 +1,9 @@
 # Purpose
-Engineering reviews serve as important milestones for the team to aim for to ensure on-time deliverable completion and completeness of work. By specifying concrete deadlines and intermediate deliverables expected by the deadlines, club members can spend efforts on the tasks on hand while leadership can track progress and implement changes should that be necessary.
+Review gates serve as important milestones for the team to aim for to ensure on-time deliverable submission and completeness of work. They can also serve as separators between different phases of the engineering lifecycle. By specifying concrete deadlines and intermediate deliverables expected by the deadlines, team members can spend efforts on the tasks on hand while leadership can track progress and implement changes should that be necessary.
+
+# Engineeging Lifecycle
+The engineering lifecycle identifies the distinct phases that the team will go through during the competition year. These phases are important to understand the environment that the team is operating under and provide context for the review gates that need to happen.
+![Engineering Lifecycle Diagram](https://github.com/PurdueLunabotics/wiki/blob/master/wiki-images/Engineering%20Lifecycle.jpg)
 
 # Our Reviews
 Each review will have the following attributes defined:
