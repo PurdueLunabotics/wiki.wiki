@@ -35,26 +35,26 @@ Review the scope, cost, and schedule for the upcoming year's club activities.
 *Configuration Item
 |Material|Responsible Party|
 |:---|:---|
-|Budget estimate|Business Lead|
-|SEMP*|Operations Lead|
 |Competition rulebook|NASA|
-|Program Kickoff meta-information|Operations Lead, President|
+|Funding estimate|Business Lead|
+|Program Kickoff meta-information*|Operations Lead, President|
+|SEMP*|Operations Lead|
 |Team schedule|President|
 
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Baselined budget estimate|Business Lead|
-|Baselined CMP|Operations Lead|
-|Baselined team schedule|President|
+|Initial team schedule|President|
 |Released competition rulebook|NASA|
+|Updated funding estimate|Business Lead|
+|Updated SEMP release|Operations Lead|
 
 ### Success Criteria
 |Criterion|Post Review Actions|
 |:---|:---|
-|Budget estimate baselined|Release to the team|
-|CMP accepted|Implement feedback, approve, and release|
+|Funding estimate accepted|Implement feedback|
 |Customer requirements baselined|Release to the team|
+|SEMP accepted|Implement feedback, approve, and release|
 |Request for clarification to NASA baselined|Query the team for additional requests before sending to NASA|
 |Team schedule baselined|Release to the team|
 
@@ -62,7 +62,7 @@ Review the scope, cost, and schedule for the upcoming year's club activities.
 - Leadership
 
 ### Schedule
-Within two (2) weeks after the first release of the Rulebook if released before the start of school. Otherwise, within a (1) week after the first release of the Rulebook.
+Within two (2) weeks after the first release of the Rulebook, if released before the start of school. Otherwise, within a (1) week after the first release of the Rulebook.
 
 ### Sample Agenda Outline
 1. Operations Lead will review how stakeholder requirements are structured and what to look for
