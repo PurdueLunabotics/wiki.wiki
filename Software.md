@@ -1,5 +1,5 @@
 - [**Lunabotics Fall 2023 Info**](https://github.com/PurdueLunabotics/wiki/wiki/Lunabotics-Fall-2023-Info)
-- [Design Philosophy]()
+- [Design Philosophy](https://github.com/PurdueLunabotics/wiki/wiki/Software-Design-Philosophy)
 - [Lunabotics Fall 2022 Info](https://github.com/PurdueLunabotics/wiki/wiki/Lunabotics-Software-Fall-2022-Information)
 
 
