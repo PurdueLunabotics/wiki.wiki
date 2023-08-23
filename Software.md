@@ -25,8 +25,24 @@ Lunabotics Fall 2022 Info - [here](https://github.com/PurdueLunabotics/wiki/wiki
 - Examples
   - replay data from tests in time-series visualization GUI
 
-
-
 ### Autonomy
+**Hardware**
+- Jetson Orin
 
-**
+
+**SLAM**
+
+- We use RTABMap SLAM using stereo+imu data from an Intel Realsense D455
+- for 2023-2024, we will no longer rely on Apriltags
+- Use [Ultra-WideBand (UWB) beacons](https://docs.m5stack.com/en/unit/uwb) (<10cm accuracy) to trilaterate 2D pose of robot for global localization and improving SLAM loop closure 
+
+- detecting craters
+
+**MPC**
+
+
+
+**Task-specific control**
+
+- Algorithms to build hills! TBD
+
