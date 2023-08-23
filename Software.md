@@ -1,6 +1,7 @@
-Lunabotics Fall 2022 Info - [here](https://github.com/PurdueLunabotics/wiki/wiki/Lunabotics-Software-Fall-2022-Information)
+- **Lunabotics Fall 2023 Info** - [here](https://github.com/PurdueLunabotics/wiki/wiki/Lunabotics-Fall-2023-Info)
+- Lunabotics Fall 2022 Info - [here](https://github.com/PurdueLunabotics/wiki/wiki/Lunabotics-Software-Fall-2022-Information)
 
-Lunabotics Fall 2023 Info - [here](https://github.com/PurdueLunabotics/wiki/wiki/Lunabotics-Fall-2023-Info)
+
 
 ### Firmware
 
