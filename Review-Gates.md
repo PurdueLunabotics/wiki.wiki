@@ -224,10 +224,10 @@ Ensure initial design efforts align with system requirements while not posing in
 |Budget and funding report updated|Business|
 |ConOps released|Chief Engineer|
 |Design specifications baselined|Engineering subteams|
-|DFMEAs released|Engineering subteams|
+|DFMEAs updated|Engineering subteams|
 |Lead time analysis baselined|Chief Engineer|
 |Procurement process updated|Business|
-|SDR Passed|Team|
+|SDR passed|Team|
 |System architecture updated|Engineering subteams|
 |Review package released|Systems|
 |Team schedule updated|President|
@@ -285,19 +285,19 @@ Review design prior to engineering release in preparation for manufacturing, ass
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Baselined manufacturing schedules|Engineering subteams, Systems, Fabrication|
-|Baselined testing schedules|Engineering subteams, Systems, Fabrication|
-|Passed PDR|Team|
-|Released BOM|Chief Engineer|
-|Released design specifications|Engineering subteams|
+|BOM released|Chief Engineer|
+|Budget and funding report updated|Business|
+|ConOps updated|Chief Engineer|
+|Design specifications finalized|Engineering subteams|
+|DFMEA updated|Engineering subteams|
 |Integration Analysis released|Systems|
+|Manufacturing schedules baselined|Engineering subteams, Systems, Fabrication|
+|PDR passed|Team|
 |Review package released|Systems|
-|Updated budget status|Business|
-|Updated ConOps|Chief Engineer|
-|Updated DFMEA|Engineering subteams|
-|Updated system architecture|Engineering subteams|
-|Updated team schedule|President|
-|Updated TPM allocation and status|Chief Engineer, engineering subteam leads|
+|System architecture updated|Engineering subteams|
+|Team schedule updated|President|
+|Testing schedules baselined|Engineering subteams, Systems, Fabrication|
+|TPM allocation and status updated|Chief Engineer, engineering subteam leads|
 
 ### Success Criteria
 |Criterion|Post Review Actions|
@@ -320,11 +320,11 @@ Review design prior to engineering release in preparation for manufacturing, ass
 Within two to three (2-3) weeks after the start of the second semester.
 
 ### Agenda Outline
-1. Chief Engineer will review the TPM status
-2. Engineering subteams will present their designs, DFMEAs, trade studies, supporting analyses, manufacturing schedules, and testing schedules, and receive feedback
-3. Systems will present the Integration Analysis and receive feedback
+1. The Chief Engineer will review the TPM status
+2. Engineering subteams will present their designs, DFMEAs, trade studies, supporting analyses, manufacturing schedules, and testing schedules, then receive feedback
+3. Systems will present the Integration Analysis and then receive feedback
 4. Fabrication will present safety information and rules for using the manufacturing spaces
-5. President will review the updated schedule and deliver final remarks
+5. The president will review the updated schedule and deliver final remarks
 
 ## Test Readiness Review (TRR)
 
@@ -337,10 +337,8 @@ Review manufacturing progress and facilities set up in preparation for Proof of 
 |:---|:---|
 |Budget and funding report|Business Lead|
 |Manufacturing schedules|Engineering subteam leads|
+|NASA deliverables|Business Lead, Systems Lead, and/or President|
 |POLP*|Systems Lead|
-|STEM Engagement Report|Business|
-|Systems Engineering Paper|Systems Lead|
-|Team competition presentation|President|
 |Team schedule|President|
 |Testing schedules|Engineering subteam leads|
 |TPM status|Chief Engineer|
@@ -349,25 +347,21 @@ Review manufacturing progress and facilities set up in preparation for Proof of 
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Baselined POLP|Systems Lead|
-|Baselined STEM Engagement Report|Business|
-|Baselined Systems Engineering Paper|Systems Lead|
-|Baselined Team competition presentation|President|
+|Budget and funding report updated|Business Lead|
+|Manufacturing schedules updated|Engineering subteam leads, Fabrication Lead|
+|NASA deliverables baselined|Business Lead, Systems Lead, and/or President|
+|POLP released|Systems Lead|
 |Review package released|Systems Lead|
-|Updated budget status|Business Lead|
-|Updated manufacturing schedules|Engineering subteam leads, Fabrication Lead|
-|Updated team schedule|President|
-|Updated testing schedules|Engineering subteam leads, Fabrication Lead|
-|Updated TPM allocation and status|Chief Engineer, engineering subteam leads|
+|Team schedule updated|President|
+|Testing schedules updated|Engineering subteam leads, Fabrication Lead|
+|TPM allocation and status updated|Chief Engineer, engineering subteam leads|
 
 ### Success Criteria
 |Criterion|Post Review Actions|
 |:---|:---|
 |Manufacturing schedule accepted or corrective actions baselined|Implement corrective actions|
+|NASA deliverables accepted|Implement feedback and submit to NASA|
 |POLP released|Release to the team|
-|STEM Engagement Report accepted|Implement feedback and submit to NASA|
-|Systems Engineering Paper accepted|Implement feedback and submit to NASA|
-|Team competition presentation accepted|Implement feedback and submit to NASA|
 |Testing schedule accepted or corrective actions baselined|Implement corrective actions|
 |TPM status verified against system requirements or corrective actions baselined|Implement corrective actions|
 
@@ -375,14 +369,14 @@ Review manufacturing progress and facilities set up in preparation for Proof of 
 - Leadership
 
 ### Schedule
-Within two to three (2-3) weeks before Proof of Life is due.
+Within two to three (2-3) work weeks before Proof of Life is due.
 
 ### Agenda Outline
-1. Engineering subteam leads will discuss their manufacturing and testing progress, and receive feedback
-2. The Systems Lead will present the Proof of Life Plan and receive feedback
-3. The Business Lead will present the STEM Engagement Report and receive feedback
-4. The Systems Lead will present the Systems Engineering Paper and receive feedback
-5. The president will present the team competition presentation and receive feedback
+1. Engineering subteam leads will discuss their manufacturing and testing progress and then receive feedback
+2. The Systems Lead will present the Proof of Life Plan and then receive feedback
+3. The Business Lead will present the STEM Engagement Report and then receive feedback
+4. The Systems Lead will present the Systems Engineering Paper and then receive feedback
+5. The president will present the team competition presentation and then receive feedback
 6. The Business Lead will review the updated budget status
 7. The president will review the updated schedule
 
@@ -407,6 +401,7 @@ Within two to three (2-3) weeks before Proof of Life is due.
 - **DFMEA** - Design failure mode effects analysis
 - **Integration Analysis** - A summary of key characteristics that pose integration threats and their likely impact on manufacturing, as well as recommended solutions
 - **Integration Plan** - A plan for determining and monitoring key characteristics that pose integration threats
+- **Lead Time Analysis** - An analysis of all major components or stock required and what lead times will be for procurement to prevent procurement issues
 - **Manufacturing schedule** - A schedule for when and where parts and assemblies will be manufactured and assembled
 - **Meta-information** - All the information about a specific review, including the final agenda
 - **POLP** - Proof of Life Plan; The plan for completing Proof of Life, including open actions for facilities and the agenda/schedule for recording and editing
