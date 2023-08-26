@@ -33,11 +33,11 @@ Each review will have the following attributes defined:
 
 ### Notes About Semantics
 - Materials for the review package do not contain verbs, adverbs, or adjectives that are past particle forms of verbs
-- Criteria include a past participle form of a verb prefixed to a deliverable, but no verbs or adverbs
+- Criteria include a past participle form of a verb suffixed to a deliverable, but no verbs or adverbs
 - Unordered lists and tables are sorted in alphabetical order
 - "Accepted" means feedback was given to the design authorities during the review and all relevant members accepted the deliverable after feedback, but feedback has not yet been implemented
-- "Baselined" refers to a completed initial draft
-- "Released" refers to a final and unmodifiable draft
+- "Baselined" refers to a completed initial draft for non-CI deliverables or an unfinished draft for CI deliverables
+- "Released" refers to a final and unmodifiable draft, applicable only to CI and external deliverables
 
 ## Program Kickoff
 
@@ -48,9 +48,9 @@ Review the scope, cost, and schedule for the upcoming year's club activities.
 *Configuration Item
 |Material|Responsible Party|
 |:---|:---|
+|Budget and funding report|Business Lead|
 |Competition rulebook|NASA|
 |Customer requirements|Systems Lead|
-|Funding estimate|Business Lead|
 |Program Kickoff meta-information*|Systems Lead, President|
 |SEMP*|Systems Lead|
 |Team schedule|President|
@@ -58,17 +58,17 @@ Review the scope, cost, and schedule for the upcoming year's club activities.
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Initial team schedule|President|
-|Initial customer requirements|Systems Lead|
-|Released competition rulebook|NASA|
-|Released review package|Systems Lead|
-|Updated budget and spending estimate|Business Lead|
-|Updated SEMP release|Systems Lead|
+|Budget and spending report baselined|Business Lead|
+|Competition rulebook released|NASA|
+|Customer requirements baselined|Systems Lead|
+|Review package released|Systems Lead|
+|SEMP updated|Systems Lead|
+|Team schedule baselined|President|
 
 ### Success Criteria
 |Criterion|Post Review Actions|
 |:---|:---|
-|Budget and funding estimate accepted|Implement feedback|
+|Budget and funding report accepted|Implement feedback|
 |Customer requirements accepted|Implement feedback, approve, and release|
 |Request for clarification to NASA baselined|Query the team for additional requests before sending to NASA|
 |SEMP accepted|Implement feedback, approve, and release|
@@ -88,8 +88,8 @@ Within two (2) weeks after the first release of the Rulebook, if released before
 5. The Systems Lead will review the SEMP and receive feedback
 6. The president will review the initial team schedule
 7. The leadership team will agree upon a schedule to commit to
-8. The Business Lead will review the initial budget estimate
-9. The leadership team will agree upon an initial budget to commit to
+8. The Business Lead will review the initial budget and funding report
+9. The leadership team will agree upon the initial budget and funding to commit to
 
 ## System Requirements Review (SRR)
 
@@ -100,7 +100,7 @@ Ensure system requirements are valid, adequate, and satisfy stakeholder requirem
 *Configuration Item
 |Material|Responsible Party|
 |:---|:---|
-|Budget and spending estimate|Business|
+|Budget and spending report|Business|
 |SRR meta-information|Systems|
 |Stakeholder requirements*|Systems|
 |Team schedule|President|
@@ -110,12 +110,13 @@ Ensure system requirements are valid, adequate, and satisfy stakeholder requirem
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Baselined stakeholder requirements|Systems|
-|Baselined top-level system requirements|Systems|
-|Baselined top-level TPMs|Systems|
-|Passed Program Kickoff|Leadership team|
-|Updated budget estimate|Business|
-|Updated team schedule|President|
+|Budget and spending report updated|Business|
+|Program Kickoff passed|Leadership team|
+|Review package released|Systems|
+|Stakeholder requirements released|Systems|
+|Team schedule updated|President|
+|Top-level system requirements released|Systems|
+|Top-level TPMs baselined|Systems|
 
 ### Success Criteria
 |Criterion|Post Review Actions|
@@ -135,8 +136,7 @@ Within one to two (1-2) weeks after the official start of club activities and on
 ### Agenda Outline
 1. Systems will review the stakeholder requirements and receive feedback
 2. Systems will review the top-level system requirements and TPMs, and receive feedback
-3. Business will review the updated budget estimate
-4. The president will review the updated schedule and deliver final remarks
+3. The president will review the updated schedule and deliver final remarks
 
 ## System Design Review (SDR)
 
@@ -147,10 +147,11 @@ Ensure that lower-level system requirements align with top-level system requirem
 *Configuration Item
 |Material|Responsible Party|
 |:---|:---|
-|Budget estimate|Business|
+|Budget and funding report|Business|
 |DFMEAs*|Engineering subteams|
 |Integration Plan*|Systems|
 |Low-level system requirements*|Engineering subteams|
+|Proceduralized standard parts request|Systems|
 |SDR meta-information|Systems|
 |System architectures|Engineering subteams|
 |Team schedule|President|
@@ -159,15 +160,17 @@ Ensure that lower-level system requirements align with top-level system requirem
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Baselined Integration Plan|Systems|
-|Baselined low-level system requirements|Engineering subteams|
-|Baselined system architecture|Engineering subteams|
-|Baselined TPM allocation|Chief Engineer, engineering subteam leads|
-|Baselined DFMEA|Engineering subteams|
-|Passed SRR|Team|
-|Submitted reuse approach|Engineering subteams|
-|Updated budget estimate|Business|
-|Updated team schedule|President|
+|Budget and spending report updated|Business|
+|DFMEAs released|Engineering subteams|
+|Integration Plan released|Systems|
+|Low-level system requirements released|Engineering subteams|
+|Reuse approach submitted|Engineering subteams|
+|Review package released|Systems|
+|SRR passed|Team|
+|Standard parts request updated|Systems|
+|System architecture baselined|Engineering subteams|
+|Team schedule updated|President|
+|TPM allocation baselined|Chief Engineer, engineering subteam leads|
 
 ### Success Criteria
 |Criterion|Post Review Actions|
@@ -175,6 +178,7 @@ Ensure that lower-level system requirements align with top-level system requirem
 |DFMEAs accepted and verified for recommended actions|Implement feedback and release|
 |Integration Plan accepted|Implement feedback. approve, and release|
 |Low-level system requirements accepted and verified against top-level system requirements|Implement feedback, approve, and release|
+|Standard parts request accepted|Implement feedback and release|
 |System architecture accepted and verified against system requirements|Implement feedback and release|
 |TPM allocation accepted and verified against system requirements|Implement feedback and release|
 
@@ -190,7 +194,7 @@ Within two to four (2-4) weeks after SRR.
 ### Agenda Outline
 1. Engineering subteams will present their system requirements, system architecture, TPM allocations, and DFMEA, and receive feedback
 2. Systems will present the Integration Plan and receive feedback
-3. Business will review the updated budget estimate
+3. Systems will present the standard parts request system and receive feedback
 4. The president will review the updated schedule and deliver final remarks
 
 ## Preliminary Design Review (PDR)
@@ -202,7 +206,7 @@ Ensure initial design efforts align with system requirements while not posing in
 *Configuration Item
 |Material|Responsible Party|
 |:---|:---|
-|Budget estimate|Business|
+|Budget and funding report|Business|
 |Changes to previously accepted documents|Engineering subteams|
 |ConOps|Chief Engineer|
 |DFMEAs*|Engineering subteams|
@@ -210,7 +214,6 @@ Ensure initial design efforts align with system requirements while not posing in
 |Preliminary BOM|Chief Engineer|
 |Preliminary design specifications|Engineering subteams|
 |Proceduralized procurement process|Business|
-|Proceduralized standard parts request|Systems|
 |Team schedule|President|
 |TPM status|Chief Engineer|
 |Trade studies|Engineering subteams|
@@ -223,10 +226,10 @@ Ensure initial design efforts align with system requirements while not posing in
 |Baselined design specifications|Engineering subteams|
 |Passed SDR|Team|
 |Released trade studies|Engineering subteams|
+|Review package released|Systems|
 |Updated budget estimate|Business|
 |Updated DFMEA|Engineering subteams|
 |Updated procurement process|Business|
-|Updated standard parts request|Systems|
 |Updated system architecture|Engineering subteams|
 |Updated team schedule|President|
 |Updated TPM allocation and status|Chief Engineer, engineering subteam leads|
@@ -238,7 +241,6 @@ Ensure initial design efforts align with system requirements while not posing in
 |Design specifications accepted and verified against system requirements|Implement feedback|
 |DFMEAs accepted and verified for recommended actions|Implement feedback and release|
 |Procurement process accepted|Implement feedback and release|
-|Standard parts request accepted|Implement feedback and release|
 |System architecture accepted and verified against system requirements|Implement feedback and release|
 |TPM allocation accepted and verified against system requirements|Implement feedback and release|
 
@@ -254,10 +256,8 @@ Within one to two (1-2) weeks before Thanksgiving break.
 ### Agenda Outline
 1. The Chief Engineer will present ConOps and review TPM status, and receive feedback
 2. Engineering subteams will present their initial designs and DFMEA, and receive feedback
-3. Systems will present the standard parts request system and receive feedback
-4. Business will present the procurement process and receive feedback
-5. Business will review the updated budget estimate
-6. The president will review the updated schedule and deliver final remarks
+3. Business will present the procurement process and receive feedback
+4. The president will review the updated schedule and deliver final remarks
 
 ## Critical Design Review (CDR)
 
@@ -270,7 +270,7 @@ Review design prior to engineering release in preparation for manufacturing, ass
 |:---|:---|
 |Additional trade studies|Engineering subteams|
 |BOM|Chief Engineer|
-|Budget status|Business|
+|Budget and funding report|Business|
 |CDR meta-information|Systems|
 |Changes to previously accepted documents|Engineering subteams|
 |DFMEAs*|Engineering subteams|
@@ -291,6 +291,7 @@ Review design prior to engineering release in preparation for manufacturing, ass
 |Released design specifications|Engineering subteams|
 |Released Integration Analysis|Systems|
 |Released trade studies|Engineering subteams|
+|Review package released|Systems|
 |Updated budget status|Business|
 |Updated ConOps|Chief Engineer|
 |Updated DFMEA|Engineering subteams|
@@ -323,8 +324,7 @@ Within two to three (2-3) weeks after the start of the second semester.
 2. Engineering subteams will present their designs, DFMEAs, trade studies, supporting analyses, manufacturing schedules, and testing schedules, and receive feedback
 3. Systems will present the Integration Analysis and receive feedback
 4. Fabrication will present safety information and rules for using the manufacturing spaces
-5. Business will review the updated budget status
-6. President will review the updated schedule and deliver final remarks
+5. President will review the updated schedule and deliver final remarks
 
 ## Test Readiness Review (TRR)
 
@@ -335,7 +335,7 @@ Review manufacturing progress and facilities set up in preparation for Proof of 
 *Configuration Item
 |Material|Responsible Party|
 |:---|:---|
-|Budget status|Business Lead|
+|Budget and funding report|Business Lead|
 |Manufacturing schedules|Engineering subteam leads|
 |POLP*|Systems Lead|
 |STEM Engagement Report|Business|
@@ -353,6 +353,7 @@ Review manufacturing progress and facilities set up in preparation for Proof of 
 |Baselined STEM Engagement Report|Business|
 |Baselined Systems Engineering Paper|Systems Lead|
 |Baselined Team competition presentation|President|
+|Review package released|Systems Lead|
 |Updated budget status|Business Lead|
 |Updated manufacturing schedules|Engineering subteam leads, Fabrication Lead|
 |Updated team schedule|President|
