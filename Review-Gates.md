@@ -5,6 +5,20 @@ Review gates serve as important milestones for the team to aim for to ensure on-
 The engineering lifecycle identifies the distinct phases that the team will go through during the competition year. These phases are important to understand the environment that the team is operating under and provide context for the review gates that need to happen.
 ![Engineering Lifecycle Diagram](https://github.com/PurdueLunabotics/wiki/blob/master/wiki-images/Engineering%20Lifecycle.jpg)
 
+**Initialization** - The initialization phase starts when team activities conclude for the competition year and the incoming leadership members begin preparing for the next competition year. In this phase, leadership members refine processes and knowledge for their subteam or areas of responsibility. This phase aims to ensure the team can improve on previous lessons and prepare for the next design cycle.
+
+**Definition** - The definition phase starts when NASA releases the rulebook for the competition year. In this phase, leadership members identify the objective, and the team explores the solution space. Program Kickoff is the review gate that marks the beginning of this phase, while SRR marks the end. This phase aims to establish clear objectives for the team to pursue in the following phase.
+
+**Development** - The development phase starts when the team is ready to brainstorm design ideas. In this phase, the team selects a design and models how the system will function during competition. All of the typical engineering work, including CAD modeling and simulations, will be required to reach a mature design ready to be fabricated and tested. SRR marks the beginning of this phase, while CDR marks the end. This phase aims to establish a complete engineering design for the team to manufacture in the next phase.
+
+**Fabrication** - The fabrication phase starts when the team is ready to construct the rover. In this phase, the team manufactures, assembles, and integrates all hardware and software for the rover. CDR marks the beginning of this phase, while TRR marks the end. This phase aims to produce a functional rover for the team to validate in the next phase.
+
+**Verification and Validation** - The verification and validation phase starts when the team has produced hardware or software that is ready for testing. In this phase, the team will conduct tests to measure the performance and characteristics of the produced units and systems. TRR marks the beginning of this phase, while the preparation to transport the rover for competition marks the end. This phase aims to confirm the performance and validity of the rover.
+
+**Operation and Maintenance** - The operation and maintenance phase starts when the team has completed testing all systems and is confident in the function of the rover. In this phase, the team will compete with the rover and provide support to maintain its operation. The beginning of this phase is marked when the rover is prepared for transportation and the ending is marked by the conclusion of the competition. This phase aims to let the rover perform in competition.
+
+**Disposal and Archival** - The disposal and archival phase starts after the competition has taken place and the rover is ready to be retired. In this phase, the team will decide how to manage the rover, either dismantling and salvaging the rover or continuing maintenance for testing or demonstration purposes. The incumbent leadership team will also note lessons learned from the competition year and pass both knowledge and responsibilities on to the incoming leadership team. The completion of the competition marks the beginning of this phase, while the end of this phase may drag on as long as there is still involvement from the incumbent leadership. This phase aims to ensure a smooth transition between competition years.
+
 # Our Reviews
 Each review will have the following attributes defined:
 
@@ -15,7 +29,6 @@ Each review will have the following attributes defined:
 **Responsible Party** - the owners responsible for ensuring the entrance criteria are completed  
 **Participants** - who will be invited to participate in the review  
 **Schedule** - when this review will take place  
-**Tools** - what resources are expected to be used before and during the review  
 **Sample Agenda Outline** - an example of a rough outline for what the agenda could look like on the day of the review
 
 ### Notes About Semantics
@@ -36,26 +49,29 @@ Review the scope, cost, and schedule for the upcoming year's club activities.
 |Material|Responsible Party|
 |:---|:---|
 |Competition rulebook|NASA|
+|Customer requirements|Systems Lead|
 |Funding estimate|Business Lead|
-|Program Kickoff meta-information*|Operations Lead, President|
-|SEMP*|Operations Lead|
+|Program Kickoff meta-information*|Systems Lead, President|
+|SEMP*|Systems Lead|
 |Team schedule|President|
 
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
 |Initial team schedule|President|
+|Initial customer requirements|Systems Lead|
 |Released competition rulebook|NASA|
-|Updated funding estimate|Business Lead|
-|Updated SEMP release|Operations Lead|
+|Released review package|Systems Lead|
+|Updated budget and spending estimate|Business Lead|
+|Updated SEMP release|Systems Lead|
 
 ### Success Criteria
 |Criterion|Post Review Actions|
 |:---|:---|
-|Funding estimate accepted|Implement feedback|
-|Customer requirements baselined|Release to the team|
-|SEMP accepted|Implement feedback, approve, and release|
+|Budget and funding estimate accepted|Implement feedback|
+|Customer requirements accepted|Implement feedback, approve, and release|
 |Request for clarification to NASA baselined|Query the team for additional requests before sending to NASA|
+|SEMP accepted|Implement feedback, approve, and release|
 |Team schedule baselined|Release to the team|
 
 ### Participants
@@ -65,15 +81,15 @@ Review the scope, cost, and schedule for the upcoming year's club activities.
 Within two (2) weeks after the first release of the Rulebook, if released before the start of school. Otherwise, within a (1) week after the first release of the Rulebook.
 
 ### Sample Agenda Outline
-1. Operations Lead will review how stakeholder requirements are structured and what to look for
-2. Leadership team will review relevant sections and create stakeholder requirements for NASA
-3. Leadership team will draft questions about ambiguous or concerning requirements for NASA; Operations Lead will polish up customer requirements
-4. Leadership team will sign off the initial version of customer requirements
-5. Operations Lead will review the CMP and receive feedback
-6. President will review the initial team schedule
-7. Leadership team will agree upon a schedule to commit to
-8. Business Lead will review the initial budget estimate
-9. Leadership team will agree upon an initial budget to commit to
+1. The Systems Lead will review how stakeholder requirements are structured and what to look for
+2. The Systems Lead will review initial stakeholder requirements for NASA
+3. The leadership team will draft questions about ambiguous or concerning requirements for NASA; the Systems Lead will note feedback for customer requirements
+4. The leadership team will sign off the initial version of customer requirements
+5. The Systems Lead will review the SEMP and receive feedback
+6. The president will review the initial team schedule
+7. The leadership team will agree upon a schedule to commit to
+8. The Business Lead will review the initial budget estimate
+9. The leadership team will agree upon an initial budget to commit to
 
 ## System Requirements Review (SRR)
 
@@ -84,19 +100,19 @@ Ensure system requirements are valid, adequate, and satisfy stakeholder requirem
 *Configuration Item
 |Material|Responsible Party|
 |:---|:---|
-|Budget estimate|Business|
-|SRR meta-information|Operations|
-|Stakeholder requirements*|Operations|
+|Budget and spending estimate|Business|
+|SRR meta-information|Systems|
+|Stakeholder requirements*|Systems|
 |Team schedule|President|
-|Top-level system requirements*|Operations|
-|Top-level TPMs|Operations|
+|Top-level system requirements*|Systems|
+|Top-level TPMs|Systems|
 
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Baselined stakeholder requirements|Operations|
-|Baselined top-level system requirements|Operations|
-|Baselined top-level TPMs|Operations|
+|Baselined stakeholder requirements|Systems|
+|Baselined top-level system requirements|Systems|
+|Baselined top-level TPMs|Systems|
 |Passed Program Kickoff|Leadership team|
 |Updated budget estimate|Business|
 |Updated team schedule|President|
@@ -114,13 +130,13 @@ Ensure system requirements are valid, adequate, and satisfy stakeholder requirem
 - Club members
 
 ### Schedule
-Within two to three (2-3) weeks after the official start of club activities.
+Within one to two (1-2) weeks after the official start of club activities and onboarding of new members.
 
 ### Agenda Outline
-1. Operations will review the stakeholder requirements and receive feedback
-2. Operations will review the top-level system requirements and TPMs, and receive feedback
+1. Systems will review the stakeholder requirements and receive feedback
+2. Systems will review the top-level system requirements and TPMs, and receive feedback
 3. Business will review the updated budget estimate
-4. President will review the updated schedule and deliver final remarks
+4. The president will review the updated schedule and deliver final remarks
 
 ## System Design Review (SDR)
 
@@ -133,9 +149,9 @@ Ensure that lower-level system requirements align with top-level system requirem
 |:---|:---|
 |Budget estimate|Business|
 |DFMEAs*|Engineering subteams|
-|Integration Plan*|Operations|
+|Integration Plan*|Systems|
 |Low-level system requirements*|Engineering subteams|
-|SDR meta-information|Operations|
+|SDR meta-information|Systems|
 |System architectures|Engineering subteams|
 |Team schedule|President|
 |TPM allocation|Chief Engineer, engineering subteam leads|
@@ -143,7 +159,7 @@ Ensure that lower-level system requirements align with top-level system requirem
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Baselined Integration Plan|Operations|
+|Baselined Integration Plan|Systems|
 |Baselined low-level system requirements|Engineering subteams|
 |Baselined system architecture|Engineering subteams|
 |Baselined TPM allocation|Chief Engineer, engineering subteam leads|
@@ -169,13 +185,13 @@ Ensure that lower-level system requirements align with top-level system requirem
 - Possibly members of industry/academia
 
 ### Schedule
-Within three to four (3-4) weeks after SRR.
+Within two to four (2-4) weeks after SRR.
 
 ### Agenda Outline
 1. Engineering subteams will present their system requirements, system architecture, TPM allocations, and DFMEA, and receive feedback
-2. Operations will present the Integration Plan and receive feedback
+2. Systems will present the Integration Plan and receive feedback
 3. Business will review the updated budget estimate
-4. President will review the updated schedule and deliver final remarks
+4. The president will review the updated schedule and deliver final remarks
 
 ## Preliminary Design Review (PDR)
 
@@ -190,11 +206,11 @@ Ensure initial design efforts align with system requirements while not posing in
 |Changes to previously accepted documents|Engineering subteams|
 |ConOps|Chief Engineer|
 |DFMEAs*|Engineering subteams|
-|PDR meta-information|Operations|
+|PDR meta-information|Systems|
 |Preliminary BOM|Chief Engineer|
 |Preliminary design specifications|Engineering subteams|
 |Proceduralized procurement process|Business|
-|Proceduralized standard parts request|Operations|
+|Proceduralized standard parts request|Systems|
 |Team schedule|President|
 |TPM status|Chief Engineer|
 |Trade studies|Engineering subteams|
@@ -210,7 +226,7 @@ Ensure initial design efforts align with system requirements while not posing in
 |Updated budget estimate|Business|
 |Updated DFMEA|Engineering subteams|
 |Updated procurement process|Business|
-|Updated standard parts request|Operations|
+|Updated standard parts request|Systems|
 |Updated system architecture|Engineering subteams|
 |Updated team schedule|President|
 |Updated TPM allocation and status|Chief Engineer, engineering subteam leads|
@@ -236,12 +252,12 @@ Ensure initial design efforts align with system requirements while not posing in
 Within one to two (1-2) weeks before Thanksgiving break.
 
 ### Agenda Outline
-1. Chief Engineer will present ConOps and review TPM status, and receive feedback
+1. The Chief Engineer will present ConOps and review TPM status, and receive feedback
 2. Engineering subteams will present their initial designs and DFMEA, and receive feedback
-3. Operations will present the standard parts request system and receive feedback
+3. Systems will present the standard parts request system and receive feedback
 4. Business will present the procurement process and receive feedback
 5. Business will review the updated budget estimate
-6. President will review the updated schedule and deliver final remarks
+6. The president will review the updated schedule and deliver final remarks
 
 ## Critical Design Review (CDR)
 
@@ -255,25 +271,25 @@ Review design prior to engineering release in preparation for manufacturing, ass
 |Additional trade studies|Engineering subteams|
 |BOM|Chief Engineer|
 |Budget status|Business|
-|CDR meta-information|Operations|
+|CDR meta-information|Systems|
 |Changes to previously accepted documents|Engineering subteams|
 |DFMEAs*|Engineering subteams|
 |Design specifications and supporting analyses|Engineering subteams|
-|Integration Analysis|Operations|
-|Manufacturing schedules|Engineering subteams, Operations, Fabrication|
+|Integration Analysis|Systems|
+|Manufacturing schedules|Engineering subteams, Systems, Fabrication|
 |Team schedule|President|
-|Testing schedules|Engineering subteams, Operations, Fabrication|
+|Testing schedules|Engineering subteams, Systems, Fabrication|
 |TPM status|Chief Engineer|
 
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Baselined manufacturing schedules|Engineering subteams, Operations, Fabrication|
-|Baselined testing schedules|Engineering subteams, Operations, Fabrication|
+|Baselined manufacturing schedules|Engineering subteams, Systems, Fabrication|
+|Baselined testing schedules|Engineering subteams, Systems, Fabrication|
 |Passed PDR|Team|
 |Released BOM|Chief Engineer|
 |Released design specifications|Engineering subteams|
-|Released Integration Analysis|Operations|
+|Released Integration Analysis|Systems|
 |Released trade studies|Engineering subteams|
 |Updated budget status|Business|
 |Updated ConOps|Chief Engineer|
@@ -305,7 +321,7 @@ Within two to three (2-3) weeks after the start of the second semester.
 ### Agenda Outline
 1. Chief Engineer will review the TPM status
 2. Engineering subteams will present their designs, DFMEAs, trade studies, supporting analyses, manufacturing schedules, and testing schedules, and receive feedback
-3. Operations will present the Integration Analysis and receive feedback
+3. Systems will present the Integration Analysis and receive feedback
 4. Fabrication will present safety information and rules for using the manufacturing spaces
 5. Business will review the updated budget status
 6. President will review the updated schedule and deliver final remarks
@@ -321,21 +337,21 @@ Review manufacturing progress and facilities set up in preparation for Proof of 
 |:---|:---|
 |Budget status|Business Lead|
 |Manufacturing schedules|Engineering subteam leads|
-|POLP*|Operations Lead|
+|POLP*|Systems Lead|
 |STEM Engagement Report|Business|
-|Systems Engineering Paper|Operations Lead|
+|Systems Engineering Paper|Systems Lead|
 |Team competition presentation|President|
 |Team schedule|President|
 |Testing schedules|Engineering subteam leads|
 |TPM status|Chief Engineer|
-|TRR meta-information|Operations Lead, President|
+|TRR meta-information|Systems Lead, President|
 
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Baselined POLP|Operations Lead|
+|Baselined POLP|Systems Lead|
 |Baselined STEM Engagement Report|Business|
-|Baselined Systems Engineering Paper|Operations Lead|
+|Baselined Systems Engineering Paper|Systems Lead|
 |Baselined Team competition presentation|President|
 |Updated budget status|Business Lead|
 |Updated manufacturing schedules|Engineering subteam leads, Fabrication Lead|
@@ -362,12 +378,12 @@ Within two to three (2-3) weeks before Proof of Life is due.
 
 ### Agenda Outline
 1. Engineering subteam leads will discuss their manufacturing and testing progress, and receive feedback
-2. Operations Lead will present the Proof of Life Plan and receive feedback
-3. Business Lead will present the STEM Engagement Report and receive feedback
-4. Operations Lead will present the Systems Engineering Paper and receive feedback
-5. President will present the team competition presentation and receive feedback
-6. Business Lead will review the updated budget status
-7. President will review the updated schedule
+2. The Systems Lead will present the Proof of Life Plan and receive feedback
+3. The Business Lead will present the STEM Engagement Report and receive feedback
+4. The Systems Lead will present the Systems Engineering Paper and receive feedback
+5. The president will present the team competition presentation and receive feedback
+6. The Business Lead will review the updated budget status
+7. The president will review the updated schedule
 
 # Index
 
@@ -382,7 +398,6 @@ Within two to three (2-3) weeks before Proof of Life is due.
 - Google Forms
 - Google Sheets
 - Google Slides
-- Jama
 
 ## Review Package Material
 - **BOM** - Bill of Materials
