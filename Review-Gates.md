@@ -58,7 +58,7 @@ Review the scope, cost, and schedule for the upcoming year's club activities.
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Budget and spending report baselined|Business Lead|
+|Budget and funding report baselined|Business Lead|
 |Competition rulebook released|NASA|
 |Customer requirements baselined|Systems Lead|
 |Review package released|Systems Lead|
@@ -85,7 +85,7 @@ Within two (2) weeks after the first release of the Rulebook, if released before
 2. The Systems Lead will review initial stakeholder requirements for NASA
 3. The leadership team will draft questions about ambiguous or concerning requirements for NASA; the Systems Lead will note feedback for customer requirements
 4. The leadership team will sign off the initial version of customer requirements
-5. The Systems Lead will review the SEMP and receive feedback
+5. The Systems Lead will review the SEMP and then receive feedback
 6. The president will review the initial team schedule
 7. The leadership team will agree upon a schedule to commit to
 8. The Business Lead will review the initial budget and funding report
@@ -100,7 +100,7 @@ Ensure system requirements are valid, adequate, and satisfy stakeholder requirem
 *Configuration Item
 |Material|Responsible Party|
 |:---|:---|
-|Budget and spending report|Business|
+|Budget and funding report|Business|
 |SRR meta-information|Systems|
 |Stakeholder requirements*|Systems|
 |Team schedule|President|
@@ -110,7 +110,7 @@ Ensure system requirements are valid, adequate, and satisfy stakeholder requirem
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Budget and spending report updated|Business|
+|Budget and funding report updated|Business|
 |Program Kickoff passed|Leadership team|
 |Review package released|Systems|
 |Stakeholder requirements released|Systems|
@@ -134,8 +134,8 @@ Ensure system requirements are valid, adequate, and satisfy stakeholder requirem
 Within one to two (1-2) weeks after the official start of club activities and onboarding of new members.
 
 ### Agenda Outline
-1. Systems will review the stakeholder requirements and receive feedback
-2. Systems will review the top-level system requirements and TPMs, and receive feedback
+1. Systems will review the stakeholder requirements and then receive feedback
+2. Systems will review the top-level system requirements and TPMs, then receive feedback
 3. The president will review the updated schedule and deliver final remarks
 
 ## System Design Review (SDR)
@@ -160,7 +160,7 @@ Ensure that lower-level system requirements align with top-level system requirem
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Budget and spending report updated|Business|
+|Budget and funding report updated|Business|
 |DFMEAs released|Engineering subteams|
 |Integration Plan released|Systems|
 |Low-level system requirements released|Engineering subteams|
@@ -192,9 +192,9 @@ Ensure that lower-level system requirements align with top-level system requirem
 Within two to four (2-4) weeks after SRR.
 
 ### Agenda Outline
-1. Engineering subteams will present their system requirements, system architecture, TPM allocations, and DFMEA, and receive feedback
-2. Systems will present the Integration Plan and receive feedback
-3. Systems will present the standard parts request system and receive feedback
+1. Engineering subteams will present their system requirements, system architecture, TPM allocations, and DFMEA, then receive feedback
+2. Systems will present the Integration Plan and then receive feedback
+3. Systems will present the standard parts request system and then receive feedback
 4. The president will review the updated schedule and deliver final remarks
 
 ## Preliminary Design Review (PDR)
@@ -208,10 +208,10 @@ Ensure initial design efforts align with system requirements while not posing in
 |:---|:---|
 |Budget and funding report|Business|
 |Changes to previously accepted documents|Engineering subteams|
-|ConOps|Chief Engineer|
+|ConOps*|Chief Engineer|
 |DFMEAs*|Engineering subteams|
+|Lead time analysis|Chief Engineer|
 |PDR meta-information|Systems|
-|Preliminary BOM|Chief Engineer|
 |Preliminary design specifications|Engineering subteams|
 |Proceduralized procurement process|Business|
 |Team schedule|President|
@@ -221,18 +221,18 @@ Ensure initial design efforts align with system requirements while not posing in
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Baselined BOM|Chief Engineer|
-|Baselined ConOps|Chief Engineer|
-|Baselined design specifications|Engineering subteams|
-|Passed SDR|Team|
-|Released trade studies|Engineering subteams|
+|Budget and funding report updated|Business|
+|ConOps released|Chief Engineer|
+|Design specifications baselined|Engineering subteams|
+|DFMEAs released|Engineering subteams|
+|Lead time analysis baselined|Chief Engineer|
+|Procurement process updated|Business|
+|SDR Passed|Team|
+|System architecture updated|Engineering subteams|
 |Review package released|Systems|
-|Updated budget estimate|Business|
-|Updated DFMEA|Engineering subteams|
-|Updated procurement process|Business|
-|Updated system architecture|Engineering subteams|
-|Updated team schedule|President|
-|Updated TPM allocation and status|Chief Engineer, engineering subteam leads|
+|Team schedule updated|President|
+|TPM allocation and status updated|Chief Engineer, engineering subteam leads|
+|Trade studies released|Engineering subteams|
 
 ### Success Criteria
 |Criterion|Post Review Actions|
@@ -240,6 +240,7 @@ Ensure initial design efforts align with system requirements while not posing in
 |ConOps accepted and verified against system requirements|Implement feedback and release|
 |Design specifications accepted and verified against system requirements|Implement feedback|
 |DFMEAs accepted and verified for recommended actions|Implement feedback and release|
+|Lead time analysis accepted|Take actions for long lead time items|
 |Procurement process accepted|Implement feedback and release|
 |System architecture accepted and verified against system requirements|Implement feedback and release|
 |TPM allocation accepted and verified against system requirements|Implement feedback and release|
@@ -254,9 +255,9 @@ Ensure initial design efforts align with system requirements while not posing in
 Within one to two (1-2) weeks before Thanksgiving break.
 
 ### Agenda Outline
-1. The Chief Engineer will present ConOps and review TPM status, and receive feedback
-2. Engineering subteams will present their initial designs and DFMEA, and receive feedback
-3. Business will present the procurement process and receive feedback
+1. The Chief Engineer will present ConOps, lead time analysis, and review TPM status, then receive feedback
+2. Engineering subteams will present their initial designs and DFMEA, then receive feedback
+3. Business will present the procurement process and then receive feedback
 4. The president will review the updated schedule and deliver final remarks
 
 ## Critical Design Review (CDR)
@@ -275,7 +276,7 @@ Review design prior to engineering release in preparation for manufacturing, ass
 |Changes to previously accepted documents|Engineering subteams|
 |DFMEAs*|Engineering subteams|
 |Design specifications and supporting analyses|Engineering subteams|
-|Integration Analysis|Systems|
+|Integration Analysis*|Systems|
 |Manufacturing schedules|Engineering subteams, Systems, Fabrication|
 |Team schedule|President|
 |Testing schedules|Engineering subteams, Systems, Fabrication|
@@ -289,8 +290,7 @@ Review design prior to engineering release in preparation for manufacturing, ass
 |Passed PDR|Team|
 |Released BOM|Chief Engineer|
 |Released design specifications|Engineering subteams|
-|Released Integration Analysis|Systems|
-|Released trade studies|Engineering subteams|
+|Integration Analysis released|Systems|
 |Review package released|Systems|
 |Updated budget status|Business|
 |Updated ConOps|Chief Engineer|
