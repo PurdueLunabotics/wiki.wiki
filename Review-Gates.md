@@ -1,7 +1,7 @@
 # Purpose
 Review gates serve as important milestones for the team to aim for to ensure on-time deliverable submission and completeness of work. They can also serve as separators between different phases of the engineering lifecycle. By specifying concrete deadlines and intermediate deliverables expected by the deadlines, team members can spend efforts on the tasks on hand while leadership can track progress and implement changes should that be necessary.
 
-# Engineeging Lifecycle
+# Engineering Lifecycle
 The engineering lifecycle identifies the distinct phases that the team will go through during the competition year. These phases are important to understand the environment that the team is operating under and provide context for the review gates that need to happen.
 ![Engineering Lifecycle Diagram](https://github.com/PurdueLunabotics/wiki/blob/master/wiki-images/Engineering%20Lifecycle.jpg)
 
@@ -291,7 +291,7 @@ Review design prior to engineering release in preparation for manufacturing, ass
 |Design specifications finalized|Engineering subteams|
 |DFMEA updated|Engineering subteams|
 |Integration Analysis released|Systems|
-|Manufacturing schedules baselined|Engineering subteams, Systems, Fabrication|
+|Manufacturing schedules baselined|Hardware subteams, Systems, Fabrication|
 |PDR passed|Team|
 |Review package released|Systems|
 |System architecture updated|Engineering subteams|
