@@ -51,7 +51,7 @@ Review the scope, cost, and schedule for the upcoming year's club activities.
 |Budget and Funding Report|Business Lead|
 |Competition Rulebook|NASA|
 |Customer Requirements|Systems Lead|
-|Program Kickoff Meta-Information*|Systems Lead, President|
+|Program Kickoff Meta-Information|Systems Lead, President|
 |SEMP*|Systems Lead|
 |Team Schedule|President|
 
@@ -104,8 +104,8 @@ Ensure system requirements are valid, adequate, and satisfy stakeholder requirem
 |SRR Meta-Information|Systems|
 |Stakeholder Requirements*|Systems|
 |Team Schedule|President|
-|Top-level System Requirements*|Systems|
-|Top-level TPMs|Systems|
+|Top-Level System Requirements*|Systems|
+|Top-Level TPMs|Systems|
 
 ### Entrance Criteria
 |Criterion|Responsible Party|
@@ -115,8 +115,8 @@ Ensure system requirements are valid, adequate, and satisfy stakeholder requirem
 |Review Package released|Systems|
 |Stakeholder Requirements Released|Systems|
 |Team Schedule updated|President|
-|Top-level System Requirements released|Systems|
-|Top-level TPMs baselined|Systems|
+|Top-Level System Requirements released|Systems|
+|Top-Level TPMs baselined|Systems|
 
 ### Success Criteria
 |Criterion|Post Review Actions|
