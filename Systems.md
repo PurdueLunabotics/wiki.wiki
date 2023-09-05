@@ -12,17 +12,20 @@ We are developing better ways to coordinate the systems engineering efforts of P
   * The current plan is never correct, it can only get less wrong
 
 # Our Responsibilities
-The duty of Systems to the club can be captured with the three industry roles/functions that this subteam encompasses:
+The duty of Systems to the club can be captured with the three functions that this subteam encompasses:
 
 ### Documentation
 - Maintain the templates, guides, and standards for the team
+- Record decision-making information to inform future engineers
+- Create concrete deliverables with helpful but meaningful work to achieve goals
 
 ### Process
 - Assist the rest of the team in following the engineering design processes
 - Keep track of TPMs and implement corrective actions for concerning discrepancies or trends
 
 ### Engineering Lifecycle
-- Maintaining the engineering lifecycle for the team
+- Maintain the engineering lifecycle for the team
+- Develop and explain the review process to other members
 - Maintain the Standard Parts Catalog
 
 # Roles
