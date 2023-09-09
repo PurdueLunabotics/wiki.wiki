@@ -31,8 +31,11 @@ The duty of Systems to the club can be captured with the three functions that th
 # Roles
 As a small subteam, it doesn't make sense to have project leads like the engineering subteams, but each person will have a role to play with their respective responsibilities. Members may serve multiple roles.
 
-### Assistant
-This role is the default role for members joining the Systems subteam. Assistants will help maintain and execute the systems engineering process under the guidance of the Systems Lead. Assistants also help with administrative tasks and other miscellaneous tasks that the Systems Lead or other club leaders might need to delegate. Assistants may contribute directly to other subteams but must receive the Systems or Fabrication Lead's approval before leaving to work with another subteam unless they wish to change subteams.
+### Member
+Anyone who joins the Systems subteam is a member. Members will help maintain and execute the systems engineering process under the guidance of the Systems Lead. Members will take ownership over tasks assignments from the Systems RAIL.
+
+### Agent
+Agents spend part of club meetings getting involved with other subteams, learning what they do, how they make decisions, and even participating in subteam-specific work. During this time, Agents will fill out a report that queries certain behaviors and dynamics of the subteam. Agents will regularly report to the Systems subteam about their observations and suggest any necessary corrective actions.
 
 ### Editor
 Editors are the only people other than the Systems Lead allowed to directly edit Systems deliverables for NASA (usually the Project Management Plan and the Systems Engineering Paper). Editors must have substantial technical writing proficiency, as well as a solid understanding of the mechanics and processes of the Systems subteam. Writing proficiency will not be trained, but Systems-specific knowledge may be trained should the Systems Lead determine the candidate's writing ability is adequate.
