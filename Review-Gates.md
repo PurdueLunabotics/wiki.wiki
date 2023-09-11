@@ -82,10 +82,10 @@ Within two (2) weeks after the first release of the Rulebook, if released before
 
 ### Sample Agenda Outline
 1. The Systems Lead will review how Stakeholder Requirements are structured and what to look for
-2. The Systems Lead will review initial Stakeholder Requirements for NASA (Customer Requirements)
+2. The Systems Lead will review initial Stakeholder Requirements for NASA (Customer Requirements) and then receive feedback
 3. The leadership team will draft questions about ambiguous or concerning requirements for NASA; the Systems Lead will note feedback for Customer Requirements
-4. The leadership team will sign off on the initial version of the Customer Requirements
-5. The Systems Lead will review the SEMP and then receive feedback
+4. The Systems Lead will review the SEMP and then receive feedback
+5. The president will discuss plans for VIP
 6. The president will review the initial Team Schedule
 7. The leadership team will agree upon a schedule to commit to
 8. The Business Lead will review the initial Budget and Funding Report
@@ -113,6 +113,7 @@ Ensure system requirements are valid, adequate, and satisfy stakeholder requirem
 |Budget and Funding Report updated|Business|
 |Program Kickoff passed|Systems Lead|
 |Review Package released|Systems|
+|SRR Slides completed|Systems, Business, President|
 |Stakeholder Requirements Released|Systems|
 |Team Schedule updated|President|
 |Top-Level System Requirements released|Systems|
@@ -134,9 +135,12 @@ Ensure system requirements are valid, adequate, and satisfy stakeholder requirem
 Within one to two (1-2) weeks after the official start of club activities and onboarding of new members.
 
 ### Agenda Outline
-1. Systems will review the Stakeholder Requirements and then receive feedback
-2. Systems will review the Top-Level System Requirements and TPMs, then receive feedback
-3. The president will review the updated schedule and deliver final remarks
+1. Systems will explain Stakeholder Requirements and highlight important ones, then receive feedback
+2. Systems will explain System Requirements and highlight the important Top-Level System Requirements, then receive feedback
+3. Systems will explain the TPM tracker and show the top-level ones, then receive feedback
+4. Systems will explain the deliverables for SDR
+5. The president will review the updated schedule and deliver final remarks
+6. The team breaks out into subteams to discuss the results of the review
 
 ## System Design Review (SDR)
 
@@ -148,7 +152,6 @@ Ensure that lower-level system requirements align with top-level system requirem
 |Material|Responsible Party|
 |:---|:---|
 |Budget and Funding Report|Business|
-|DFMEAs*|Engineering subteams|
 |Integration Plan*|Systems|
 |Low-Level System Requirements*|Engineering subteams|
 |Proceduralized Standard Parts Request|Systems|
@@ -156,31 +159,33 @@ Ensure that lower-level system requirements align with top-level system requirem
 |System Architectures|Engineering subteams|
 |Team Schedule|President|
 |TPM Allocation|Chief Engineer, Engineering subteam leads|
+|Trade Studies*|Engineering subteams|
 
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
 |Budget and Funding Report updated|Business|
-|DFMEAs released|Engineering subteams|
 |Integration Plan released|Systems|
 |Low-Level System Requirements released|Engineering subteams|
 |Reuse Approach submitted|Engineering subteams|
 |Review Package released|Systems|
+|SDR Slides completed|All subteams, President, Chief Engineer|
 |SRR passed|Systems Lead|
 |Standard Parts Request updated|Systems|
 |System Architecture baselined|Engineering subteams|
 |Team Schedule updated|President|
 |TPM Allocation baselined|Chief Engineer, Engineering subteam leads|
+|Trade Studies released|Engineering subteams|
 
 ### Success Criteria
 |Criterion|Post Review Actions|
 |:---|:---|
-|DFMEAs accepted and verified for recommended actions|Implement feedback and release|
 |Integration Plan accepted|Implement feedback. approve, and release|
 |Low-Level System Requirements accepted and verified against Top-Level System Requirements|Implement feedback, approve, and release|
 |Standard Parts Request accepted|Implement feedback and release|
 |System Architecture accepted and verified against System Requirements|Implement feedback and release|
 |TPM Allocation accepted and verified against System Requirements|Implement feedback and release|
+|Trade Studies accepted and verified for recommended actions|Implement feedback and release|
 
 ### Participants
 - Club supervisor
@@ -192,10 +197,12 @@ Ensure that lower-level system requirements align with top-level system requirem
 Within two to four (2-4) weeks after SRR.
 
 ### Agenda Outline
-1. Engineering subteams will present their System Requirements, System Architecture, TPM Allocations, and DFMEA, then receive feedback
+1. Engineering subteams will present their System Requirements, System Architecture, TPM Allocations, and Trade Studies, then receive feedback
 2. Systems will present the Integration Plan and then receive feedback
 3. Systems will present the Standard Parts Request system and then receive feedback
-4. The president will review the updated schedule and deliver final remarks
+4. Systems will explain the deliverables for PDR
+5. The president will review the updated schedule and deliver final remarks
+6. The team breaks out into subteams to discuss the results of the review
 
 ## Preliminary Design Review (PDR)
 
@@ -206,6 +213,7 @@ Ensure initial design efforts align with system requirements while not posing in
 *Configuration Item
 |Material|Responsible Party|
 |:---|:---|
+|Additional Trade Studies*|Engineering subteams|
 |Budget and Funding Report|Business|
 |Changes to previously accepted documents|Engineering subteams|
 |ConOps*|Chief Engineer|
@@ -216,7 +224,6 @@ Ensure initial design efforts align with system requirements while not posing in
 |Proceduralized Procurement Process|Business|
 |Team Schedule|President|
 |TPM Status|Chief Engineer|
-|Trade Studies|Engineering subteams|
 
 ### Entrance Criteria
 |Criterion|Responsible Party|
@@ -224,15 +231,15 @@ Ensure initial design efforts align with system requirements while not posing in
 |Budget and Funding Report updated|Business|
 |ConOps released|Chief Engineer|
 |Design Specifications baselined|Engineering subteams|
-|DFMEAs updated|Engineering subteams|
+|DFMEAs released|Engineering subteams|
 |Lead Time Analysis baselined|Chief Engineer|
+|PDR Slides completed|All subteams, President, Chief Engineer|
 |Procurement Process updated|Business|
 |SDR passed|Systems Lead|
 |System Architecture updated|Engineering subteams|
 |Review Package released|Systems|
 |Team Schedule updated|President|
 |TPM Status updated|Chief Engineer, Engineering subteam leads|
-|Trade Studies released|Engineering subteams|
 
 ### Success Criteria
 |Criterion|Post Review Actions|
@@ -256,9 +263,11 @@ Within one to two (1-2) weeks before Thanksgiving break.
 
 ### Agenda Outline
 1. The Chief Engineer will present ConOps, Lead Time Analysis, and review TPM Status, then receive feedback
-2. Engineering subteams will present their initial designs and DFMEA, then receive feedback
+2. Engineering subteams will present their initial designs and DFMEAs, then receive feedback
 3. Business will present the procurement process and then receive feedback
-4. The president will review the updated schedule and deliver final remarks
+4. Systems will explain the deliverables for CDR
+5. The president will review the updated schedule and deliver final remarks
+6. The team breaks out into subteams to discuss the results of the review
 
 ## Critical Design Review (CDR)
 
@@ -269,7 +278,7 @@ Review design prior to engineering release in preparation for manufacturing, ass
 *Configuration Item
 |Material|Responsible Party|
 |:---|:---|
-|Additional Trade Studies|Engineering subteams|
+|Additional Trade Studies*|Engineering subteams|
 |BOM|Chief Engineer|
 |Budget and Funding Report|Business|
 |CDR Meta-Information|Systems|
@@ -287,6 +296,7 @@ Review design prior to engineering release in preparation for manufacturing, ass
 |:---|:---|
 |BOM released|Chief Engineer|
 |Budget and Funding Report updated|Business|
+|CDR Slides completed|All subteams, President, Chief Engineer|
 |ConOps updated|Chief Engineer|
 |Design Specifications finalized|Engineering subteams|
 |DFMEA updated|Engineering subteams|
@@ -325,6 +335,7 @@ Within two to three (2-3) weeks after the start of the second semester.
 3. Systems will present the Integration Analysis and then receive feedback
 4. Fabrication will present safety information and rules for using the manufacturing spaces
 5. The president will review the updated schedule and deliver final remarks
+6. The team breaks out into subteams to discuss the results of the review
 
 ## Test Readiness Review (TRR)
 
