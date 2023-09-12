@@ -26,6 +26,20 @@ rostopic hz <topic>
 rosrun image_view image_view image:=/name_of_topic
 ```
 
+- View time series data (either from rosbag or live stream)
+```
+rosrun plotjuggler plotjuggler
+```
+
+- get transform between two frames (specifically the transform of the TARGET_FRAME expressed in the REFERENCE_FRAME, [read more here](https://manipulation.mit.edu/pick.html#monogram))
+```
+# get specific transform
+rosrun tf tf_echo REFERENCE_FRAME TARGET_FRAME
+
+# get pdf of current frames in a tree diagram
+rosrun tf view_frames
+```
+
 #### Linux/OS Commands
 - get ip addresses
 ```
