@@ -82,15 +82,12 @@ When the requirement is unclear due to terminology, it becomes unverifiable. Com
 Unnecessary requirements create unnecessary costs and artificially constrain designs. When justifying the requirement, ask what larger goal it serves and if that goal can be achieved without this requirement being met.
 
 # A Note About Design Goals
-Design goals follow the same rules that requirements do, however, they are not verifiable. Rather than a "verification" section, that section will be termed the "measurement" section that is functionally the same but indicates validation of systems will not require this assessment. Design goals act as separate entities, just like requirements. Ex. "The subsystem should minimize peak current draw."
+Design goals follow the same rules that requirements do, however, they are not verifiable. Rather than a "verification" section, that section will be termed the "measurement" section which is functionally the same but indicates validation of systems will not require this assessment. Design goals act as separate entities, just like requirements. Ex. "The subsystem should minimize peak current draw." Use "should" rather than "shall" language when specifying design goals.
 
-# Creating Requirements in Google Docs
-System requirements formally reside in a document called "[System Name] System Requirements" in the top-level folder for the system. Requirements are created as subtasks under the system group that it specifies, or the requirement group that it falls under. To ensure the creation of requirements that conform to the most current standards, follow the process below:
+# Creating and Approving Requirements
+System requirements are created from a template that will be prepared by the Systems team. This template should have a worksheet to work through and generate requirements, a section to write the requirements, and an example of proper system requirements.
 
-**DO NOT** add the approval date or add tags to the document name unless you are the Systems Lead. This is official documentation indicating approval by the Systems Lead.
-
-# Approval
-In order for the requirements to receive approval, all requirements must follow the standards noted above for structure, terminology, and completeness.
+System requirements are a Control Item, meaning they must follow the configuration management process outlined in the System Engineering Management Plan. This means the new revision will be checked in with the Systems team for acceptance, and any further revisions will require alerting the Systems team before approval. The Systems team will maintain the released copies that other subteams should reference until a new revision is released.
 
 # Validating Systems
-Validation is done by verifying each requirement with the built system. This process will become fully defined in the future.
+Validation is done by verifying each requirement with the modeled/built system. This will be facilitated through checksheets and a full system verification at the subteam and robot level.
