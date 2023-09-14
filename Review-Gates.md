@@ -167,6 +167,7 @@ Ensure that lower-level system requirements align with top-level system requirem
 |Budget and Funding Report updated|Business|
 |Integration Plan released|Systems|
 |Low-Level System Requirements released|Engineering subteams|
+|Procurement Process updated|Business|
 |Reuse Approach submitted|Engineering subteams|
 |Review Package released|Systems|
 |SDR Slides completed|All subteams, President, Chief Engineer|
@@ -182,6 +183,7 @@ Ensure that lower-level system requirements align with top-level system requirem
 |:---|:---|
 |Integration Plan accepted|Implement feedback. approve, and release|
 |Low-Level System Requirements accepted and verified against Top-Level System Requirements|Implement feedback, approve, and release|
+|Procurement Process presented to leadership|Consensus reached on the process by the leadership team|
 |Standard Parts Request accepted|Implement feedback and release|
 |System Architecture accepted and verified against System Requirements|Implement feedback and release|
 |TPM Allocation accepted and verified against System Requirements|Implement feedback and release|
@@ -221,7 +223,6 @@ Ensure initial design efforts align with system requirements while not posing in
 |Lead Time Analysis|Chief Engineer|
 |PDR Meta-Information|Systems|
 |Preliminary Design Specifications|Engineering subteams|
-|Proceduralized Procurement Process|Business|
 |Team Schedule|President|
 |TPM Status|Chief Engineer|
 
@@ -234,7 +235,6 @@ Ensure initial design efforts align with system requirements while not posing in
 |DFMEAs released|Engineering subteams|
 |Lead Time Analysis baselined|Chief Engineer|
 |PDR Slides completed|All subteams, President, Chief Engineer|
-|Procurement Process updated|Business|
 |SDR passed|Systems Lead|
 |System Architecture updated|Engineering subteams|
 |Review Package released|Systems|
@@ -248,7 +248,6 @@ Ensure initial design efforts align with system requirements while not posing in
 |Design Specifications accepted and verified against System Requirements|Implement feedback|
 |DFMEAs accepted and verified for recommended actions|Implement feedback and release|
 |Lead Time Analysis accepted|Take actions for long lead time items|
-|Procurement Process accepted|Implement feedback and release|
 |System Architecture accepted and verified against System Requirements|Implement feedback and release|
 |TPM Status accepted and verified against System Requirements|Implement feedback and release|
 
@@ -264,10 +263,9 @@ Within one to two (1-2) weeks before Thanksgiving break.
 ### Agenda Outline
 1. The Chief Engineer will present ConOps, Lead Time Analysis, and review TPM Status, then receive feedback
 2. Engineering subteams will present their initial designs and DFMEAs, then receive feedback
-3. Business will present the procurement process and then receive feedback
-4. Systems will explain the deliverables for CDR
-5. The president will review the updated schedule and deliver final remarks
-6. The team breaks out into subteams to discuss the results of the review
+3. Systems will explain the deliverables for CDR
+4. The president will review the updated schedule and deliver final remarks
+5. The team breaks out into subteams to discuss the results of the review
 
 ## Critical Design Review (CDR)
 
