@@ -1,3 +1,5 @@
+# THIS STANDARD IS UNDER REVIEW PENDING ONGOING RESEARCH AND CONSULTING
+
 # Introduction
 The purpose of this page is to provide a standardized checklist when creating and designing parts. Being an engineering competition club, the ultimate focus for the majority of the club is on the product which will compete in competitions. Still, to facilitate smooth development and construction, best practices should be followed. This page will discuss the purpose of the DFX checklist before diving into the details for passing each check and who is responsible for doing the check.
 
