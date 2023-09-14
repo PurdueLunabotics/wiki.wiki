@@ -1,3 +1,5 @@
+# THIS STANDARD IS UNDER REVIEW PENDING RESULTS FROM ARAS PDM IMPLEMENTATION
+
 # Naming Conventions
 ## Important Placeholders
 ### System Code [Code]
