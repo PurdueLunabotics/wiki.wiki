@@ -1,3 +1,5 @@
+# THIS PAGE IS UNDER REVIEW AND MAY NOT REFLECT THE REVISED STANDARDS
+
 # Introduction
 The purpose of this page is to provide a guide and standard for documenting important decisions using trade studies. Being an engineering competition club, the core of what we do is make decisions. While most decisions are done by individuals and can be informally or implicitly recorded, other more consequential decisions would benefit from a more formal process. This page will discuss the purpose of documenting decisions before breaking down the levels of trade studies used in this club.
 
