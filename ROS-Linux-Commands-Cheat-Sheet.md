@@ -20,7 +20,7 @@ roslaunch lunabot_bringup robot.launch
 rostopic list
 rostopic hz <topic>
 ```
-- Top view lunch code
+- Top view launch code
 ```
 rosrun lunabot_bringup overhead.launch
 ```
