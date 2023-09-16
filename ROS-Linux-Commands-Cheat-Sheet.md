@@ -20,6 +20,14 @@ roslaunch lunabot_bringup robot.launch
 rostopic list
 rostopic hz <topic>
 ```
+- Top view lunch code
+```
+rosrun lunabot_bringup overhead.launch
+```
+- Stereo cam launch
+```
+roslaunch lunabot_perception cameras.launch
+```
 
 - View a ROS image from command line
 ```
