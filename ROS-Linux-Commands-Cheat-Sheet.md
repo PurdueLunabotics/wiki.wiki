@@ -14,7 +14,7 @@ ssh 192.168.0.105
 roslaunch lunabot_bringup robot.launch
 ```
 
-#### Running robot manual control
+#### Running cameras
 
 - Top view usb camera launch code
 ```
