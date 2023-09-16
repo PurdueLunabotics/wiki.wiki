@@ -24,7 +24,7 @@ rostopic hz <topic>
 ```
 rosrun lunabot_bringup overhead.launch
 ```
-- Stereo cam launch
+- Stereo cam & imu launch
 ```
 roslaunch lunabot_perception cameras.launch
 ```
