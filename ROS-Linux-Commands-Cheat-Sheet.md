@@ -14,19 +14,36 @@ ssh 192.168.0.105
 roslaunch lunabot_bringup robot.launch
 ```
 
-#### Debugging/Sanity checks
-- Check hz of topic
-```
-rostopic list
-rostopic hz <topic>
-```
-- Top view launch code
+#### Running robot manual control
+
+- Top view usb camera launch code
 ```
 rosrun lunabot_bringup overhead.launch
 ```
-- Stereo cam & imu launch
+- Realsense Stereo cam & imu launch
 ```
 roslaunch lunabot_perception cameras.launch
+```
+
+#### Debugging/Sanity checks
+- Check hz of topic
+```
+rostopic list 
+rostopic hz <topic>
+```
+
+- 
+
+- Check which hardware device is associated with each camera
+
+```
+v412-ctl —-list-devices
+```
+
+- get details of a ros topic (where topic is pubbed/subbed from and msg for topic)
+
+```
+rostopic info <topic>
 ```
 
 - View a ROS image from command line
