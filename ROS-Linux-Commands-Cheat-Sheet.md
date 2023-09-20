@@ -18,7 +18,7 @@ roslaunch lunabot_bringup robot.launch
 
 - Top view usb camera launch code
 ```
-rosrun lunabot_bringup overhead.launch
+roslaunch lunabot_bringup overhead.launch
 ```
 - Realsense Stereo cam & imu launch
 ```
