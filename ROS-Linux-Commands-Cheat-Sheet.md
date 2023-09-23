@@ -93,3 +93,14 @@ git log
 git stash
 ```
 
+
+
+```
+rosrun dynamic_reconfigure dynparam set /d455_back/camera/color/image_rect_color/compressed format png
+rosrun image_transport republish in:=/d455_back/camera/color/image_rect_color raw out:=/d455_back/camera/color/image_rect_color compressed
+
+rosbag record
+
+```
+
+
