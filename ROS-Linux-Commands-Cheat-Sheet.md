@@ -102,7 +102,7 @@ roslaunch lunabot_perception cameras.launch
 rosrun image_transport republish in:=/d455_back/camera/color/image_rect_color raw out:=/d455_back/camera/color/image_rect_color compressed
 rosrun image_transport republish in:=/d455_back/camera/aligned_depth_to_color/image_raw raw out:=/d455_back/camera/aligned_depth_color/image_raw compressedDepth
 rosrun dynamic_reconfigure dynparam set /d455_back/camera/color/image_rect_color/compressed format png
-rosbag record -o slam_gt /imu /d455_back/camera/color/image_rect_color/compressed /d455_back/camera/aligned_depth_to_color/image_raw/compressed /d455_back/camera/aligned_depth_to_color/camera_info /d455_back/camera/color/camera_info /usb_cam/tag_detections --split --duration 15
+rosbag record -o slam_gt /imu /d455_back/camera/color/image_rect_color/compressed /d455_back/camera/aligned_depth_to_color/image_raw/compressed /d455_back/camera/aligned_depth_to_color/camera_info /d455_back/camera/color/camera_info /usb_cam/tag_detections --split --duration 60
 ```
 
 
