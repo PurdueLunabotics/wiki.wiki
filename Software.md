@@ -4,6 +4,9 @@
 - [Github repo](https://github.com/PurdueLunabotics/purdue_lunabotics)
 - [ROS/Linux Cheat Sheet](https://github.com/PurdueLunabotics/wiki/wiki/ROS-Linux-Commands-Cheat-Sheet)
 
+Project Quick Links
+- [motor characterization](https://github.com/PurdueLunabotics/wiki/wiki/DC-Motor-Characterization)
+
 
 We are the Purdue Lunabotics Software team!
 
