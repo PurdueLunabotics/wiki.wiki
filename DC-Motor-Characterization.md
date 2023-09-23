@@ -20,4 +20,6 @@
 - `/angle/raw`
 - `/angle/voltage`
 
+IMPORTANT NOTE: The topics from the `actuation` motor controller corresponds to the DC motor under test!
+
 [hint on getting started](https://www.perplexity.ai/search/how-to-read-owsufxV.T16BEn23o2Yktg?s=c)
