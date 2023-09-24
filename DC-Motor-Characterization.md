@@ -1,5 +1,10 @@
 - [Data from motor testing 9/23/23](https://drive.google.com/drive/folders/1zWhxLX-ImnIBnjKDAxaD_5nhkBtMFyfi)
 - [Testing Rig Code](https://github.com/PurdueLunabotics/excavation_rig)
+
+### Goal
+
+From the rosbag, generate a csv containing time (seconds), current (amps), and potentiometer voltage (volts)
+
 ### Useful Info
 - `voltage` topic: converted voltage from ADS1115 ADC
 - `raw` topic: raw data from ADS1115 ADC 
