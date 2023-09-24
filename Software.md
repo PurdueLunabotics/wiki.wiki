@@ -6,7 +6,7 @@
 
 Project Quick Links
 - [motor characterization via rosbag](https://github.com/PurdueLunabotics/wiki/wiki/DC-Motor-Characterization)
-- [pointcloud analysis from competition runs for obstacle detection](https://github.com/PurdueLunabotics/wiki/wiki/Pointcloud-analysis-from-competition-runs-for-obstacle-detection)
+- [pointcloud analysis for obstacle detection](https://github.com/PurdueLunabotics/wiki/wiki/Pointcloud-analysis-from-competition-runs-for-obstacle-detection)
 
 We are the Purdue Lunabotics Software team!
 
