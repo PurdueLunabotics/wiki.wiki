@@ -21,3 +21,9 @@
   - traverse from the mining area to the start using manual control
   - includes RTABMap odometry
   - includes multiple rocks
+
+### Useful tips
+- know what data is in the rosbag, gets number of messages and ROS message types for each topic in rosbag
+```
+rosbag info <path-to-rosbag>
+```
