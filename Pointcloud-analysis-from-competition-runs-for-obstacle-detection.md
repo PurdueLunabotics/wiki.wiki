@@ -5,7 +5,7 @@
 - obstacles are both negative height (craters) and positive height (rocks)
 
 ## Notes
-- [tips to get started](https://www.perplexity.ai/search/how-to-get-LnfCrSXtSvaq.7eYZGb9GQ?s=c)
+
 
 - `drive-autonomy.bag`
   - includes RTABMap odometry, MPC, and D* planner data
@@ -27,3 +27,4 @@
 ```
 rosbag info <path-to-rosbag>
 ```
+- [tips to get started](https://www.perplexity.ai/search/how-to-get-LnfCrSXtSvaq.7eYZGb9GQ?s=c)
