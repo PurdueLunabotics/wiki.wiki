@@ -4,7 +4,7 @@
 - Analyze the rosbags to find approaches to detect obstacles from both vision and pointcloud data
 - obstacles are both negative height (craters) and positive height (rocks)
 
-## Rosbag Notes
+### Rosbag Notes
 - unfortunately, not many craters are visible from this past year's competition, so more rosbags will be added from our pit
 - `drive-autonomy.bag`
   - includes RTABMap odometry, MPC, and D* planner data
