@@ -1,5 +1,5 @@
 - [rosbags](https://drive.google.com/drive/u/3/folders/1mKunJSXfkZoZpcb5wquxZ0kDi1KP8ySz)
-## Goal
+### Goal
 
 - Analyze the rosbags to find approaches to detect obstacles from both vision and pointcloud data
 - obstacles are both negative height (craters) and positive height (rocks)
