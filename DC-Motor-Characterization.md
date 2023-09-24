@@ -8,7 +8,9 @@
 
 > `voltage` topic: converted voltage from ADS1115 ADC
 
-> `raw` topic: raw data from ADS1115 ADC
+> `raw` topic: raw data from ADS1115 ADC 
+
+> current is from [ACS711EX](https://www.pololu.com/product/2452) with range of -15a to 15a, can calculate the amps/volt from that
 
 - Each rosbag contains the following topics
 - `/current/actuation/raw`: 
