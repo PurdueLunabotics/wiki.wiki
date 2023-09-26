@@ -13,9 +13,10 @@ Build a robot health monitor to make it easier to develop on the robot. This is 
 - You have a few options (from easiest to hardest):
   - Use an existing visualizer and build on top of it: [Foxglove](https://github.com/foxglove/studio)
     - [make custom panels](https://foxglove.dev/docs/studio/extensions/getting-started) to display our needed information
-  - Visualize using PyQt
+  - Visualize it custom using PyQt
      - Learn [PyQt](https://realpython.com/python-pyqt-gui-calculator/)
      - [how to write a gui using PyQt and ROS](https://www.perplexity.ai/search/how-to-write-46GHfJYoSNemWp.9k6eqew?s=c)
-  - Visualize in a browser
+  - Visualize it in a [command-line GUI](https://github.com/commaai/openpilot/blob/master/tools/replay/ui.py)
+    - the most seamless option, would allow for visualizing things on any device and doesn't require any dependancies or installation, while giving us information needed
 - Use a yaml file to keep all of your constants and assumptions to make it easier to change in the future
 
