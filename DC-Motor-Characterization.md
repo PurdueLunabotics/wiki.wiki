@@ -6,11 +6,13 @@
 From the rosbag, generate a csv containing time (seconds), current (amps), and potentiometer voltage (volts)
 
 ### Useful Info
+- flow: 
+  - current is measured by current sensor -> voltage -> analog digital converter (ADC) -> 16bit precision over I2C (values will range 0-2^16 "raw" and 0-5v "voltage")
+    - current is measured from a current sensor [ACS711EX](https://www.pololu.com/product/2452) with range of -15a to 15a, can calculate the amps/volt from that
+    - ADS1115 has a 5V reference voltage
 - `voltage` topic: converted voltage from ADS1115 ADC
-- `raw` topic: raw data from ADS1115 ADC 
-- Info to calculate current in amps:
-  - ADS1115 has a 5V reference voltage
-  - current is from [ACS711EX](https://www.pololu.com/product/2452) with range of -15a to 15a, can calculate the amps/volt from that
+- `raw` topic: raw data from ADS1115 ADC
+
 - IMPORTANT NOTE: The topics from the `actuation` motor controller corresponds to the DC motor under test!
 - rosbag naming convention:
   - `dutycycle-Xp`: X% duty cycle
