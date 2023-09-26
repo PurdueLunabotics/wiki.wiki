@@ -1,6 +1,6 @@
 ## Goal
 
-Build a robot health monitor to make it easier to develop on the robot.
+Build a robot health monitor to make it easier to develop on the robot. This is some information we will need from this health monitor:
 
 1. Sensor health 
   - Is the jetson connected?
@@ -10,7 +10,12 @@ Build a robot health monitor to make it easier to develop on the robot.
   - which actuators are active and are there any actuator faults?
 
 ## Tips
-- Learn [PyQt](https://realpython.com/python-pyqt-gui-calculator/)
-- [how to write a gui using PyQt and ROS](https://www.perplexity.ai/search/how-to-write-46GHfJYoSNemWp.9k6eqew?s=c)
+- You have a few options (from easiest to hardest):
+  - Use an existing visualizer and build on top of it: [Foxglove](https://github.com/foxglove/studio)
+    - [make custom panels](https://foxglove.dev/docs/studio/extensions/getting-started) to display our needed information
+  - Visualize using PyQt
+     - Learn [PyQt](https://realpython.com/python-pyqt-gui-calculator/)
+     - [how to write a gui using PyQt and ROS](https://www.perplexity.ai/search/how-to-write-46GHfJYoSNemWp.9k6eqew?s=c)
+  - Visualize in a browser
 - Use a yaml file to keep all of your constants and assumptions to make it easier to change in the future
 
