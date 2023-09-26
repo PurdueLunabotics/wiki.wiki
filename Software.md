@@ -1,10 +1,11 @@
+#### Quick Links
 - [**Lunabotics Fall 2023 Info**](https://github.com/PurdueLunabotics/wiki/wiki/Software-2023%E2%80%902024)
 - [Design Philosophy](https://github.com/PurdueLunabotics/wiki/wiki/Software-Design-Philosophy)
 - [Lunabotics Fall 2022 Info](https://github.com/PurdueLunabotics/wiki/wiki/Lunabotics-Software-Fall-2022-Information)
 - [Github repo](https://github.com/PurdueLunabotics/purdue_lunabotics)
 - [ROS/Linux Cheat Sheet](https://github.com/PurdueLunabotics/wiki/wiki/ROS-Linux-Commands-Cheat-Sheet)
 
-2023-2024 Project Quick Links
+####  Project Quick Links (2023-2024)
 - [motor characterization via rosbag](https://github.com/PurdueLunabotics/wiki/wiki/DC-Motor-Characterization)
 - [pointcloud analysis for obstacle detection](https://github.com/PurdueLunabotics/wiki/wiki/Pointcloud-analysis-for-obstacle-detection)
 - [so you want to work on slam?](https://github.com/PurdueLunabotics/wiki/wiki/So-you-want-to-work-on-SLAM%3F)
