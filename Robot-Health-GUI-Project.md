@@ -1,6 +1,6 @@
 ## Goal
 
-Build a robot health monitor
+Build a robot health monitor to make it easier to develop on the robot.
 
 1. Sensor health 
   - Is the jetson connected?
