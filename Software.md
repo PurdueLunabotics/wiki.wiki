@@ -4,9 +4,10 @@
 - [Github repo](https://github.com/PurdueLunabotics/purdue_lunabotics)
 - [ROS/Linux Cheat Sheet](https://github.com/PurdueLunabotics/wiki/wiki/ROS-Linux-Commands-Cheat-Sheet)
 
-Project Quick Links
+2023-2024 Project Quick Links
 - [motor characterization via rosbag](https://github.com/PurdueLunabotics/wiki/wiki/DC-Motor-Characterization)
 - [pointcloud analysis for obstacle detection](https://github.com/PurdueLunabotics/wiki/wiki/Pointcloud-analysis-for-obstacle-detection)
+- [so you want to work on slam?](https://github.com/PurdueLunabotics/wiki/wiki/So-you-want-to-work-on-SLAM%3F)
 
 We are the Purdue Lunabotics Software team!
 
