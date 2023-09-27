@@ -29,4 +29,5 @@
 ```
 rosbag info <path-to-rosbag>
 ```
+- [visualize rosbag using webviz](https://webviz.io/app/)
 - [tips to get started](https://www.perplexity.ai/search/how-to-get-LnfCrSXtSvaq.7eYZGb9GQ?s=c)
