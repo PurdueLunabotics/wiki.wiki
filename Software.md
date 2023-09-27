@@ -10,6 +10,7 @@
 - [pointcloud analysis for obstacle detection](https://github.com/PurdueLunabotics/wiki/wiki/Pointcloud-analysis-for-obstacle-detection)
 - [so you want to work on slam?](https://github.com/PurdueLunabotics/wiki/wiki/So-you-want-to-work-on-SLAM%3F)
 - [build a robot health gui](https://github.com/PurdueLunabotics/wiki/wiki/Robot-Health-GUI-Project)
+- [odometry kalman filter](https://github.com/PurdueLunabotics/wiki/wiki/Odometry-Kalman-Filter)
 
 ***
 
