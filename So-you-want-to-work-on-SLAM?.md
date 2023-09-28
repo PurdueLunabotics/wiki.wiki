@@ -35,6 +35,7 @@ Understand SLAM well enough to:
 
 ## Learn theory
 ![image](https://github.com/gaoxiang12/slambook-en/raw/master/resources/cheatsheet.png)
+- why? so you can actually implement it duh
 - [from above, read the slambook-en](https://github.com/gaoxiang12/slambook-en)
 - try reading the papers behind a slam algorithm you choose to analyze when understanding intuition, then match concepts and math to the textbook (ASK QUESTIONS IN DISCORD!)
 
