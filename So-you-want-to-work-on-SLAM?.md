@@ -9,12 +9,12 @@ Understand SLAM well enough to:
 
 > [diagram from slambook-en](https://github.com/gaoxiang12/slambook-en)
 
-## Learn theory
-![image](https://github.com/gaoxiang12/slambook-en/raw/master/resources/cheatsheet.png)
-- [from above, read the slambook-en](https://github.com/gaoxiang12/slambook-en)
-- try reading the papers behind a slam algorithm you choose to analyze when understanding intuition, then match concepts and math to the textbook (ASK QUESTIONS IN DISCORD!)
-
 ## Learn intuition
+- why? from one of the slam goats [Andrew Davison](https://www.doc.ic.ac.uk/~ajd/index.html):
+
+![image|20](https://github.com/PurdueLunabotics/wiki/assets/41026849/c748fa0f-8d02-4de4-87e5-f5e6e7329b59)
+
+
 - Try running and visualizing some SLAM algorithms, requires installing [docker](https://docs.docker.com/engine/install/)
   - https://github.com/KopanevPavel/SLAM-Dockers
   - https://github.com/koide3/slam_docker_collection
@@ -33,5 +33,8 @@ Understand SLAM well enough to:
        - Do they open source their code, weights, and/or dataset? If not, probably difficult to reproduce within our timeline.
 
 
-
+## Learn theory
+![image](https://github.com/gaoxiang12/slambook-en/raw/master/resources/cheatsheet.png)
+- [from above, read the slambook-en](https://github.com/gaoxiang12/slambook-en)
+- try reading the papers behind a slam algorithm you choose to analyze when understanding intuition, then match concepts and math to the textbook (ASK QUESTIONS IN DISCORD!)
 
