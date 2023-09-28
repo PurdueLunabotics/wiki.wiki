@@ -156,7 +156,6 @@ Ensure that lower-level system requirements align with top-level system requirem
 |Low-Level System Requirements*|Engineering subteams|
 |Proceduralized Standard Parts Request|Systems|
 |SDR Meta-Information|Systems|
-|System Architectures|Engineering subteams|
 |Team Schedule|President|
 |TPM Allocation|Chief Engineer, Engineering subteam leads|
 |Trade Studies*|Engineering subteams|
