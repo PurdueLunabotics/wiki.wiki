@@ -1,5 +1,6 @@
 # Ideas
 Encoder Slip Detection: https://github.com/UMich-CURLY/slip_detection_DOB
+
 Friction Modeling: https://web.eecs.umich.edu/~kuipers/papers/Park-icra-17.pdf
 - Doubts about modeling friction this way due to spoked wheels
 
