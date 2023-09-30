@@ -33,7 +33,7 @@ rosbag info <path-to-rosbag>
 - [tips to get started](https://www.perplexity.ai/search/how-to-get-LnfCrSXtSvaq.7eYZGb9GQ?s=c)
 
 
-##Thoughts
+## Thoughts
 - Ideas on how to work with / improve slam, based on initial investgation of last year's data
 RTabMap creates a very accurate-looking pointcloud. It sees rocks pretty accurately, especially close range. Data is limited on craters.
 The created occupancy map does not seem as accurate. Elevated points on the point cloud are not marked as obstacles, but area behind them is just empty space- Something to look into.
