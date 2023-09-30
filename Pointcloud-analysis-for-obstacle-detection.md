@@ -37,7 +37,7 @@ rosbag info <path-to-rosbag>
 #### Thoughts
 - Ideas on how to work with / improve slam, based on initial investgation of last year's data
 - RTabMap creates a very accurate-looking pointcloud. It sees rocks pretty accurately, especially close range. Data is limited on craters.
-- The created occupancy map does not seem as accurate. Elevated points on the point cloud are not marked as obstacles, but area behind them is just empty space- Something to look into.
+- The created occupancy map does not seem as accurate. Elevated points on the point cloud are not marked as obstacles, and area behind them is just empty space- Something to look into.
 - RTAb map can update **Very** slowly. In the ROSbags, it updated much less than 1 time per second. In addition, update frequency seemed to tie directly to movement-- Something to consider when testing different SLAM algorithms, and while planning speed
 - The Pointcloud/Map generation has a limited range (as to where it looks 'good'). Seemed to be around 3 meters/10 feet (This is a VERY rough estimate)-- Something to keep in mind when planning speed/navigating
 - Odometry updates very fast and seems accurate
