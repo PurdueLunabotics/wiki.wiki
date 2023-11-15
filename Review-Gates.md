@@ -23,18 +23,19 @@ The engineering lifecycle identifies the distinct phases that the team will go t
 Each review will have the following attributes defined:
 
 **Purpose** - why this review is necessary  
-**Review Package** - documents prepared for the review and the information about the review, with review slides highlighting documents from the review package  
-**Entrance Criteria** - everything that is needed _before_ this review can take place  
-**Success Criteria** - everything that needs to happen to pass this review, along with any actions that need to happen after the review for the associated deliverables  
-**Responsible Party** - the owners responsible for ensuring the entrance criteria are completed  
+**Review Package** - document deliverables prepared for the review and information about the review  
+**Slides Outline** - deliverables and outline for the review presentation slides  
+**Entrance Criteria** - action items to be completed _before_ this review can take place  
+**Success Criteria** - action items to be completed to pass this review  
+**Responsible Party** - the owner(s) responsible for ensuring the entrance criteria are completed  
 **Participants** - who will be invited to participate in the review  
-**Schedule** - when this review will take place  
-**Sample Agenda Outline** - an example of a rough outline for what the agenda could look like on the day of the review
+**Schedule** - when this review will take place
 
 ### Notes About Semantics
 - Materials for the review package do not contain verbs, adverbs, or adjectives that are past particle forms of verbs
 - Criteria include a past participle form of a verb suffixed to a deliverable, but no verbs or adverbs
 - Unordered lists and tables are sorted in alphabetical order
+- "Follow-Up Actions" refer to action items derived from questions and insights generated during the review
 - "Accepted" means feedback was given to the design authorities during the review and all relevant members accepted the deliverable after feedback, but feedback has not yet been implemented
 - "Baselined" refers to a completed initial draft for non-CI deliverables or an unfinished draft for CI deliverables
 - "Released" refers to a final and unmodifiable draft, applicable only to CI and external deliverables
@@ -45,51 +46,55 @@ Each review will have the following attributes defined:
 Review the scope, cost, and schedule for the upcoming year's club activities.
 
 ### Review Package
-*Configuration Item
 |Material|Responsible Party|
 |:---|:---|
 |Budget and Funding Report|Business Lead|
 |Competition Rulebook|NASA|
 |Customer Requirements|Systems Lead|
 |Program Kickoff Meta-Information|Systems Lead, President|
-|SEMP*|Systems Lead|
+|SEMP|Systems Lead|
 |Team Schedule|President|
 
-### Entrance Criteria
-|Criterion|Responsible Party|
+### Slides Outline
+|Slide Topic|Responsible Party|
 |:---|:---|
-|Budget and Funding Report baselined|Business Lead|
-|Competition Rulebook released|NASA|
-|Customer Requirements baselined|Systems Lead|
-|Review Package released|Systems Lead|
-|SEMP updated|Systems Lead|
-|Team Schedule baselined|President|
+|1. Review the new competition rules|Systems Lead/President|
+|2. Explain SEMP items pertinent to other subteams|Systems Lead|
 
-### Success Criteria
-|Criterion|Post Review Actions|
-|:---|:---|
-|Budget and Funding Report accepted|Implement feedback|
-|Customer Requirements accepted|Implement feedback, approve, and release|
-|Request for Clarification to NASA baselined|Query the team for additional requests before sending to NASA|
-|SEMP accepted|Implement feedback, approve, and release|
-|Team Schedule baselined|Release to the team|
-
-### Participants
-- Leadership
-
-### Schedule
-Within two (2) weeks after the first release of the Rulebook, if released before the start of school. Otherwise, within a (1) week after the first release of the Rulebook.
-
-### Sample Agenda Outline
 1. The Systems Lead will review how Stakeholder Requirements are structured and what to look for
 2. The Systems Lead will review initial Stakeholder Requirements for NASA (Customer Requirements) and then receive feedback
 3. The leadership team will draft questions about ambiguous or concerning requirements for NASA; the Systems Lead will note feedback for Customer Requirements
-4. The Systems Lead will review the SEMP and then receive feedback
 5. The president will discuss plans for VIP
 6. The president will review the initial Team Schedule
 7. The leadership team will agree upon a schedule to commit to
 8. The Business Lead will review the initial Budget and Funding Report
 9. The leadership team will agree upon the initial budget and funding to commit to
+|Present initial customer requirements|Systems Lead|
+|Present improvement projects and admin concerns|All Leads (Individually)|
+|Review budget and funding situation|Business Lead|
+|Team Schedule Review|President|
+
+### Entrance Criteria
+|Criterion|Responsible Party|
+|:---|:---|
+|Review Package complete|Various|
+|Review Slides complete|Various|
+
+### Success Criteria
+|Criterion|Responsible Party|
+|:---|:---|
+|Customer Requirements accepted|Implement feedback, approve, and release|
+|Request for Clarification to NASA baselined|Query the team for additional requests before sending to NASA|
+|SEMP accepted|Implement feedback, approve, and release|
+|Team Schedule baselined|Release to the team|
+|Follow-Up Actions complete||
+
+### Participants
+- Leadership team
+
+### Schedule
+Within two (2) weeks after the first release of the Rulebook, if released before the start of school. Otherwise, within a (1) week after the first release of the Rulebook.
+
 
 ## System Requirements Review (SRR)
 
