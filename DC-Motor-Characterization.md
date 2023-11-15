@@ -6,6 +6,9 @@
 From the rosbag, generate a csv containing time (seconds), current (amps), and potentiometer voltage (volts)
 
 ### Useful Info
+- from https://www.ti.com/lit/ds/symlink/ads1114.pdf
+![image](https://github.com/PurdueLunabotics/wiki/assets/41026849/09d723a2-41b0-4b52-8733-5fc47f7d5e53)
+
 - flow: 
   - current is measured by current sensor -> voltage -> analog digital converter (ADC) -> record 16bit raw values (values will range 0-2^16 for "raw" and 0-5v for "voltage")
     - current is measured from a current sensor [ACS711EX](https://www.pololu.com/product/2452) with range of -15a to 15a, can calculate the amps/volt from that
