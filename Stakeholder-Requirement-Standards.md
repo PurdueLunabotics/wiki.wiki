@@ -5,7 +5,22 @@ The purpose of this page is to provide a common standard for creating and interp
 Why do we have this extra layer of requirements before system requirements? Stakeholder requirements serve as a tool to capture the high-level needs and wants of anyone who would come into contact with our design. These requirements serve as the basis for which system requirements get created, the system needs to address all concerns from all stakeholders.
 
 # Identifying Stakeholders
-Stakeholders are groups of people that are affected by or have a stake in, the product or service we are designing. A good way to identify stakeholders is to think of the overall product lifecycle and list out participants at each stage. Remember, there are other people who care about what we do besides the customer (NASA)!
+Stakeholders are groups of people that are affected by or have a stake in, the product or service we are designing. A good way to identify stakeholders is to think of the overall product lifecycle and list out participants at each stage. Remember, there are other people who care about what we do besides the customer (NASA)! Here are some guiding questions for identifying stakeholders:
+
+- **Who is the project/product for?**
+  - Highlight the organization's purpose and its customers
+- **Who will be working on the project/product?**
+  - Consider the entire project/product lifecycle
+  - Ex. designers, manufacturers, maintenance technicians, logistics personnel
+- **Who will actually be using the product/results of the project?**
+  - Customers aren't always the users
+- **Who will be impacted by the project/product?**
+  - Think about other people who won't necessarily have a strong say but will still feel the effects
+  - Ex. local community
+- **Who needs to be convinced for the project/product to be successful?**
+  - Ex. regulatory agencies, boards
+- **Who will be supporting the project/development?**
+  - Ex. sponsors, executives, committees
 
 # Levels of Requirements
 Stakeholder requirements can be categorized into **Expected**, **Competitive**, and **Enhancing**.
