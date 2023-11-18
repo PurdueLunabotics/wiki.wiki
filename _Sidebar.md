@@ -2,11 +2,11 @@
 ### [Home](https://github.com/PurdueLunabotics/wiki/wiki)
 ### [Engineering Lifecycle & Review Gates](https://github.com/PurdueLunabotics/wiki/wiki/Review-Gates)
 - [Program Kickoff](https://github.com/PurdueLunabotics/wiki/wiki/Review-Gates#program-kickoff)
-- [SRR](https://github.com/PurdueLunabotics/wiki/wiki/Review-Gates#system-requirements-review-(srr))
-- [SDR](https://github.com/PurdueLunabotics/wiki/wiki/Review-Gates#system-design-review-(sdr))
-- [PDR](https://github.com/PurdueLunabotics/wiki/wiki/Review-Gates#preliminary-design-review-(pdr))
-- [CDR](https://github.com/PurdueLunabotics/wiki/wiki/Review-Gates#critical-design-review-(cdr))
-- [TRR](https://github.com/PurdueLunabotics/wiki/wiki/Review-Gates#test-readiness-review-(trr))
+- [SRR](https://github.com/PurdueLunabotics/wiki/wiki/Review-Gates#system-requirements-review-srr)
+- [SDR](https://github.com/PurdueLunabotics/wiki/wiki/Review-Gates#system-design-review-sdr)
+- [PDR](https://github.com/PurdueLunabotics/wiki/wiki/Review-Gates#preliminary-design-review-pdr)
+- [CDR](https://github.com/PurdueLunabotics/wiki/wiki/Review-Gates#critical-design-review-cdr)
+- [TRR](https://github.com/PurdueLunabotics/wiki/wiki/Review-Gates#test-readiness-review-trr)
 ## Subteams
 ### [Drivetrain](https://github.com/PurdueLunabotics/wiki/wiki/Drivetrain)
 ### Excavation and Deposition
