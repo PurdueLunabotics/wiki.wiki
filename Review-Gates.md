@@ -36,9 +36,7 @@ Each review will have the following attributes defined:
 - Criteria include a past participle form of a verb suffixed to a deliverable, but no verbs or adverbs
 - Unordered lists and tables are sorted in alphabetical order
 - "Follow-Up Actions" refer to action items derived from questions and insights generated during the review
-- "Accepted" means feedback was given to the design authorities during the review and all relevant members accepted the deliverable after feedback, but feedback has not yet been implemented
-- "Baselined" refers to a completed initial draft for non-CI deliverables or an unfinished draft for CI deliverables
-- "Released" refers to a final and unmodifiable draft, applicable only to CI and external deliverables
+- "Released" refers to a final and unmodifiable draft
 
 ## Program Kickoff
 
@@ -58,36 +56,28 @@ Review the scope, cost, and schedule for the upcoming year's club activities.
 ### Slides Outline
 |Slide Topic|Responsible Party|
 |:---|:---|
-|1. Review the new competition rules|Systems Lead/President|
+|0. Introduction and explain the purpose of Program Kickoff|President|
+|1. Review the new competition rules and draft questions about ambiguous or concerning requirements for NASA|Systems Lead/President|
 |2. Explain SEMP items pertinent to other subteams|Systems Lead|
-
-1. The Systems Lead will review how Stakeholder Requirements are structured and what to look for
-2. The Systems Lead will review initial Stakeholder Requirements for NASA (Customer Requirements) and then receive feedback
-3. The leadership team will draft questions about ambiguous or concerning requirements for NASA; the Systems Lead will note feedback for Customer Requirements
-5. The president will discuss plans for VIP
-6. The president will review the initial Team Schedule
-7. The leadership team will agree upon a schedule to commit to
-8. The Business Lead will review the initial Budget and Funding Report
-9. The leadership team will agree upon the initial budget and funding to commit to
-|Present initial customer requirements|Systems Lead|
-|Present improvement projects and admin concerns|All Leads (Individually)|
-|Review budget and funding situation|Business Lead|
-|Team Schedule Review|President|
+|3. Explain who Stakeholders are and identify current Stakeholders|Systems Lead|
+|4. Explain Stakeholder Requirements and present initial Customer Requirements|Systems Lead|
+|5. Present improvement projects and admin concerns|Leadership (Individually)|
+|6. Discuss plans for VIP|President|
+|7. Review budget and funding situation|Business Lead|
+|8. Review team schedule|President|
 
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Review Package complete|Various|
-|Review Slides complete|Various|
+|Review Package complete|Managed by Systems Lead, various owners|
+|Review Slides complete|Managed by President, various owners|
 
 ### Success Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Customer Requirements accepted|Implement feedback, approve, and release|
-|Request for Clarification to NASA baselined|Query the team for additional requests before sending to NASA|
-|SEMP accepted|Implement feedback, approve, and release|
-|Team Schedule baselined|Release to the team|
-|Follow-Up Actions complete||
+|Request for Clarification to NASA submitted|President|
+|Team Schedule released to team|President|
+|Follow-Up Actions complete|Managed by Systems Lead, various owners|
 
 ### Participants
 - Leadership team
@@ -99,176 +89,158 @@ Within two (2) weeks after the first release of the Rulebook, if released before
 ## System Requirements Review (SRR)
 
 ### Purpose
-Ensure system requirements are valid, adequate, and satisfy stakeholder requirements.
+Ensure System Requirements are valid and adequate and satisfy Stakeholder Requirements.
 
 ### Review Package
-*Configuration Item
 |Material|Responsible Party|
 |:---|:---|
 |Budget and Funding Report|Business|
 |SRR Meta-Information|Systems|
-|Stakeholder Requirements*|Systems|
+|Stakeholder Requirements|Systems|
 |Team Schedule|President|
-|Top-Level System Requirements*|Systems|
+|Top-Level System Requirements|Systems|
 |Top-Level TPMs|Systems|
+
+### Slides Outline
+|Slide Topic|Responsible Party|
+|:---|:---|
+|0. Introduction and explain the rules and purpose of SRR|President|
+|1. Explain who Stakeholders are and what Stakeholder Requirements are|Systems|
+|2. Present Stakeholders and associated Stakeholder Requirements|Systems|
+|3. Explain what System Requirements are, how to create them, and where they will reside|Systems|
+|4. Present Top-Level System Requirements|Systems|
+|5. Explain what TPMs are, how they will be tracked, and present current TPMs|Systems|
+|6. Explain SDR and its deliverables|Systems|
+|7. Review team schedule and deliver final remarks|President|
 
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Budget and Funding Report updated|Business|
 |Program Kickoff passed|Systems Lead|
-|Review Package released|Systems|
-|SRR Slides completed|Systems, Business, President|
-|Stakeholder Requirements Released|Systems|
-|Team Schedule updated|President|
-|Top-Level System Requirements released|Systems|
-|Top-Level TPMs baselined|Systems|
+|Review Package complete|Managed by Systems, various owners|
+|Review Slides complete|Managed by President, various owners|
 
 ### Success Criteria
-|Criterion|Post Review Actions|
+|Criterion|Responsible Party|
 |:---|:---|
-|Stakeholder Requirements accepted|Implement feedback and release|
-|Top-level System Requirements accepted and verified against stakeholder requirements|Implement feedback and release|
-|Top-level TPMs accepted and verified against system requirements|Implement feedback and release|
+|Follow-Up Actions complete|Managed by Systems Lead, various owners|
 
 ### Participants
 - Club supervisor
-- Leadership
 - Club members
 
 ### Schedule
 Within one to two (1-2) weeks after the official start of club activities and onboarding of new members.
 
-### Agenda Outline
-1. Systems will explain Stakeholder Requirements and highlight important ones, then receive feedback
-2. Systems will explain System Requirements and highlight the important Top-Level System Requirements, then receive feedback
-3. Systems will explain the TPM tracker and show the top-level ones, then receive feedback
-4. Systems will explain the deliverables for SDR
-5. The president will review the updated schedule and deliver final remarks
-6. The team breaks out into subteams to discuss the results of the review
 
 ## System Design Review (SDR)
 
 ### Purpose
-Ensure that lower-level system requirements align with top-level system requirements and that technical concepts are plausible, compelling, and achievable.
+Ensure that Lower-Level System Requirements align with Top-Level System Requirements and that technical concepts are plausible, compelling, and achievable.
 
 ### Review Package
-*Configuration Item
 |Material|Responsible Party|
 |:---|:---|
 |Budget and Funding Report|Business|
-|Integration Plan*|Systems|
-|Low-Level System Requirements*|Engineering subteams|
+|Integration Plan|Systems|
+|Low-Level System Requirements|Engineering subteams|
+|Revision Changelog|Systems|
 |SDR Meta-Information|Systems|
 |Team Schedule|President|
 |TPM Allocation|Chief Engineer, Engineering subteam leads|
-|Trade Studies*|Engineering subteams|
+|Trade Studies|Engineering subteams|
+
+### Slides Outline
+|Slide Topic|Responsible Party|
+|:---|:---|
+|0. Introduction and explain the rules and purpose of SDR|President|
+|1. Explain the competition and present TPMs and allocation|Chief Engineer|
+|2. Present Low-Level System Requirements|Engineering subteams (Individually)|
+|3. Present technical concepts and decision-making process (trade studies where possible)|Engineering subteams (Individually)|
+|4. Explain and present the Integration Plan|Systems|
+|5. Explain PDR and its deliverables|Systems|
+|6. Review team schedule and deliver final remarks|President|
 
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Budget and Funding Report updated|Business|
-|Integration Plan released|Systems|
-|Low-Level System Requirements released|Engineering subteams|
-|Procurement Process updated|Business|
+|Procurement process informed to Leadership|Business|
 |Reuse Approach submitted|Engineering subteams|
-|Review Package released|Systems|
-|SDR Slides completed|All subteams, President, Chief Engineer|
+|Review Package complete|Managed by Systems, various owners|
+|Review Slides complete|Managed by President, various owners|
 |SRR passed|Systems Lead|
 |Standard Parts Request updated|Systems|
-|System Architecture baselined|Engineering subteams|
-|Team Schedule updated|President|
-|TPM Allocation baselined|Chief Engineer, Engineering subteam leads|
-|Trade Studies released|Engineering subteams|
 
 ### Success Criteria
-|Criterion|Post Review Actions|
+|Criterion|Responsible Party|
 |:---|:---|
-|Integration Plan accepted|Implement feedback. approve, and release|
-|Low-Level System Requirements accepted and verified against Top-Level System Requirements|Implement feedback, approve, and release|
-|Procurement Process presented to leadership|Consensus reached on the process by the leadership team|
-|Standard Parts Request accepted|Implement feedback and release|
-|System Architecture accepted and verified against System Requirements|Implement feedback and release|
-|TPM Allocation accepted and verified against System Requirements|Implement feedback and release|
-|Trade Studies accepted and verified for recommended actions|Implement feedback and release|
+|Follow-Up Actions complete|Managed by Systems Lead, various owners|
 
 ### Participants
 - Club supervisor
-- Leadership
 - Club members
-- Possibly members of industry/academia
+- External reviewers
 
 ### Schedule
 Within two to four (2-4) weeks after SRR.
 
-### Agenda Outline
-1. Engineering subteams will present their System Requirements, System Architecture, TPM Allocations, and Trade Studies, then receive feedback
-2. Systems will present the Integration Plan and then receive feedback
-3. Systems will present the Standard Parts Request system and then receive feedback
-4. Systems will explain the deliverables for PDR
-5. The president will review the updated schedule and deliver final remarks
-6. The team breaks out into subteams to discuss the results of the review
 
 ## Preliminary Design Review (PDR)
 
 ### Purpose
-Ensure initial design efforts align with system requirements while not posing integration issues and maintain acceptable levels of cost/schedule risk.
+Ensure initial design efforts align with System Requirements while not posing integration issues and maintain acceptable cost/schedule risk levels.
 
 ### Review Package
-*Configuration Item
 |Material|Responsible Party|
 |:---|:---|
-|Additional Trade Studies*|Engineering subteams|
+|Additional Trade Studies|Engineering subteams|
 |Budget and Funding Report|Business|
-|Changes to previously accepted documents|Engineering subteams|
-|ConOps*|Chief Engineer|
-|DFMEAs*|Engineering subteams|
-|Lead Time Analysis|Chief Engineer|
+|ConOps|Chief Engineer, Systems|
+|DFMEAs|Engineering subteams|
+|DFX Checklists|Systems, Fabrication, Chief Engineer|
+|Expected Performance Report|Chief Engineer, President|
+|Integration Report|Systems|
+|Lead Time Report|Chief Engineer|
 |PDR Meta-Information|Systems|
-|Preliminary Design Specifications|Engineering subteams|
+|Revision Changelog|Systems|
 |Team Schedule|President|
 |TPM Status|Chief Engineer|
+
+### Slides Outline
+|Slide Topic|Responsible Party|
+|:---|:---|
+|0. Introduction and explain the rules and purpose of PDR|President|
+|1. Explain the competition and present the current robot concept|Chief Engineer|
+|2. Present the Concept of Operations|Chief Engineer|
+|3. Present the TPM status and Expected Performance Report|Chief Engineer|
+|4. Present the Lead Time Report and Integration Report|Systems|
+|5. Present technical concepts and decision-making process (trade studies where possible)|Engineering subteams (Individually)|
+|6. Present DFMEA|Engineering subteams (Individually)|
+|7. Present DFX process and checklists|Systems|
+|8. Explain CDR and its deliverables|Systems|
+|9. Present manufacturing training plans|Fabrication|
+|10. Review team schedule and deliver final remarks|President|
 
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Budget and Funding Report updated|Business|
-|ConOps released|Chief Engineer|
-|Design Specifications baselined|Engineering subteams|
-|DFMEAs released|Engineering subteams|
-|Lead Time Analysis baselined|Chief Engineer|
-|PDR Slides completed|All subteams, President, Chief Engineer|
+|Review Package complete|Managed by Systems, various owners|
+|Review Slides complete|Managed by President, various owners|
 |SDR passed|Systems Lead|
-|System Architecture updated|Engineering subteams|
-|Review Package released|Systems|
-|Team Schedule updated|President|
-|TPM Status updated|Chief Engineer, Engineering subteam leads|
 
 ### Success Criteria
-|Criterion|Post Review Actions|
+|Criterion|Responsible Party|
 |:---|:---|
-|ConOps accepted and verified against System Requirements|Implement feedback and release|
-|Design Specifications accepted and verified against System Requirements|Implement feedback|
-|DFMEAs accepted and verified for recommended actions|Implement feedback and release|
-|Lead Time Analysis accepted|Take actions for long lead time items|
-|System Architecture accepted and verified against System Requirements|Implement feedback and release|
-|TPM Status accepted and verified against System Requirements|Implement feedback and release|
+|Follow-Up Actions complete|Managed by Systems Lead, various owners|
 
 ### Participants
 - Club supervisor
-- Leadership
 - Club members
-- Possibly members of industry/academia
+- External reviewers
 
 ### Schedule
 Within one to two (1-2) weeks before Thanksgiving break.
 
-### Agenda Outline
-1. The Chief Engineer will present ConOps, Lead Time Analysis, and review TPM Status, then receive feedback
-2. Engineering subteams will present their initial designs and DFMEAs, then receive feedback
-3. Systems will explain the deliverables for CDR
-4. The president will review the updated schedule and deliver final remarks
-5. The team breaks out into subteams to discuss the results of the review
 
 ## Critical Design Review (CDR)
 
@@ -276,124 +248,133 @@ Within one to two (1-2) weeks before Thanksgiving break.
 Review design prior to engineering release in preparation for manufacturing, assembly, and testing.
 
 ### Review Package
-*Configuration Item
 |Material|Responsible Party|
 |:---|:---|
-|Additional Trade Studies*|Engineering subteams|
+|Additional Trade Studies|Engineering subteams|
 |BOM|Chief Engineer|
 |Budget and Funding Report|Business|
 |CDR Meta-Information|Systems|
-|Changes to previously accepted documents|Engineering subteams|
-|DFMEAs*|Engineering subteams|
-|Design Specifications and Supporting Analyses|Engineering subteams|
-|Integration Analysis*|Systems|
-|Manufacturing Schedules|Engineering subteams, Systems, Fabrication|
+|DFMEAs|Engineering subteams|
+|DFX Checklists|Systems, Fabrication, Chief Engineer|
+|Expected Performance Report|Chief Engineer, President|
+|FEAs|Mechanical subteams|
+|Integration Report|Systems|
+|Manufacturing Schedules|Hardware subteams, Systems, Fabrication|
+|Revision Changelog|Systems|
 |Team Schedule|President|
 |Testing Schedules|Engineering subteams, Systems, Fabrication|
 |TPM Status|Chief Engineer|
 
+### Slides Outline
+|Slide Topic|Responsible Party|
+|:---|:---|
+|0. Introduction and explain the rules and purpose of CDR|President|
+|1. Explain the competition and present the current robot concept|Chief Engineer|
+|2. Present the TPM status and Expected Performance Report|Chief Engineer|
+|3. Present the Integration Report|Systems|
+|4. Present technical concepts, decision-making process (trade studies where possible), and supporting technical analyses (FEA, simulations, and calculations where possible)|Engineering subteams (Individually)|
+|5. Present DFMEA|Engineering subteams (Individually)|
+|6. Present manufacturing and testing schedules|Engineering subteams (Individually)|
+|7. Remind of DFX process and checklists|Systems|
+|8. Present safety information and rules for using manufacturing spaces|Fabrication|
+|9. Review team schedule and deliver final remarks|President|
+
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|BOM released|Chief Engineer|
-|Budget and Funding Report updated|Business|
-|CDR Slides completed|All subteams, President, Chief Engineer|
-|ConOps updated|Chief Engineer|
-|Design Specifications finalized|Engineering subteams|
-|DFMEA updated|Engineering subteams|
-|Integration Analysis released|Systems|
-|Manufacturing Schedules baselined|Hardware subteams, Systems, Fabrication|
 |PDR passed|Systems Lead|
-|Review Package released|Systems|
-|System Architecture updated|Engineering subteams|
-|Team Schedule updated|President|
-|Testing Schedules baselined|Engineering subteams, Systems, Fabrication|
-|TPM Status updated|Chief Engineer, Engineering subteam leads|
+|Review Package complete|Managed by Systems, various owners|
+|Review Slides complete|Managed by President, various owners|
 
 ### Success Criteria
-|Criterion|Post Review Actions|
+|Criterion|Responsible Party|
 |:---|:---|
-|ConOps accepted and verified against System Requirements|Implement feedback and release|
-|Design Specifications accepted and verified against System Requirements and for manufacturability|Implement feedback|
-|DFMEAs accepted and verified for recommended actions and high RPN values|Implement feedback and release|
-|Manufacturing Schedules accepted|Implement feedback and release|
-|System Architecture accepted and verified against System Requirements|Implement feedback and release|
-|Testing Schedules accepted|Implement feedback and release|
-|TPM Status accepted and verified against System Requirements|Implement feedback and release|
+|Follow-Up Actions complete|Managed by Systems Lead, various owners|
 
 ### Participants
 - Club supervisor
-- Leadership
 - Club members
-- Possibly members of industry/academia
+- External reviewers
 
 ### Schedule
 Within two to three (2-3) weeks after the start of the second semester.
 
-### Agenda Outline
-1. The Chief Engineer will review the TPM Status
-2. Engineering subteams will present their designs, DFMEAs, Trade Studies, Supporting Analyses, Manufacturing Schedules, and Testing Schedules, then receive feedback
-3. Systems will present the Integration Analysis and then receive feedback
-4. Fabrication will present safety information and rules for using the manufacturing spaces
-5. The president will review the updated schedule and deliver final remarks
-6. The team breaks out into subteams to discuss the results of the review
 
 ## Test Readiness Review (TRR)
 
 ### Purpose
-Review manufacturing progress and facilities set up in preparation for Proof of Life.
+Review manufacturing progress and facilities set-up in preparation for Proof of Life.
 
 ### Review Package
-*Configuration Item
 |Material|Responsible Party|
 |:---|:---|
 |Budget and Funding Report|Business Lead|
 |Manufacturing Schedules|Engineering subteam leads|
 |NASA Deliverables|Business Lead, Systems Lead, and/or President|
-|POLP*|Systems Lead|
+|Pre-Competition Checklist|President|
+|Proof of Life Plan|Systems Lead|
 |Team Schedule|President|
 |Testing Schedules|Engineering subteam leads|
 |TPM Status|Chief Engineer|
 |TRR Meta-Information|Systems Lead, President|
 
+### Slides Outline
+|Slide Topic|Responsible Party|
+|:---|:---|
+|0. Introduction and explain the purpose of TRR|President|
+|1. Present the TPM status and Expected Performance Report|Chief Engineer|
+|2. Present the Integration Report|Systems Lead|
+|3. Discuss manufacturing and testing progress|Engineering Subteam Leads (Individually)|
+|4. Present Proof of Life Plan|Systems Lead|
+|5. Present NASA Deliverables|Various owners|
+|6. Present Pre-Competition Checklist|President|
+|7. Review budget and funding situation|Business Lead|
+|8. Review team schedule|President|
+
 ### Entrance Criteria
 |Criterion|Responsible Party|
 |:---|:---|
-|Budget and Funding Report updated|Business Lead|
 |CDR passed|Systems Lead|
-|Manufacturing Schedules updated|Engineering subteam leads, Fabrication Lead|
-|NASA Deliverables baselined|Business Lead, Systems Lead, and/or President|
-|POLP released|Systems Lead|
-|Review Package released|Systems Lead|
-|Team Schedule updated|President|
-|Testing Schedules updated|Engineering subteam leads, Fabrication Lead|
-|TPM Status updated|Chief Engineer, Engineering subteam leads|
+|Review Package complete|Managed by Systems, various owners|
+|Review Slides complete|Managed by President, various owners|
 
 ### Success Criteria
-|Criterion|Post Review Actions|
+|Criterion|Responsible Party|
 |:---|:---|
-|Manufacturing Schedule accepted or corrective actions baselined|Implement corrective actions|
-|NASA Deliverables accepted|Implement feedback and submit to NASA|
-|POLP released|Release to the team|
-|Testing Schedule accepted or corrective actions baselined|Implement corrective actions|
-|TPM Status verified against System Requirements or corrective actions baselined|Implement corrective actions|
+|Follow-Up Actions complete|Managed by Systems Lead, various owners|
 
 ### Participants
-- Leadership
+- Leadership team
 
 ### Schedule
 Within two to three (2-3) work weeks before Proof of Life is due.
 
-### Agenda Outline
-1. Engineering subteam leads will discuss their manufacturing and testing progress and then receive feedback
-2. The Systems Lead will present the Proof of Life Plan and then receive feedback
-3. The respective NASA Deliverable owners will present their NASA Deliverables and then receive feedback
-4. The Business Lead will review the updated Budget and Funding Report
-5. The president will review the updated schedule
 
 # Index
 
+## Documents [TO BE UPDATED]
+- **BOM** - Bill of Materials
+- **ConOps** - Concept of Operations
+- **Design specifications** - CAD and drawings
+- **DFMEA** - Design failure mode effects analysis
+- **Integration Analysis** - A summary of key characteristics that pose integration threats and their likely impact on manufacturing, as well as recommended solutions
+- **Integration Plan** - A plan for determining and monitoring key characteristics that pose integration threats
+- **Lead Time Analysis** - An analysis of all major components or stock required and what lead times will be for procurement to prevent procurement issues
+- **Manufacturing schedule** - A schedule for when and where parts and assemblies will be manufactured and assembled
+- **Meta-information** - All the information about a specific review, including the final agenda
+- **Proof of Life Plan** - The plan for completing Proof of Life, including open actions for facilities and the agenda/schedule for recording and editing
+- **Reuse approach** - A form about what technologies/materials will be reused from previous years, and what could be reused in the future
+- **SEMP** - Systems Engineering Management Plan
+- [**Stakeholder requirements**](https://github.com/PurdueLunabotics/wiki/wiki/Stakeholder-Requirement-Standards)
+- **Supporting analyses** - Includes FEA, calculations, etc.
+- [**System architecture**](https://github.com/PurdueLunabotics/wiki/wiki/System-Diagram-Standards)
+- [**System requirements**](https://github.com/PurdueLunabotics/wiki/wiki/System-Requirement-Standards)
+- **TPM** - Technical Performance Measure; A technical quantity derived from system requirements that should be tracked regularly to ensure major design issues are caught well in advance
+- **Testing schedule** - A schedule for when and where parts and assemblies will be tested
+- [**Trade studies**](https://github.com/PurdueLunabotics/wiki/wiki/Trade-Study-Standards)
+
 ## Tools
+- Aras Innovator
 - Charting tools
   - [diagrams.net](https://www.diagrams.net/)
   - [Lucidchart](www.lucidchart.com)
@@ -404,24 +385,3 @@ Within two to three (2-3) work weeks before Proof of Life is due.
 - Google Forms
 - Google Sheets
 - Google Slides
-
-## Review Package Material
-- **BOM** - Bill of Materials
-- **ConOps** - Concept of Operations
-- **Design specifications** - CAD and drawings
-- **DFMEA** - Design failure mode effects analysis
-- **Integration Analysis** - A summary of key characteristics that pose integration threats and their likely impact on manufacturing, as well as recommended solutions
-- **Integration Plan** - A plan for determining and monitoring key characteristics that pose integration threats
-- **Lead Time Analysis** - An analysis of all major components or stock required and what lead times will be for procurement to prevent procurement issues
-- **Manufacturing schedule** - A schedule for when and where parts and assemblies will be manufactured and assembled
-- **Meta-information** - All the information about a specific review, including the final agenda
-- **POLP** - Proof of Life Plan; The plan for completing Proof of Life, including open actions for facilities and the agenda/schedule for recording and editing
-- **Reuse approach** - A form about what technologies/materials will be reused from previous years, and what could be reused in the future
-- **SEMP** - Systems Engineering Management Plan
-- [**Stakeholder requirements**](https://github.com/PurdueLunabotics/wiki/wiki/Stakeholder-Requirement-Standards)
-- **Supporting analyses** - Includes FEA, calculations, etc.
-- [**System architecture**](https://github.com/PurdueLunabotics/wiki/wiki/System-Diagram-Standards)
-- [**System requirements**](https://github.com/PurdueLunabotics/wiki/wiki/System-Requirement-Standards)
-- **TPM** - Technical Performance Measure; A technical quantity derived from system requirements that should be tracked regularly to ensure major design issues are caught well in advance
-- **Testing schedule** - A schedule for when and where parts and assemblies will be tested
-- [**Trade studies**](https://github.com/PurdueLunabotics/wiki/wiki/Trade-Study-Standards)
