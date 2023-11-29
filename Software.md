@@ -4,6 +4,7 @@
 - [Lunabotics Fall 2022 Info](https://github.com/PurdueLunabotics/wiki/wiki/Lunabotics-Software-Fall-2022-Information)
 - [Github repo](https://github.com/PurdueLunabotics/purdue_lunabotics)
 - [ROS/Linux Cheat Sheet](https://github.com/PurdueLunabotics/wiki/wiki/ROS-Linux-Commands-Cheat-Sheet)
+- [Access Lunabot NAS](https://github.com/PurdueLunabotics/wiki/wiki/Connect-to-Lunabot-NAS)
 
 ####  Project Quick Links (2023-2024)
 - [motor characterization via rosbag](https://github.com/PurdueLunabotics/wiki/wiki/DC-Motor-Characterization)
