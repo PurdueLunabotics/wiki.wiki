@@ -7,7 +7,7 @@
 - [Access Lunabot NAS](https://github.com/PurdueLunabotics/wiki/wiki/Connect-to-Lunabot-NAS)
 
 #### Architecture Diagrams
-- [Firmware](https://github.com/PurdueLunabotics/wiki/wiki/Firmware-Architecture-2023%E2%80%902024)
+- [Firmware](https://github.com/PurdueLunabotics/wiki/wiki/Firmware-Architecture)
 
 ####  Project Quick Links (2023-2024)
 - [motor characterization via rosbag](https://github.com/PurdueLunabotics/wiki/wiki/DC-Motor-Characterization)
