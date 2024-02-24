@@ -6,6 +6,9 @@
 - [ROS/Linux Cheat Sheet](https://github.com/PurdueLunabotics/wiki/wiki/ROS-Linux-Commands-Cheat-Sheet)
 - [Access Lunabot NAS](https://github.com/PurdueLunabotics/wiki/wiki/Connect-to-Lunabot-NAS)
 
+#### Architecture Diagrams
+- [Firmware](https://github.com/PurdueLunabotics/wiki/wiki/Firmware-Architecture-2023%E2%80%902024)
+
 ####  Project Quick Links (2023-2024)
 - [motor characterization via rosbag](https://github.com/PurdueLunabotics/wiki/wiki/DC-Motor-Characterization)
 - [pointcloud analysis for obstacle detection](https://github.com/PurdueLunabotics/wiki/wiki/Pointcloud-analysis-for-obstacle-detection)
