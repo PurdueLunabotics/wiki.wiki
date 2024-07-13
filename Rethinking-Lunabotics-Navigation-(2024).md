@@ -9,7 +9,7 @@ The general steps will look like this:
 - Generate a proper control trajectory for each local plan
 - Apply the proper controls based on feedback
 
-![Untitled Diagram drawio-2](https://github.com/user-attachments/assets/1ac5bcc2-3e3d-44c2-9bac-f0e116bd0cb2)
+![Untitled Diagram drawio-2](https://github.com/user-attachments/assets/1ac5bcc2-3e3d-44c2-9bac-f0e116bd0cb2 =x200)
 
 ## Global Plan
 For the Global Plan, we can continue to use the already existing D* code. This works nicely since it already runs fast and updates when we see new obstacles, so the local plans can also be updated accordingly.
