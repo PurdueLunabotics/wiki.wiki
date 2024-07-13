@@ -1,7 +1,10 @@
+We are the Purdue Lunabotics Software team!
+
 ## 2024-2025
 #### Navigation
 - [Navigation Architecture](https://github.com/PurdueLunabotics/wiki/wiki/Rethinking-Lunabotics-Navigation-(2024))
 
+## 2023-2024
 #### Quick Links
 - [**Lunabotics Fall 2023 Info**](https://github.com/PurdueLunabotics/wiki/wiki/Software-2023%E2%80%902024)
 - [Design Philosophy](https://github.com/PurdueLunabotics/wiki/wiki/Software-Design-Philosophy)
@@ -22,9 +25,6 @@
 - [improve motion model](https://github.com/PurdueLunabotics/wiki/wiki/Motion-Model)
 
 ***
-
-
-We are the Purdue Lunabotics Software team!
 
 ## 2022-2023
 
