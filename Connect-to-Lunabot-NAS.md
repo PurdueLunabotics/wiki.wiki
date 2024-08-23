@@ -9,14 +9,20 @@ sudo mount -t cifs -o rw,user=luna //<GET_IP_FROM_DISCORD>/lunabotics_drive /mnt
 ## Windows
 
 Open file explorer.
+
 Right click on "network", map network drive
-Address is \\<GET_IP_FROM_DISCORD>\lunabotics_drive
+
+Address is `\\<GET_IP_FROM_DISCORD>\lunabotics_drive`
+
 Click "connect using different credentials"
+
 Type in username and password
 
 
 ## MacOS
 
 In finder, go to Go -> connect to server.
+
 Type in smb://<GET_IP_FROM_DISCORD>/lunabotics_drive
+
 Type in login credentials
