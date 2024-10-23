@@ -1,6 +1,8 @@
 We are the Purdue Lunabotics Software team!
 
 ## 2024-2025
+- [New Motors](https://github.com/PurdueLunabotics/wiki/wiki/Modbus-Stepper-Motors)
+
 #### Navigation
 - [Navigation Architecture](https://github.com/PurdueLunabotics/wiki/wiki/Rethinking-Lunabotics-Navigation-(2024))
 
