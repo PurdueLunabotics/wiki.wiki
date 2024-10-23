@@ -1,10 +1,13 @@
 ## Hardware / Setup
 
 Input voltage: 48 volts
+
 Chain each motor together using the IN and OUT ports. The motor at the start of the chain should have the IN port connected to the MAX3485 chip.
 
 Set rotary dial to be the ID of the motor (ie: arrow point at A is id 0xA).
+
 Set DIP switch 1 to on (sets baud rate to be 19200).
+
 Set DIP switch 3 to on **if the motor is the final one in the chain** (enables terminating resistor).
 
 
