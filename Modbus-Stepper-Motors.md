@@ -6,7 +6,7 @@ Chain each motor together using the IN and OUT ports. The motor at the start of 
 
 Set rotary dial to be the ID of the motor (ie: arrow point at A is id 0xA).
 
-Set DIP switch 1 to on (sets baud rate to be 19200).
+Set DIP switch 1 and 2 to on (sets baud rate to be 57600).
 
 Set DIP switch 3 to on **if the motor is the final one in the chain** (enables terminating resistor).
 
