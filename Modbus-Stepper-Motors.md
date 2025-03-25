@@ -10,7 +10,6 @@ Set DIP switch 1 and 2 to on (sets baud rate to be 57600).
 
 Set DIP switch 3 to on **if the motor is the final one in the chain** (enables terminating resistor).
 
-
 ## Software
 
 ### MotionStudio
@@ -63,3 +62,27 @@ Note: currently motor alarms and error codes are not fully handled.
 Author: Robert Nies
 
 A simplified library for interacting with Modbus. Calling begin() initializes the Serial interface. From there, parameters can be written and read. Various read errors will be returned if the expected packet is not received.
+
+## Troubleshooting
+
+Motor red alarm light flashing:
+* The motor is in an alarm state. Check the manual, there are flashing light codes
+* Alternatively, plug the motor into motion studio and read out the detailed alarm status
+
+Motor green power light flashing:
+* The motor is not communicating with the teensy (or other control software). Verify all connections and try again
+
+Motor slowly spinning and not responding to commands:
+* The motor might have just changed control modes, which requires a restart to complete. Power off the motor and power it on again.
+* The motor might also be in the wrong control mode (PR 0.01). Verify. (We generally use "velocity control")
+
+Motor completely locked up and not spinning:
+* The motor should be relatively easy to backdrive when powered off (especially with added torque like pliers or a wheel). This applies when that is *not* the case.
+* Verify that the gearbox is free to spin. Sometimes, one of the two bolts in shaft collar that connects the motor to the gearbox can become loose and jammed into the gearbox housing. Verify that this is not the case.
+
+General communication issues
+* Verify that all connections are secure
+* Verify that the correct outputs of the max3485 chip are connected to the pins
+* Verify that the terminating resistor is active on the last motor in the chain and inactive on every other motor
+* Verify that all motors are set to the same baud rate, and that that baud rate matches the software
+* Make sure that all motors have the correct address set on their dial
